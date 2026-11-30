@@ -887,10 +887,10 @@ So a subsidy raises the private return to school, but not the social return.
 - Two possible sources:
   - A rising [return to education]{.fg style="color: #2780e3;"}: the gap between education groups&nbsp;widens
   - More [inequality within education groups]{.fg style="color: #2780e3;"}: workers with the same education drift&nbsp;apart
-- In Canada, most of the rise came from [within]{.fg style="color: #2780e3;"} education groups. The university premium rose modestly, about 5 points for men from 1980 to 2005 (Boudarbat et&nbsp;al.)
+- In Canada, [age gaps]{.fg style="color: #2780e3;"} mattered more than education (Fortin et al.): new workers' pay fell behind in the early 1980s and 1990s recessions and never caught up. Men's university premium rose 8 points from 1980 to 2005 (Boudarbat et&nbsp;al.)
 - [Explanations for higher returns:]{.fg style="color: #555;"} [technological change]{.fg style="color: #2780e3;"} favouring skilled, non-routine work ([Chapter&nbsp;10]{.fg style="color: #555;"}), and [trade and globalization]{.fg style="color: #2780e3;"}
 - [Polarization:]{.fg style="color: #555;"} in the US, both jobs and wages polarized. In Canada, jobs did but wages didn't (Green and&nbsp;Sand)
-- [Unions:]{.fg style="color: #555;"} their decline widened wage inequality, but didn't raise the return to schooling (DiNardo and&nbsp;Lemieux)
+- [Unions:]{.fg style="color: #555;"} falling coverage explains about 15% of the rise in men's wage inequality in the 1980s and 1990s (Card, Lemieux and&nbsp;Riddell)
 - Since the mid-2000s, the resource boom and higher minimum wages narrowed wage gaps in several provinces (Fortin and&nbsp;Lemieux)
 
 ::: {.notes}
