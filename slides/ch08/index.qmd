@@ -573,7 +573,7 @@ ggplot(dem, aes(n, w, colour = curve)) +
 ::::
 
 ::: {.notes}
-Pay equity laws require firms to pay equally productive women and men the same. There may be offsetting benefits of these policies that the simple model misses. Whether the job losses are worth it is a policy judgment, but you can't make it without knowing the elasticity.
+Pay equity laws require firms to pay women's jobs the same as men's jobs of equal value, even when the jobs are different. Equal pay laws are narrower: they cover the same job in the same establishment. There may be offsetting benefits of these policies that the simple model misses. Whether the job losses are worth it is a policy judgment, but you can't make it without knowing the elasticity.
 
 From a common starting point, the steeper curve is the less elastic one. The numbers are my own example.
 :::

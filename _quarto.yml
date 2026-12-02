@@ -75,9 +75,8 @@ website:
             #   file: content/ch12.qmd
             - text: "14. Human Capital Theory"
               file: content/ch14.qmd
-            # Hidden until material is checked — uncomment to restore
-            # - text: "15. Wage Differentials Among Diverse Population Groups"
-            #   file: content/ch15.qmd
+            - text: "15. Wage Differentials Among Diverse Population Groups"
+              file: content/ch15.qmd
               
     - title: "Assignments"
       style: "docked"

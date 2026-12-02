@@ -33,1025 +33,1335 @@ editor: visual
 
 In this section we will:
 
-- Discuss trends in male-female earnings differentials in Canada
-- Introduce taste-based and statistical discrimination theories
-- Explain supply-side and non-competitive theories of discrimination
-- Learn the Oaxaca-Blinder decomposition to measure discrimination
-- Review policies to address gender discrimination
+- Measure wage gaps between groups in three ways, and compare gaps across groups in&nbsp;Canada
+- Explain the economic theories of why wage gaps arise and why they last, including taste-based and statistical&nbsp;discrimination
+- Split a wage gap into explained and unexplained parts with the Oaxaca decomposition, and see what experiments&nbsp;add
+- Review the evidence by sex, Indigenous identity, racialized identity, sexual orientation, gender identity and&nbsp;disability
+- Compare the policies that aim to narrow wage&nbsp;gaps
+
+::: {.notes}
+Two lectures. Lecture 1 is measurement and theory: three ways to state a gap, the theories, and the mechanics of the Oaxaca decomposition. Lecture 2 puts the decomposition to work on the Labour Force Survey, then covers experiments, the evidence group by group, and policy.
+
+Notation. The theory slides use two groups, A and B, where B faces discrimination. The book calls the group facing discrimination "underrepresented", but notes that a group can face heavy discrimination even when it is a majority. The decomposition slides use M and F for men and women, as the book does. Throughout, w is the hourly wage; in Chapter 14 we wrote earnings as I.
+:::
 
 # Introduction
 
-## Male and Female Earnings
-
-![](images/Screenshot%202025-11-19%20at%2011.43.43%20AM.png){fig-align="center"}
-
-## Male and Female Earnings
-
-![](images/gendergapbygroup.png){fig-align="center"}
-
-## Male and Female Earnings
-
-![](images/gendergapbach.png){fig-align="center"}
-
-## Male and Female Earnings
-
-- Clearly men and women earn different amounts on average
-- There are [two broad explanations]{.fg style="color: #2780e3;"} for this gap:
-  1. [Differences in characteristics]{.fg style="color: #555;"} (education, experience, occupation, industry, hours worked, etc.)
-  2. [Differences in returns to those characteristics]{.fg style="color: #c7254e;"} (discrimination)
-- Our models so far have not left room for discrimination
-  - We treated all workers as the same
-  - So there should not be any differences in returns
-
-## Male and Female Earnings
-
-In this section, we explore [economic theories of discrimination]{.fg style="color: #2780e3;"}:
-
-- Can come from [employers, customers, co-workers]{.fg style="color: #555;"}
-- Can be [statistical or taste-based]{.fg style="color: #555;"}
-
-Estimating discrimination empirically is difficult:
-
-- Need to control for all relevant characteristics
-- Need to separate differences in characteristics from differences in returns
-
-## Male and Female Earnings
-
-Methods that can help:
-
-- [Oaxaca-Blinder decomposition]{.fg style="color: #2780e3;"}
-- [Audit studies]{.fg style="color: #2780e3;"}
-- [Field experiments]{.fg style="color: #2780e3;"}
-
-## {background-color="#f0f4f8"}
-
-::: {style="text-align: center; font-size: 1.3em;"}
-**Discussion**
-
-The gender earnings gap has narrowed over time but has not closed. Why might we observe a persistent gap even as women's educational attainment has surpassed men's in many countries?
-:::
-
-# Demand Theories of Discrimination
-
-## Demand-Side Theories
-
-[Demand-side theories]{.fg style="color: #2780e3;"} focus on the behaviour of employers in demanding labour. Discrimination can happen for various reasons:
-
-- Pure prejudice against female workers
-- Customer preference to buy from male workers
-- Male workers' aversion to working with women
-
-::: {.callout-warning}
-These all cause a fall in the [demand for women]{.fg style="color: #c7254e;"} relative to men in the labour market — reducing wages and employment of female workers
-:::
-
-## Taste-Based Discrimination
-
-::: {.callout-important}
-## Becker (1957)
-[Taste-based discrimination:]{.fg style="color: #2780e3;"} employers have a "taste" for discrimination — they behave as if hiring women is more costly than it actually is
-:::
-
-- Firms produce according to: $y = f(N_m + N_w)$
-- In a competitive market, profits are:
-  $$ \pi = p \cdot f(N_m + N_w) - w_m N_m - w_f N_w $$
-- Firms do not maximize profit strictly, but instead maximize:
-  $$ U = \pi - d \cdot N_w $$
-  - $d$ measures the [degree of discrimination]{.fg style="color: #c7254e;"}
-  - If $d = 0$: no discrimination; if $d > 0$: firms get disutility from hiring women
-
-## Taste-Based Discrimination
-
-The first order conditions for utility maximization are:
-
-$$ p \cdot MP_{N_m} = w_m $$
-$$ p \cdot MP_{N_w} = w_f + d $$
-
-- For both men and women, firms hire up to where VMP equals the [effective cost]{.fg style="color: #2780e3;"} of hiring
-- But for women, there is an [additional cost $d$]{.fg style="color: #c7254e;"} due to discrimination
-- If $w_m = w_f$ and men and women are equally productive, this implies firms hire [fewer women]{.fg style="color: #c7254e;"}
-  - Discrimination drives a wedge between wages and the MRP
-
-## Taste-Based Discrimination
-
-:::::: columns
-:::: {.column width="50%"}
-::: {layout="[[-1], [1], [-1]]"}
-![](images/flabour.png){fig-align="center"}
-:::
-::::
-
-::: {.column width="50%"}
-- Graph plots labour demand for women
-- [Discrimination shifts demand curve left]{.fg style="color: #c7254e;"}
-- Without discrimination: firm hires where $w_f = MRP_{ND}$
-- With discrimination: firm hires where $w_f + d = MRP_D$
-  - Or equivalently $w_f = MRP_D - d$
-- Implies a [lower level of female labour]{.fg style="color: #c7254e;"}
-:::
-::::::
-
-## Taste-Based Discrimination
-
-- Above analysis is for a single employer
-- Employers discriminate along a spectrum — some have a high $d$, some have a low or no $d$
-- Suppose women are able to seek out the [non-discriminating employers]{.fg style="color: #5cb85c;"}
-- If we order firms from lowest to highest by the amount of discrimination:
-  - We can get the market demand curve by summing individual demand curves horizontally
-- This demand curve is plotted on the next slide
-
-## Taste-Based Discrimination
-
-:::::: columns
-:::: {.column width="50%"}
-::: {layout="[[-1], [1], [-1]]"}
-![](images/flabour_mkt.png){fig-align="center"}
-:::
-::::
-
-::: {.column width="50%"}
-- Vertical axis is the ratio of female to male wages
-- For [non-discriminating firms]{.fg style="color: #5cb85c;"}, this ratio is 1
-  - A certain set of firms will hire women at this ratio (flat portion of demand curve)
-- As the supply of women grows, they must work at [more discriminating firms]{.fg style="color: #c7254e;"}
-  - These firms will only hire when the wage ratio falls
-:::
-::::::
-
-## Taste-Based Discrimination
-
-:::::: columns
-:::: {.column width="50%"}
-::: {layout="[[-1], [1], [-1]]"}
-![](images/flabour_mkt_supp.png){fig-align="center"}
-:::
-::::
-
-::: {.column width="50%"}
-- If the supply of female labour is [small enough]{.fg style="color: #5cb85c;"}, they can work at non-discriminating firms
-  - Wage ratio is 1
-- With a [larger supply]{.fg style="color: #c7254e;"}, some will have to work at discriminating firms
-  - Wage ratio falls below 1
-  - This is where the demand curve slopes downwards
-  - [Wage gap emerges]{.fg style="color: #c7254e;"}
-:::
-::::::
-
-## {background-color="#f0f4f8"}
-
-::: {style="text-align: center; font-size: 1.3em;"}
-**Think About It**
-
-In Becker's model, discriminating firms sacrifice profits by not hiring equally productive women at lower wages. What would happen to taste-based discrimination in the long run if product markets are perfectly competitive?
-:::
-
-## Statistical Discrimination
-
-::: {.callout-important}
-## Statistical Discrimination
-[Statistical discrimination:]{.fg style="color: #2780e3;"} firms use group characteristics to infer individual productivity
-
-- Arises because of [imperfect information]{.fg style="color: #c7254e;"} — employers do not know individual worker productivity perfectly
-- Instead they use signals to infer worker quality
-- If one group has lower average productivity (or a noisier signal), firms may pay them less on average
-:::
-
-- Contrast with [taste-based discrimination]{.fg style="color: #555;"}, which relies on employers having overt prejudice
-
-## Statistical Discrimination: Theory
-
-Assume that the abilities of male and female workers are distributed with means $\bar{a}_{m}$ and $\bar{a}_{f}$. The firm has access to a signal of ability $x$ for each person. Expected ability is:
-
-$$a(x) = \bar{a} + \alpha (x - \bar{a})$$
-
-Where $\alpha$ is the [reliability of the signal]{.fg style="color: #2780e3;"}:
-
-- If $\alpha = 0$: the signal provides no information beyond the average
-- If $\alpha = 1$: the signal is perfectly informative
-
-Workers are paid a wage equal to their marginal revenue product
-
-## Statistical Discrimination
-
-Paying workers their marginal revenue product implies:
-
-$$w(x) = p a(x) = p \bar{a} + p \alpha (x - \bar{a})$$
-
-Assume $\bar{a}_{m} = \bar{a}_{f}$ (men and women are equally productive on average), but the signal is [more reliable for men]{.fg style="color: #c7254e;"}: $\alpha_m > \alpha_f$
-
-Differences arise between workers who score the same on the signal:
-
-- If a man and woman score above average ($x - \bar{a} > 0$), then [men are paid more]{.fg style="color: #c7254e;"}
-- If a man and woman score below average ($x - \bar{a} < 0$), then [women are paid more]{.fg style="color: #5cb85c;"}
-
-## Statistical Discrimination
-
-:::::: columns
-:::: {.column width="50%"}
-::: {layout="[[-1], [1], [-1]]"}
-![](images/clipboard-2063601146.png)
-:::
-::::
-
-::: {.column width="50%"}
-- [Male line is steeper]{.fg style="color: #2780e3;"} because the signal is more reliable ($\alpha_m > \alpha_f$)
-- For test scores [above average]{.fg style="color: #c7254e;"}: men are paid more
-- For test scores [below average]{.fg style="color: #5cb85c;"}: women are paid more
-- At the average: they are paid the same
-:::
-::::::
-
-## Statistical Discrimination
-
-- There are no underlying differences between males and females
-  - Differences in wages arise because of [differences in the quality of the signal]{.fg style="color: #c7254e;"}
-  - Firms place more weight on average ability for female workers
-  - Firms place more weight on the actual signal for male workers
-- But where does the assumption $\alpha_m > \alpha_f$ come from?
-  - Possibly related to prejudicial attitudes of firms
-  - Some believe standardized tests favour males
-
-## Statistical Discrimination
-
-- There may also be differences in $\bar{a}_m$ and $\bar{a}_f$
-  - Possibly due to [pre-market discrimination]{.fg style="color: #c7254e;"} leading to lower human capital among women
-- In this case, males are paid more at [every signal level]{.fg style="color: #c7254e;"}
-- Wage differences do not necessarily arise from overt discrimination
-  - They may originate in differences in information signals or average productivity
-  - But it is difficult to explain why such differences in signal quality exist
-
-## {background-color="#f0f4f8"}
-
-::: {style="text-align: center; font-size: 1.3em;"}
-**Think About It**
-
-Under statistical discrimination, a high-ability woman and a high-ability man both score well on an employment test, but the signal is noisier for women. What would happen to the wage gap between these two workers if the employer could conduct a longer, more thorough evaluation of all candidates?
-:::
-
-## Statistical Discrimination
-
-:::::: columns
-:::: {.column width="50%"}
-::: {layout="[[-1], [1], [-1]]"}
-![](images/clipboard-2338105223.png)
-:::
-::::
-
-::: {.column width="50%"}
-- In this graph the quality of the signal is the same (equal slopes)
-- But there are [differences in average productivity]{.fg style="color: #c7254e;"}
-  - Male line lies above female line
-- Men will be paid more because of the average difference
-:::
-::::::
-
-# Supply Theories of Discrimination
-
-## Supply-Side Theories
-
-- We discussed demand-side theories — focused on employer behaviour
-- [Discrimination may also arise on the labour supply side]{.fg style="color: #2780e3;"}
-  - Factors that affect where women choose or are able to work
-
-## Crowding Hypothesis
+## Wage Gaps Between Groups
+
+- A [wage gap]{.fg style="color: #2780e3;"}, or wage differential, is a meaningful difference in average wages between groups defined by their demographic&nbsp;characteristics
+- Why economists study them:
+  - They show how labour markets work: how employers, workers and customers&nbsp;interact
+  - They may be evidence of discrimination or other unfair&nbsp;practices
+- How we frame a question shapes the answer. Is a lower-paid job a preference, or a&nbsp;constraint?
+- [Deficit-based thinking]{.fg style="color: #2780e3;"} explains a group's outcomes by its supposed shortcomings, instead of the barriers and unequal access it faces. It leads to [biased conclusions]{.fg style="color: #c7254e;"}
 
 ::: {.callout-note}
-## Crowding Hypothesis
-Women are [overrepresented in certain occupations]{.fg style="color: #c7254e;"}, pushing up their labour supply in those occupations — which [depresses wages]{.fg style="color: #c7254e;"} relative to men
-
-- Women are paid their marginal product
-- But are corralled into a small set of jobs, which depresses wages
+Every group has a lot of variation inside it. Comparing averages is a starting point, not the whole&nbsp;story.
 :::
 
-## Dual Labour Market Theory
+::: {.notes}
+The term "deficit-based thinking" comes from research on school performance. The contrasting view looks at institutional and structural barriers and at unequal access to resources.
 
-::: {.callout-important}
-## Dual Labour Market Theory
-There are two distinct labour markets:
+Research ethics. The federal research councils' policy on research involving humans (the Tri-Council Policy Statement, TCPS&nbsp;2) rests on three principles: respect, concern for welfare, and justice. When research involves people because they belong to a particular community, it calls for engagement with that community and for the community to benefit from the research. Interviewing members of an Indigenous community needs much more engagement than working with public data.
 
-- [Primary market:]{.fg style="color: #5cb85c;"} high wages, good working conditions, opportunities for advancement; unionized, stable, expanding
-- [Secondary market:]{.fg style="color: #c7254e;"} low wages, poor working conditions, little opportunity for advancement; non-unionized, highly competitive, declining
+The book also points out that women and racialized people are underrepresented among economists, which may have shaped which questions economists ask. Keep that in mind when we get to which groups have been studied.
 :::
 
-Theory posits that women are concentrated in the secondary market — prejudice prevents women from entering the primary market
+# Comparing Differences in Average Wages
 
-## Lower Reservation Wages
+## Three Ways to Measure a Wage Gap {.smaller}
 
-Theory: female reservation wages are lower because:
+```{r echo=FALSE}
+#| message: false
+#| warning: false
 
-- Costly to search for non-discriminating employers
-- Job search is limited by strong household ties
-- Ability to negotiate higher pay limited by lower threat of leaving
-
-::: {.callout-note}
-With a lower reservation wage, women are more likely to be paid less — contributing to the pay gap
-
-Some empirical evidence supports this
-:::
-
-## Risk Aversion
-
-- Large literature documenting that women are less aggressive/competitive in bargaining
-  - Also less confident in their abilities
-  - Evidence of this in many studies in economics and psychology
-- Might mean women are [less likely to compete for higher paying jobs]{.fg style="color: #c7254e;"}
-
-## Differences in Preferences
-
-May be differences in preferences for education, training, hours, work conditions, occupation — all of these are correlated with pay
-
-::: {.callout-warning}
-## The Endogeneity Problem
-These choices are sometimes a product of discrimination — so it is [hard to separate preferences from discrimination effects]{.fg style="color: #c7254e;"}
-
-Example: STEM fields pay well, but are male dominated — history of discrimination in this field may lead women not to choose it
-:::
-
-# Non-Competitive Theories of Discrimination
-
-## Non-Competitive Theories
-
-- One issue with the above theories: they assume [competitive markets]{.fg style="color: #555;"}
-- Men and women are assumed to have equal productivity
-- Discriminating firms hire fewer women because of prejudice
-- But non-discriminating firms can hire more women at lower wages
-  - Would [increase their profits]{.fg style="color: #5cb85c;"}
-  - Non-discriminating firms would bid up wages of women
-  - Should [close the gap]{.fg style="color: #5cb85c;"}
-
-## Non-Competitive Theories
-
-::: {.callout-note}
-## Why Does the Gap Persist?
-Non-competitive theories explain persistent wage gaps when markets are not perfectly competitive — due to monopsony power, imperfect information, search frictions, etc.
-:::
-
-## Imperfect Information
-
-- Even if firms know they can increase profits by hiring more women, they might not be able to immediately change their workforce
-  - Hiring and recruiting are [costly]{.fg style="color: #c7254e;"} — search frictions, quasi-fixed costs
-- Firms may be slow to adjust to profit opportunities
-- This can lead to [persistent wage gaps]{.fg style="color: #c7254e;"}
-  - But does not explain why the gaps have persisted for so long
-
-## Queueing Theory
-
-- Some firms pay [efficiency wages]{.fg style="color: #2780e3;"}
-  - Wages above the market clearing level to increase productivity
-- This results in a [queue of workers]{.fg style="color: #2780e3;"} wanting to work at the firm
-- While rationing jobs, firms may discriminate
-
-## Political Pressure
-
-- Sometimes market decisions are overridden by political pressures
-- A male-centric government or union may:
-  - Hire more men in government jobs
-  - Be discriminatory with education and training
-- The political pressure could come from [interest groups]{.fg style="color: #2780e3;"}
-  - May have significant resources to lobby the government
-
-## Monopsony Power
-
-- Monopsony gives firms power to [set wages below competitive levels]{.fg style="color: #c7254e;"}
-- Monopsonies may take advantage of the [relative immobility of women]{.fg style="color: #c7254e;"} to lower their wages
-  - Recall women may have stronger ties to household
-- They may also try to pit men and women against each other
-  - Create competition between the groups to lower wages
-
-## Systemic Discrimination
-
-::: {.callout-note}
-## Systemic Discrimination
-Discrimination is embedded in social and economic systems — has been going on for so long that it is now [self-perpetuating]{.fg style="color: #c7254e;"}
-
-Could come from:
-
-- Existence of "old boys" mentality
-- Old job requirements that implicitly discriminate but continue to exist
-:::
-
-# Productivity Differences
-
-## Productivity Differences
-
-- It may be the case that men and women have [productivity differences]{.fg style="color: #2780e3;"}
-  - This could determine pay differences even in competitive markets
-- Note: not *innate* productivity differences
-- Differences coming from [acquisition of human capital]{.fg style="color: #2780e3;"} over time:
-  - Education
-  - Training
-  - Work experience
-- If human capital investments are a choice, then pay differences are [not discrimination]{.fg style="color: #5cb85c;"}
-- But it could be that choices are [influenced by discrimination]{.fg style="color: #c7254e;"}
-
-## Dual Role
-
-- Traditionally women have more of a [dual role]{.fg style="color: #2780e3;"} than men — balancing household and market work
-- If this continues to be true, then women:
-  - Have less continuity in work (mainly from interruptions for children)
-  - Are more likely to have periods of paid work and labour force withdrawals
-- This leads to [lower accumulation of human capital]{.fg style="color: #c7254e;"}
-  - Because there is less time to recoup the costs
-- In some sense this is a rational choice — but is rooted in a society that does not accommodate enough for working mothers
-
-## Pre-Market Discrimination
-
-::: {.callout-important}
-## Pre-Market Discrimination
-[Pre-market discrimination:]{.fg style="color: #2780e3;"} discrimination that influences choices before workers even enter the labour market
-
-- Education
-- Training
-- Career path
-
-What looks like a rational choice is itself affected by discrimination
-:::
-
-Example: STEM jobs pay well but are male dominated — women are discouraged from entering these fields, and thus do not have access to the higher pay that comes with them
-
-# Measuring Discrimination
-
-## Introduction
-
-- Now that we have discussed theories of discrimination, how do we [measure it]{.fg style="color: #2780e3;"}?
-- Difficult because in most cases discrimination is [not directly observable]{.fg style="color: #c7254e;"}
-  - There is no "discrimination" variable in datasets
-- Can design experiments to measure discrimination:
-  - [Audit studies]{.fg style="color: #2780e3;"}
-  - [Field experiments]{.fg style="color: #2780e3;"}
-- But in most cases we have to rely on [observational data]{.fg style="color: #555;"}
-
-## Introduction
-
-- Measuring discrimination involves comparing people of [equal productivity]{.fg style="color: #2780e3;"}
-  - So that any leftover wage differences could be due to discrimination
-- But we do not observe productivity directly
-- Instead, hold constant variables related to productivity:
-  - Education
-  - Experience
-  - Occupation
-  - Industry
-  - Hours worked
-- Then [decompose the wage difference]{.fg style="color: #2780e3;"} into part due to characteristics and part due to other factors
-
-## Blinder-Oaxaca Decomposition
-
-::: {.callout-important}
-## Blinder-Oaxaca Decomposition
-Method to decompose differences in average earnings between two groups into:
-
-- [Explained part:]{.fg style="color: #555;"} due to differences in characteristics (endowments)
-- [Unexplained part:]{.fg style="color: #c7254e;"} due to differences in returns to those characteristics (potentially discrimination)
-:::
-
-Suppose we estimate a regression of log earnings on observed characteristics for men and women:
-
-$$ \ln(Y_m) =\hat\beta_m \cdot \bar{X}_m $$
-
-$$ \ln(Y_f) =\hat\beta_f \cdot \bar{X}_f $$
-
-## Blinder-Oaxaca Decomposition
-
-The difference in average log earnings is:
-
-$$ \ln(Y_m) - \ln(Y_f) = \hat\beta_m \cdot \bar{X}_m - \hat\beta_f \cdot \bar{X}_f $$
-
-Add and subtract $\hat\beta_m \cdot \bar{X}_f$:
-
-$$ \ln(Y_m) - \ln(Y_f) = \underbrace{\hat\beta_m \cdot (\bar{X}_m - \bar{X}_f)}_{\text{explained}} + \underbrace{\bar{X}_f \cdot (\hat\beta_m - \hat\beta_f)}_{\text{unexplained}} $$
-
-- [Explained:]{.fg style="color: #555;"} holds slope constant at $\hat\beta_m$, looks at differences in average $X$
-- [Unexplained:]{.fg style="color: #c7254e;"} holds average characteristics constant at $\bar{X}_f$, looks at differences in slopes (returns)
-
-## Blinder-Oaxaca Decomposition
-
-::: {.callout-warning}
-Traditionally, the [unexplained part is interpreted as discrimination]{.fg style="color: #c7254e;"} — but could also be due to unobserved productivity differences
-:::
-
-## Blinder-Oaxaca Decomposition
-
-![](images/oaxaca.png){fig-align="center"}
-
-## Blinder-Oaxaca Decomposition
-
-Suppose we have run the following regression separately for men and women:
-
-$$\ln Y  = \beta_0 + \beta_1 \text{Educ} + \beta_2 \text{Experience}$$
-
-Estimated coefficients:
-
-- [Men:]{.fg style="color: #2780e3;"} $\beta^M = (2.0,\; 0.10,\; 0.02)$
-- [Women:]{.fg style="color: #5cb85c;"} $\beta^F = (1.8,\; 0.08,\; 0.015)$
-
-## Blinder-Oaxaca Decomposition
-
-Mean observed characteristics:
-
-- [Men:]{.fg style="color: #2780e3;"} $\bar{\text{Educ}}_M = 14$, $\bar{\text{Exp}}_M = 15$
-- [Women:]{.fg style="color: #5cb85c;"} $\bar{\text{Educ}}_F = 13$, $\bar{\text{Exp}}_F = 12$
-
-Average predicted log wage for men:
-
-$$\bar{\ln Y}_M = 2.0 + 0.10 \cdot 14 + 0.02 \cdot 15 = 2.0 + 1.4 + 0.3 = 3.7$$
-
-## Blinder-Oaxaca Decomposition
-
-Average predicted log wage for women:
-
-$$\bar{\ln Y}_F = 1.8 + 0.08 \cdot 13 + 0.015 \cdot 12 = 1.8 + 1.04 + 0.18 = 3.02$$
-
-The wage gap is therefore:
-
-$$\bar{\ln Y}_M - \bar{\ln Y}_F = 3.70 - 3.02 = 0.68$$
-
-This says that the wage gap is about [0.68 log points — roughly 97% higher wages for men]{.fg style="color: #c7254e;"}
-
-## Blinder-Oaxaca Decomposition
-
-We decompose: $\bar{\ln Y}_M - \bar{\ln Y}_F = \text{Explained} + \text{Unexplained}$
-
-[Explained (due to characteristics):]{.fg style="color: #555;"}
-
-$$\text{Explained} = (\bar{X}_M - \bar{X}_F)\beta^M$$
-
-Differences in means: Education: $14 - 13 = 1$, Experience: $15 - 12 = 3$
-
-$$\text{Explained} = 1 \cdot 0.10 + 3 \cdot 0.02 = 0.10 + 0.06 = 0.16$$
-
-About $0.16$ log points of the gap are due to men having more education and experience.
-
-## Blinder-Oaxaca Decomposition
-
-[Unexplained (returns to characteristics):]{.fg style="color: #c7254e;"}
-
-$$\text{Unexplained (slopes)} = \bar{X}_F \left(\beta_M - \beta_F\right)$$
-
-Coefficient differences: Education: $0.10 - 0.08 = 0.02$, Experience: $0.02 - 0.015 = 0.005$
-
-$$\text{Unexplained (slopes)} = 13 \cdot 0.02 + 12 \cdot 0.005 = 0.26 + 0.06 = 0.32$$
-
-Intercept difference: $\beta_{0M} - \beta_{0F} = 2.0 - 1.8 = 0.20$
-
-Total unexplained: $0.32 + 0.20 = 0.52$
-
-## Blinder-Oaxaca Decomposition
-
-::: {.callout-tip}
-## Final Decomposition
-
-$$0.68 = \underbrace{0.16}_{\text{explained (24\%)}} + \underbrace{0.52}_{\text{unexplained (76\%)}}$$
-
-- [Explained ($0.16$, ~24%):]{.fg style="color: #555;"} due to men having higher average education and experience
-- [Unexplained ($0.52$, ~76%):]{.fg style="color: #c7254e;"} due to different returns to characteristics and intercept differences
-:::
-
-## Blinder-Oaxaca Decomposition
-
-Here is an example using real data from Canada:
-
-- Labour Force Survey from September 2025
-- Restricted to people aged 35–54 with wages > 0
-- First examine summary statistics, then run a regular regression, then the decomposition
-
-## Wage Distribution by Gender
-
-```{r}
 library(tidyverse)
 library(janitor)
-library(modelsummary)
-library(oaxaca)
-
-
-lfs <- read_csv("pub0925.csv") %>%
-  clean_names() %>%
-  mutate(age_12 = as.numeric(age_12),
-         hrlyearn = hrlyearn/100,
-         gender = fct_recode(as.factor(gender), "Men" = "1", "Women" = "2"),
-         educ = fct_recode(as.factor(educ),"0-8 yrs" = "0", "Some HS" = "1", "HS Grad" = "2", "Some PS" = "3", "PS Diploma" = "4", "BA" = "5", ">BA" = "6"),
-         prov = fct_recode(as.factor(prov), "NL" = "10", "PEI" = "11", "NS" = "12", "NB" = "13", "QC" = "24", "ON" = "35", "MB" = "46",
-                           "SK" = "47", "AB" = "48", "BC" = "59"),
-         female = gender == "Women") %>%
-  filter(between(age_12, 5,8),
-         hrlyearn > 0)
-
-
-## Kernel density plot of male and female hourly earnings
-
-ggplot(lfs, aes(x=hrlyearn, group = gender, colour = gender)) +
-  geom_density() +
-  theme_minimal() +
-  labs(
-       subtitle = "Age 35-54, September 2025",
-       x = "Hourly Earnings",
-       y = "Density")
-```
-
-## Wage Distribution by Gender (Log Scale)
-
-```{r}
-ggplot(lfs, aes(x=log(hrlyearn), group = gender, colour = gender)) +
-  geom_density() +
-  theme_minimal() +
-  labs(
-       subtitle = "Age 35-54, September 2025",
-       x = "Hourly Earnings",
-       y = "Density")+
-  scale_x_continuous(
-    labels = function(x) round(exp(x), 0)   # converts log wages → wages
-  )
-
-```
-
-## Wage Distribution by Schooling and Gender
-
-```{r}
-ggplot(lfs, aes(x = educ, y = hrlyearn, fill = gender)) +
-  geom_boxplot(position = position_dodge(width = 0.8), outliers = FALSE) +
-  labs(
-    x = "Schooling Level",
-    y = "Wage",
-    fill = "Gender"
-  ) +
-  theme_bw()
-
-```
-
-## Wage Distribution by Province and Gender
-
-```{r}
-ggplot(lfs, aes(x = as.factor(prov), y = hrlyearn, fill = gender)) +
-  geom_boxplot(position = position_dodge(width = 0.8), outliers = FALSE) +
-  labs(
-    x = "Province",
-    y = "Wage",
-    fill = "Gender"
-  ) +
-  theme_bw()
-```
-
-## Blinder-Oaxaca Decomposition
-
-```{r}
-m1 <- lm(hrlyearn ~ gender, data = lfs)
-m2 <- lm(log(hrlyearn) ~ gender, data = lfs)
-m3 <- lm(log(hrlyearn) ~ gender + as.factor(age_12) + educ + as.factor(marstat) + as.factor(immig) + as.factor(union) + as.factor(prov), data = lfs)
-
-modelsummary(
-  list("Wage" = m1, "Log Wage" = m2, "Log Wage (with Controls)" = m3),
-  coef_map = c(
-    "genderWomen" = "Women"   # only show this coefficient
-  )
-)
-```
-
-## Blinder-Oaxaca Decomposition
-
-```{r}
-library(tibble)
 library(knitr)
 
-oaxaca<- oaxaca(log(hrlyearn) ~  as.factor(age_12) + educ + as.factor(marstat) + as.factor(immig) + as.factor(union) + as.factor(prov)|female, data = lfs)
+# Average hourly wages in 2024 from the book's Table 15.1 (Statistics Canada Tables 14-10-0064-01
+# and 14-10-0418-01, and a special tabulation of the 2024 LFS). The men and women row is ages
+# 25 to 54: it matches Table 14-10-0064-01 for that age group (see wage-gap-25-54.csv).
+# The columns are calculated here. The book prints 16.60 for the visible minority log ratio;
+# ln(39.35/34.69) x 100 is 12.60.
+gaps <- tribble(
+  ~groups,                                   ~w_high, ~w_low,
+  "Men vs. women",                             40.22,  35.33,
+  "Non-Indigenous vs. Indigenous (off reserve)", 35.17, 31.52,
+  "Not a visible minority vs. visible minority", 39.35, 34.69
+) %>%
+  mutate(wages  = sprintf("\\$%.2f vs. \\$%.2f", w_high, w_low),
+         diff   = sprintf("\\$%.2f", w_high - w_low),
+         ratio  = sprintf("%.2f", w_high / w_low),
+         logr   = sprintf("%.2f", 100 * log(w_high / w_low)),
+         more   = sprintf("%.1f%%", 100 * (w_high / w_low - 1)),
+         less   = sprintf("%.1f%%", 100 * (1 - w_low / w_high)))
 
-# Convert to data frame
-overall_twofold <- as.data.frame(oaxaca$twofold$overall)
-
-# Select the 0.5 weighting row (default symmetric decomposition)
-row <- overall_twofold[overall_twofold$group.weight == 0.5, ]
-
-# Build table WITHOUT standard errors
-tab <- tibble(
-  Component = c(
-    "Overall Difference",
-    "Explained (Endowments)",
-    "Unexplained (Coefficients)"
-  ),
-  Estimate = c(
-    row[["coef(explained)"]] + row[["coef(unexplained)"]],
-    row[["coef(explained)"]],
-    row[["coef(unexplained)"]]
-  )
-)
-
-kable(tab, digits = 3)
-
+kable(select(gaps, groups, wages, diff, ratio, logr, more, less),
+      col.names = c("Groups", "Average wages", "Difference", "Ratio",
+                    "Log ratio × 100", "First earns more", "Second earns less"),
+      align = c("l", "c", "c", "c", "c", "c", "c"))
 ```
 
-## Collider Bias
+- [Difference]{.fg style="color: #555;"} $w_2 - w_1$: the gap in dollars
+- [Ratio]{.fg style="color: #555;"} $w_2 / w_1$: how many times larger one average is, with no&nbsp;units
+- [Log ratio]{.fg style="color: #555;"} $\ln(w_2 / w_1)$: the difference in logs, roughly a percentage. Less accurate for big&nbsp;gaps
+- One gap, three percentages: men earn 13.8% more than women, women earn 12.2% less than men, and the log gap is 13.0. Always say which&nbsp;one
 
-- Sometimes researchers control for variables in a regression to adjust the wage gap
-  - What is the gap if we hold constant age, education, experience, occupation, industry, hours worked, etc.?
-- The idea is to compare people who are the same on all relevant characteristics
+::: {.notes}
+The men and women row is for workers aged 25 to 54. It matches Statistics Canada Table 14-10-0064-01 for that age group, which is where the next lecture's time series comes from. The book doesn't give the age range for the other two rows, so don't rank the rows against each other.
 
-::: {.callout-warning}
-## Collider Bias
-[Collider bias:]{.fg style="color: #c7254e;"} controlling for certain variables (like occupation) can actually **create bias** in discrimination estimates if those variables are themselves outcomes of discrimination
+A slip in the book: Table 15.1 prints the visible minority log ratio as 16.60, and the text calls it "nearly 17 percent" and the largest gap of the three. ln(39.35/34.69) × 100 is 12.60, so the visible minority gap is about the same size as the gap for women, not bigger. The other two rows are right.
+
+The Indigenous averages exclude people living on reserves: the LFS doesn't cover reserves. In 2024 the LFS defined men and women by gender. The book comes back to sex and gender in the evidence section.
+
+The "earns more" and "earns less" columns use different bases, which is why they differ. The log ratio sits between them. The bigger the gap, the more the three come apart.
 :::
 
-## Collider Bias
+# Sources of Wage Differentials: Economic Theories
 
-Example — the tech industry:
+## What Could Cause a Wage Gap?
 
-- Men and women have equal ability in the general population
-- Women face discrimination in tech, so to get the job they must have [very high ability]{.fg style="color: #c7254e;"}
-- Men can enter even with moderate ability
-- If you look at the wage gap in tech jobs, it might appear to [favour women]{.fg style="color: #5cb85c;"}
-  - In the same occupation, women will have higher ability because they had to overcome discrimination
-  - Comparing men and women within occupation **creates** ability bias
-
-## Collider Bias
-
-:::::: columns
-:::: {.column width="50%"}
-::: {layout="[[-1], [1], [-1]]"}
-![](images/google.png){fig-align="center"}
-:::
-::::
-
-::: {.column width="50%"}
-This happened at [Google]{.fg style="color: #2780e3;"}:
-
-- There was a complaint that women were being underpaid
-- An analysis found that **men** were underpaid
-- A perfect example of collider bias
-  - They looked within jobs
-  - Women of very high ability were selected into those jobs
-  - Their wages were higher because of that
-:::
-::::::
-
-## Collider Bias
-
-How to avoid collider bias:
-
-::: {.callout-tip}
-## Best Practice
-[Do not add variables that are outcomes of discrimination]{.fg style="color: #2780e3;"} to the regression
-
-- [Occupation]{.fg style="color: #c7254e;"} is often an outcome of discrimination
-- [Industry]{.fg style="color: #c7254e;"} may also be an outcome
-
-Instead include only [predetermined characteristics]{.fg style="color: #5cb85c;"}: things that are not affected by discrimination — mainly basic demographics, possibly education and experience
-:::
-
-## {background-color="#f0f4f8"}
-
-::: {style="text-align: center; font-size: 1.3em;"}
-**Discussion**
-
-In a Blinder-Oaxaca decomposition, the unexplained component is often interpreted as discrimination. Why might this interpretation overstate or understate the true amount of discrimination?
-:::
-
-# Additional Evidence on Gender Pay Gaps
-
-## Introduction
-
-- Significant statistical work has been done on this issue
-  - Why? Its importance and availability of data
-- We will briefly review some of the evidence here, with a focus on Canadian studies
-
-## Evidence
-
-Key findings:
-
-- Women in Canada earn about [60% of what men earn]{.fg style="color: #c7254e;"} (unconditional gap)
-- After controlling for characteristics, the gap [shrinks to about 85%]{.fg style="color: #555;"}
-- [Pay gap is smaller in the public sector]{.fg style="color: #5cb85c;"} — pay practices are more egalitarian in government
-- Gap has been [falling over time]{.fg style="color: #5cb85c;"} — many factors could contribute
-- Internationally, gaps are [smaller with stronger bargaining structures]{.fg style="color: #5cb85c;"}
-- Gap is [smaller the more competitive the industry]{.fg style="color: #5cb85c;"}
-
-## Evidence
-
-Additional findings:
-
-- [Occupational segregation does not explain a large part of the gap]{.fg style="color: #2780e3;"}
-  - Gap is explained more by *industry* than occupation
-- Women face [career penalties from family responsibilities]{.fg style="color: #c7254e;"}
-- [Glass ceilings]{.fg style="color: #c7254e;"} are an observed phenomenon
-  - At the top end of the pay distribution, gaps are larger
-  - Lots of international evidence of differences in career advancement
-- [Unions have a higher impact on women than men]{.fg style="color: #2780e3;"}
-  - Offset by the fact that women are less likely to be unionized
-
-## Evidence
-
-- [Mixed evidence on job-protected leave]{.fg style="color: #2780e3;"}
-  - Leave is good because it protects jobs for women
-  - But might make employers less likely to hire women in the first place
-  - Evidence shows it [lowers wages for women in the U.S.]{.fg style="color: #c7254e;"}
-  - In Canada it [increases job continuity]{.fg style="color: #5cb85c;"}
-- Some evidence that [gap grows with more work experience]{.fg style="color: #c7254e;"}
-  - Upon initial entry, gap is small
-  - Grows over time
-
-# Other Groups
-
-## Introduction
-
-- The same techniques used to analyze gender wage gaps can be used to estimate gaps for other groups
-- This is usually done by [race or ethnicity]{.fg style="color: #2780e3;"}
-  - U.S. studies have focused in particular on racial discrimination
-
-## Evidence for Other Groups
-
-[Indigenous peoples in Canada]{.fg style="color: #2780e3;"}:
-
-- About [85% of non-Indigenous wages]{.fg style="color: #c7254e;"} off reserve
-- Shrinks after controlling for characteristics
-
-[Ethnic-white wage gaps in Canada]{.fg style="color: #2780e3;"}:
-
-- Complicated by the fact that many non-white Canadians are also immigrants
-- Immigration has its own independent effect on wages
-- Controlling for this, gaps are very high — summarized on next slide
-
-## Evidence for Other Groups
-
-![](images/ben54842_tb1201.jpg){fig-align="center"}
-
-## Evidence for Other Groups
-
-[Evidence in the U.S.:]{.fg style="color: #2780e3;"}
-
-- Large literature on [Black-white wage gaps]{.fg style="color: #c7254e;"} — about 68% of white wages
-  - Shrinks when controlling for past test scores (measure of pre-market productivity)
-  - Pre-market discrimination also plays a large role
-  - Large component of discrimination remains
-- Gaps [favour Chinese and Southeast Asian workers]{.fg style="color: #5cb85c;"} — not the same in Canada
-
-## {background-color="#f0f4f8"}
-
-::: {style="text-align: center; font-size: 1.3em;"}
-**Discussion**
-
-If you were designing a single policy to reduce the gender pay gap, would you target demand-side discrimination (e.g., employer behaviour) or supply-side factors (e.g., occupational choice, human capital accumulation)? Why?
-:::
-
-# Policies to Combat Gender Discrimination
-
-## Introduction
-
-- Gender discrimination has been an issue for a long time
-- Several policies are enacted to combat it:
-  - [Equal pay]{.fg style="color: #2780e3;"}
-  - [Equal employment opportunity]{.fg style="color: #2780e3;"}
-  - [Policies to facilitate female employment]{.fg style="color: #2780e3;"}
-
-## Equal Pay
-
-[Pay equity:]{.fg style="color: #2780e3;"} requires that jobs which are substantially similar receive equal pay
-
-- Looks at very similar jobs; minor differences are allowed
-- Issue: deals with similar jobs in similar establishments — does not address equity issues across jobs/industries
-
-[Equal pay for equal work:]{.fg style="color: #2780e3;"} broadens the scope
-
-- Assigns points to jobs based on skill, effort, responsibility, working conditions
-- Jobs with similar points should receive similar pay
-- Can apply to different occupations, but still in same firm/industry
-
-## Equal Pay
-
-- Applies only to jobs that are predominantly male or female (>70%) — pay in female-dominated jobs adjusted to that of male-dominated jobs
-
-## Equal Pay
-
-:::::: columns
-:::: {.column width="50%"}
-::: {layout="[[-1], [1], [-1]]"}
-![](images/payequity.png){fig-align="center"}
-:::
-::::
-
-::: {.column width="50%"}
-Equal pay for equal work example:
-
-- Pay plotted against point scores
-- In this example, male dominated jobs have generally higher pay
-- Solutions could be:
-  - Raise female line to male line
-  - Raise female pay to male pay point-by-point for similar scores
-  - Raise female points to male line at each point value
-:::
-::::::
-
-## Equal Pay
-
-::: {.callout-note}
-Equal pay for equal work is based on [administrative concept of value]{.fg style="color: #2780e3;"} (points for skill, effort, responsibility, working conditions) — **not** based on economic (market) value
-
-- This is purposeful: market value reflects discrimination; administrative value tries to remove this
-:::
-
-## Equal Employment Opportunity
-
-- [Equal pay]{.fg style="color: #555;"} focused on equalizing wages
-- [Equal employment opportunity]{.fg style="color: #2780e3;"} focuses on equalizing [access to jobs]{.fg style="color: #2780e3;"}
-  - But by equalizing access, we also expect wages to equalize
-- Key initiative is [affirmative action]{.fg style="color: #2780e3;"} (aka employment equity)
-
-## Equal Employment Opportunity
+- [Workers:]{.fg style="color: #555;"} groups can differ in productive characteristics acquired before they enter the labour market, called [pre-market characteristics]{.fg style="color: #2780e3;"}. Education is the main&nbsp;one
+- [Markets:]{.fg style="color: #555;"} groups may work in markets that differ in how competitive they are, or in institutions like unions and minimum&nbsp;wages
+- [Firms:]{.fg style="color: #555;"} firms differ in technology and pay policies, so where a group works&nbsp;matters
 
 ::: {.callout-important}
-## Affirmative Action
-Generally involves [preferential treatment for minority groups]{.fg style="color: #2780e3;"}
-
-- Intended to overcome past and current discrimination
-- Designed to be used temporarily to restore balance
-
-In Canada:
-
-- Applies only to federal workforce (~10% of jobs)
-- Applies to four targeted groups: women, visible minorities, disabled persons, indigenous peoples
-- [Continues to be very controversial]{.fg style="color: #c7254e;"}
+## Key Definition
+**[Labour market discrimination]{.fg style="color: #2780e3;"}**: equally productive people paid different wages
 :::
 
-## Facilitating Policies
+- In the competitive model it shouldn't last: implication 2 was equal pay for equally productive workers ([Chapter&nbsp;11]{.fg style="color: #555;"})
+- Theories of discrimination try to explain why it arises, and why it&nbsp;persists
 
-Finally, there are policies that can help [facilitate women in the workforce]{.fg style="color: #5cb85c;"}:
+::: {.notes}
+Economists' definition is narrower than how most people use the word. It's about pay for equal productivity. Review Question 2 asks students to think about that difference.
 
-- [Parental leave]{.fg style="color: #2780e3;"}
-- [Child care subsidies]{.fg style="color: #2780e3;"}
-- [Flexible work arrangements]{.fg style="color: #2780e3;"}
+People can face discrimination on the basis of sex, race and ethnicity, national origin, age, gender identity and expression, sexual orientation, or political affiliation. It can happen in other markets too: housing, products, credit, and education and training. Its causes and consequences go well beyond economics. The economic models are useful because they show how markets can make discrimination worse, or wear it down.
 
-Canada has done well on the first two — expansion of child care subsidies recently is a good example
-
-## Facilitating Policies
-
-- Some consider [expanding unionization]{.fg style="color: #2780e3;"} to be a facilitating policy
-  - Unions bargain for greater pay and working conditions
-  - Expanding this to cover more women would help
-  - May also generate more power for women to argue for other types of legislation
-
-- [Removing pay secrecy]{.fg style="color: #2780e3;"} can also help
-  - If employees know what others are paid, they can better negotiate
-  - Pay secrecy tends to hide discrimination
-  - Some jurisdictions have passed laws banning pay secrecy
-
-## Preference and Attitudes
-
-- We saw that discrimination in part is due to [preferences and attitudes]{.fg style="color: #2780e3;"}
-  - Taste-based discrimination is one example
-- Could use public policy to try to change these attitudes:
-  - Public awareness campaigns
-  - Education programs
-- Not clear how well this works
-
-# Impact of Policies
-
-## Introduction
-
-- We have outlined the different anti-discrimination policies
-- How effective are these policies?
-- Relatively straightforward to analyze statistically
-  - Use Program Evaluation techniques
-  - Data generally available
-
-## Pay Equity
-
-::: {.callout-note}
-## Pay Equity Effectiveness
-- Generally [ineffective]{.fg style="color: #c7254e;"} in closing the gender gap
-- Some evidence of an impact in the UK
-- In the U.S., pay equity is difficult to disentangle from other civil rights legislation — effects are inconclusive
+The theories come in two families. Competitive theories work from the demand side or the supply side, and predict that competition should erode discriminatory wage gaps in the long run. Noncompetitive theories explain why gaps can persist.
 :::
 
-## Equal Pay for Equal Work
+## Taste-Based Discrimination {.smaller}
 
-- Analyzed mostly in the [public sector]{.fg style="color: #2780e3;"}
-- Recall the legislation is limited in scope
-  - Male/female dominated jobs in same firm/industry
-- Policy shown to close about [one-third of the gender gap in the public sector]{.fg style="color: #5cb85c;"}
-  - Limited evidence in the private sector
+::: {.callout-important}
+## Key Definition
+**[Taste-based discrimination]{.fg style="color: #2780e3;"}**: prejudice against members of a group, held by employers, co-workers or customers, who act as if dealing with that group carries an extra&nbsp;cost
+:::
 
-## Affirmative Action
+- Becker (1957): a prejudiced employer acts as if a group B worker costs&nbsp;$w_B(1 + d)$
+  - $w_B$ is the wage group B is paid; $d$ is the [discrimination coefficient]{.fg style="color: #2780e3;"}, a percentage
+  - [Example:]{.fg style="color: #555;"} $w_B = \$30$ and $d = 0.20$: the employer acts as if each hire costs $\$30 \times 1.20 = \$36$
+- [Prejudiced co-workers:]{.fg style="color: #555;"} act as if their own wage is only $w(1 - d)$ when they work alongside group B, so workplaces become [segregated]{.fg style="color: #c7254e;"}
+- [Prejudiced customers:]{.fg style="color: #555;"} group B workers are less likely to be in jobs that serve&nbsp;customers
+- These are [demand theories]{.fg style="color: #2780e3;"}: they lower the demand for group B labour below the demand for equally productive group A&nbsp;labour
 
-- Affirmative action is most prominent in the U.S.
-- Several studies have examined its effect:
-  - [Evidence that it helped employment opportunities of Black men]{.fg style="color: #5cb85c;"}
-    - Were the main targets of the legislation in earlier years
-  - In later years, [helped both Black men and women]{.fg style="color: #5cb85c;"}
-    - Targets were expanded in later years
+::: {.notes}
+The employer pays \$30, but behaves as if it pays \$36. The extra \$6 is a psychic cost, not money.
 
-## Facilitating Policies
+The book's own example uses \$15 and d = 0.10, which gives \$16.50.
 
-::: {.callout-note}
-## Evidence on Facilitating Policies
-- [Parental leave]{.fg style="color: #5cb85c;"} policies help create job continuity
-- [Subsidized child care]{.fg style="color: #5cb85c;"} increases female labour force participation — good evidence from Quebec
-- [Pay transparency]{.fg style="color: #5cb85c;"} reduces the gender gap by about 30% in academia — using evidence from the "sunshine list" in Ontario
-- ["Tenure clock stopping"]{.fg style="color: #c7254e;"} policies reduce tenure rates for women — unintended consequence: men can increase productivity
-- [Banning criminal history questions]{.fg style="color: #c7254e;"} hurt employment of Black men — increased use of discrimination
+A slip in the book: one sentence defines w in w(1 + d) as the wage of workers who are not discriminated against. Its numerical example and the end-of-chapter problems use the discriminated group's own wage, as here. Becker's model uses the group's own wage.
+
+Last year's slides used a d measured in dollars, subtracted in a utility function. The book's percentage version is simpler, and it's the one in Problems 1 and 2.
+:::
+
+## Whom Does a Prejudiced Firm Hire? {.smaller}
+
+- Groups A and B are equally productive, so each worker adds the same $MRP_N$ ([Chapter&nbsp;8]{.fg style="color: #555;"})
+- The firm hires whichever group looks cheaper to it. It hires group B only&nbsp;if
+
+$$w_B(1 + d) \le w_A \quad \Longleftrightarrow \quad \frac{w_B}{w_A} \le \frac{1}{1 + d}$$
+
+- [Example:]{.fg style="color: #555;"} $w_A = \$30$, $w_B = \$25$
+  - A firm with $d = 0.10$ sees a B worker as costing \$27.50. It hires&nbsp;B
+  - A firm with $d = 0.30$ sees \$32.50. It hires&nbsp;A
+- The result is [segregation]{.fg style="color: #c7254e;"}: firms with little prejudice hire group B, and more prejudiced firms hire group&nbsp;A
+- Prejudice is costly: the $d = 0.30$ firm pays \$30 for work it could get for \$25, so it earns [lower profits]{.fg style="color: #c7254e;"}
+
+::: {.notes}
+Because the two groups are perfect substitutes, each firm hires only one group, whichever looks cheaper after adding its psychic cost. A firm would hire both only if it were exactly indifferent, which for this example is d = 0.20, since 30/25 − 1 = 0.20.
+
+Last year's version said a prejudiced firm hires "fewer" women. With equally productive groups that are perfect substitutes, a firm that sees women as costlier hires none of them. That corner is why the model predicts segregated workplaces.
+:::
+
+## The Last Firm Hired Sets the Wage Gap {.smaller}
+
+:::: columns
+:::: {.column width="55%"}
+```{r echo=FALSE}
+#| message: false
+#| warning: false
+#| fig-width: 8
+#| fig-height: 6.4
+
+# Illustrative curves, not data. Relative demand for group B: flat at w_B/w_A = 1 for
+# non-discriminating firms up to N = 40, then falling as more prejudiced firms must be used.
+# S1: ratio = 0.4 + 0.02 N, which meets the flat part at N = 30.
+# S2: ratio = 0.2 + 0.01 N, which meets the falling part at N = 64, ratio = 0.84.
+demand <- tibble(N = c(0, 40, 100), ratio = c(1, 1, 0.6))
+supply <- bind_rows(
+  tibble(curve = "S[1]", N = c(10, 37.5)) %>% mutate(ratio = 0.4 + 0.02 * N),
+  tibble(curve = "S[2]", N = c(35, 90))   %>% mutate(ratio = 0.2 + 0.01 * N)
+)
+eq <- tibble(N = c(30, 64), ratio = c(1, 0.84))
+
+ggplot() +
+  geom_segment(data = eq, aes(x = N, xend = N, y = 0.5, yend = ratio),
+               linetype = "dotted", colour = "grey40") +
+  geom_segment(aes(x = 0, xend = 64, y = 0.84, yend = 0.84),
+               linetype = "dotted", colour = "grey40") +
+  geom_line(data = demand, aes(N, ratio), colour = "#2780e3", linewidth = 1.5) +
+  geom_line(data = supply, aes(N, ratio, group = curve), colour = "#f0ad4e", linewidth = 1.5) +
+  geom_point(data = eq, aes(N, ratio), size = 3.5, colour = "grey20") +
+  annotate("text", x = 37.5, y = 1.17, label = "S[1]", parse = TRUE,
+           colour = "#f0ad4e", size = 6.5, hjust = -0.2) +
+  annotate("text", x = 90, y = 1.12, label = "S[2]", parse = TRUE,
+           colour = "#f0ad4e", size = 6.5, hjust = -0.2) +
+  annotate("text", x = 98, y = 0.585, label = "Demand for B", colour = "#2780e3",
+           size = 5.5, hjust = 1, vjust = 1) +
+  annotate("text", x = 2, y = 1.03, label = "Firms with d = 0", colour = "grey30",
+           size = 5, hjust = 0) +
+  annotate("text", x = 66, y = 0.62, label = "More prejudiced firms", colour = "grey30",
+           size = 5, hjust = 0) +
+  scale_x_continuous(breaks = c(30, 64), labels = c(expression(N[1]), expression(N[2])),
+                     limits = c(0, 100), expand = expansion(mult = c(0, 0.02))) +
+  scale_y_continuous(breaks = c(0.84, 1), labels = c("0.84", "1"),
+                     limits = c(0.5, 1.2), expand = expansion(mult = c(0, 0.02))) +
+  labs(x = "Group B employment", y = expression(w[B] / w[A]),
+       caption = "Illustrative curves") +
+  theme_minimal(base_size = 16) +
+  theme(legend.position = "none", panel.grid = element_blank(),
+        axis.line = element_line(colour = "grey30"), axis.text = element_text(size = 17))
+```
+::::
+
+:::: {.column width="45%"}
+- Line up firms from least to most prejudiced. Demand for B is [flat at a ratio of 1]{.fg style="color: #5cb85c;"} while firms with $d = 0$ are still hiring, then falls
+- [Few B workers ($S_1$):]{.fg style="color: #555;"} all work at firms with $d = 0$, so there's [no gap]{.fg style="color: #5cb85c;"}
+- [More B workers ($S_2$):]{.fg style="color: #555;"} some must work at prejudiced firms, which hire them only at a&nbsp;[discount]{.fg style="color: #c7254e;"}
+- The [last firm hired]{.fg style="color: #2780e3;"} sets the gap: $w_B / w_A = 1/(1+d)$. Here $0.84$, so that firm's $d$ is about&nbsp;0.19
+- [Long run:]{.fg style="color: #555;"} firms with little prejudice have lower costs and grow. With free entry, competition drives discriminating firms&nbsp;out
+::::
+::::
+
+::: {.notes}
+This graph isn't in the book. It shows the book's short-run and long-run predictions in one picture.
+
+The gap depends on the prejudice of the marginal employer, not the average one. A few very prejudiced firms don't matter if there are enough firms with no prejudice to employ every group B worker.
+
+Every firm pays the market wage. Group B workers at a non-discriminating firm get the same w_B as those at a prejudiced firm. The prejudiced firms only hire B because the market ratio is below 1/(1 + d) for them.
+
+The long-run prediction needs some firms with no prejudice and free entry. If every employer is prejudiced, competition can shrink the gap only to what the least prejudiced firms require. Review Question 3 asks how this differs from statistical discrimination.
+:::
+
+## iClicker Question {background-color="#f0f4f8"}
+
+Groups A and B are equally productive. The market pays group A \$39 an hour and group B \$30. Three firms have discrimination coefficients against group B of $d = 0$ (Firm X), $d = 0.27$ (Firm Y) and $d = 0.40$ (Firm Z). Which firms hire group B&nbsp;workers?
+
+A\) Only X, because any firm with $d > 0$ refuses to hire group B\
+B) X and Y, because $\$30(1 + d)$ is below \$39 for both\
+C) All three, because group B workers cost less than group A workers\
+D) Only X, because B is paid about 23% less than A, and Y's $d$ of 0.27 is more than that\
+E) All three, but Z pays its group B workers less than \$30 to make up for its prejudice
+
+::: {.notes}
+Answer: B. The cost each firm acts as if it pays for a B worker: X \$30, Y \$30 × 1.27 = \$38.10, Z \$30 × 1.40 = \$42. Only Z's is above \$39, so Z hires group A. A firm is indifferent when \$30(1 + d) = \$39, at d = 0.30.
+
+D uses the wrong base: B is paid 9/39 = 23% less than A, but A is paid 9/30 = 30% more than B, and 30% is the comparison that matters, since w_B(1 + d) ≤ w_A means d ≤ w_A/w_B − 1. A treats prejudice as all or nothing, when it's a question of degree. C ignores d. E forgets that every firm pays the market wage: prejudice changes whom a firm hires, not what it pays.
+:::
+
+## Statistical Discrimination {.smaller}
+
+::: {.callout-important}
+## Key Definition
+**[Statistical discrimination]{.fg style="color: #2780e3;"}**: judging individual workers by the average of their group, when individual productivity is costly to&nbsp;observe
+:::
+
+- Arrow (1973) and Phelps (1972). Like taste-based discrimination, it's a [demand theory]{.fg style="color: #2780e3;"}, but no prejudice is needed. It can raise profits, so competition need not remove&nbsp;it
+- A simple model: the firm sees a score $x$ (a test, a résumé, an interview) and predicts productivity $q$ from it
+
+$$E[q \mid x] = (1 - \alpha)\,\bar q + \alpha\,x \qquad w(x) = p \times E[q \mid x]$$
+
+- [$\bar q$:]{.fg style="color: #555;"} the group's average productivity
+- [$\alpha$:]{.fg style="color: #555;"} how reliable the score is. At $\alpha = 0$ the firm ignores it and pays the group average; at $\alpha = 1$ it pays the&nbsp;score
+- The flip side is [signalling]{.fg style="color: #2780e3;"} ([Chapter&nbsp;14]{.fg style="color: #555;"}): productive workers want to show it. A group whose signals are harder to send, or read differently, is at a&nbsp;disadvantage
+
+::: {.notes}
+The book describes statistical discrimination in words. The formula is one standard way to write it down, and it gives the two graphs on the next slide.
+
+Why α < 1: a test or an interview is a noisy measure of productivity. When the score is noisy, the best prediction leans toward the group average. If one group's scores are noisier, the firm leans more on that group's average.
+
+The book's summary contrasts this with taste-based discrimination: statistical discrimination can persist in the long run, because a firm that does it isn't giving up profit. That's half of Review Question 3.
+:::
+
+## Noisier Signals vs. Lower Group Averages {.smaller}
+
+```{r echo=FALSE}
+#| message: false
+#| warning: false
+#| fig-width: 14
+#| fig-height: 5.6
+
+# Illustrative lines from w(x) = p[(1 - alpha) qbar + alpha x] with p = 1.
+# Left: qbar = 10 for both groups, alpha = 0.8 for A and 0.4 for B.
+# Right: alpha = 0.6 for both, qbar = 10 for A and 8 for B, so the gap is (1 - 0.6)(10 - 8) = 0.8.
+panel_names <- c("Same average, noisier signal for B", "Same signal quality, lower average for B")
+signal <- bind_rows(
+  tibble(panel = panel_names[1], group = "Group A", x = c(4, 16)) %>% mutate(w = 0.2 * 10 + 0.8 * x),
+  tibble(panel = panel_names[1], group = "Group B", x = c(4, 16)) %>% mutate(w = 0.6 * 10 + 0.4 * x),
+  tibble(panel = panel_names[2], group = "Group A", x = c(4, 16)) %>% mutate(w = 0.4 * 10 + 0.6 * x),
+  tibble(panel = panel_names[2], group = "Group B", x = c(4, 16)) %>% mutate(w = 0.4 * 8 + 0.6 * x)
+) %>% mutate(panel = factor(panel, levels = panel_names))
+
+line_labels <- tibble(
+  panel = factor(panel_names[c(1, 1, 2, 2)], levels = panel_names),
+  group = c("Group A", "Group B", "Group A", "Group B"),
+  x = 16.2, w = c(14.8, 12.4, 13.6, 12.8)
+)
+notes_df <- tibble(
+  panel = factor(panel_names[c(1, 1, 2)], levels = panel_names),
+  x = c(13, 6.2, 13.8), w = c(9.6, 10.6, 8.6),
+  label = c("B paid less", "B paid more", "B paid less at every score")
+)
+
+ggplot(signal, aes(x, w, colour = group)) +
+  geom_vline(data = tibble(panel = factor(panel_names[1], levels = panel_names)),
+             aes(xintercept = 10), linetype = "dotted", colour = "grey50") +
+  geom_line(linewidth = 1.5) +
+  geom_text(data = line_labels, aes(label = group), hjust = 0, size = 5.5) +
+  geom_text(data = notes_df, aes(label = label), colour = "grey30", size = 5) +
+  facet_wrap(~ panel) +
+  scale_colour_manual(values = c("Group A" = "#2780e3", "Group B" = "#f0ad4e")) +
+  scale_x_continuous(breaks = 10, labels = "Group average", limits = c(4, 18.5)) +
+  scale_y_continuous(breaks = NULL) +
+  labs(x = "Score, x", y = "Wage, w(x)") +
+  theme_minimal(base_size = 16) +
+  theme(legend.position = "none", panel.grid = element_blank(),
+        axis.line = element_line(colour = "grey30"),
+        strip.text = element_text(size = 17, face = "bold"))
+```
+
+- [Left:]{.fg style="color: #555;"} equal averages, but B's score is less reliable. B is paid less for high scores and more for low ones, and the two groups' [average pay is the same]{.fg style="color: #2780e3;"}
+- [Right:]{.fg style="color: #555;"} equal reliability, but a lower average for B. B is paid less at every score, by $p(1-\alpha)(\bar q_A - \bar q_B)$. A lower average can itself reflect discrimination before workers enter the&nbsp;market
+
+::: {.notes}
+Left panel: the lines cross at the group average. A high-scoring B worker is pulled down toward the average, and a low-scoring one is pulled up. With equal averages, those cancel out, so on its own a noisier signal doesn't create a gap in average pay. Last year's slides said it did. Getting an average gap out of noisy signals takes something more. For example, if the payoff to building skills is smaller for group B, B may invest less. That idea is outside the book.
+
+Right panel: the gap is the same at every score. With α = 0.6 and averages 10 and 8, it's 0.4 × 2 = 0.8. Last year's graph labelled this gap as the difference in averages itself, which is only right if the score carries no information at all.
+
+Where would different averages come from? Possibly differences in education and training before entering the market, which may themselves come from discrimination. Last year's slides suggested prejudice or biased tests as reasons for noisier signals; neither is in the book.
+:::
+
+## iClicker Question {background-color="#f0f4f8"}
+
+Firms pay $E[q \mid x] = (1 - \alpha)\bar q + \alpha x$. Groups A and B both have $\bar q = \$30$, but the interview is more reliable for A ($\alpha = 0.9$) than for B ($\alpha = 0.5$). A firm switches to a longer interview that is just as reliable for B as for A ($\alpha = 0.9$ for both). What happens to group B's&nbsp;pay?
+
+A\) Every group B worker is paid more, so B's average pay rises\
+B) Nothing changes, because B's average productivity is the same as before\
+C) High-scoring B workers are paid less, low-scoring B workers more, and B's average doesn't&nbsp;change\
+D) High-scoring B workers are paid more, low-scoring B workers less, and B's average doesn't&nbsp;change\
+E) High-scoring B workers are paid more and low-scoring B workers less, so B's average rises
+
+::: {.notes}
+Answer: D. A B worker scoring \$40 was paid 0.5(30) + 0.5(40) = \$35 and is now paid 0.1(30) + 0.9(40) = \$39. One scoring \$20 drops from \$25 to \$21. The better test stops pulling B workers toward their group average, so high scorers gain and low scorers lose. Scores average out to \$30 either way, so B's average pay stays \$30.
+
+A and E carry over last year's idea that a noisier signal lowers a group's average pay. It doesn't, when the averages are equal. E gets the individuals right and the average wrong. C has the weights backwards: a noisier signal pulls high scorers down, so making it reliable raises them. B ignores how much weight the score gets.
+:::
+
+## The Crowding Hypothesis {.smaller}
+
+:::: columns
+:::: {.column width="55%"}
+```{r echo=FALSE}
+#| message: false
+#| warning: false
+#| fig-width: 8
+#| fig-height: 6.4
+
+# Illustrative curves, not data. Both markets have demand w = 30 - N/2. With no barriers,
+# supply is w = N/2 in each, so N = 30 and w = 15. Barriers move 10 units of group B labour
+# from other jobs into the jobs open to B: supply becomes w = (N - 10)/2 there (N = 35,
+# w = 12.5) and w = (N + 10)/2 elsewhere (N = 25, w = 17.5).
+crowd_panels <- c("Jobs open to group B", "Other jobs")
+crowd_lines <- bind_rows(
+  tibble(panel = crowd_panels, curve = "D") %>% crossing(N = c(10, 50)) %>% mutate(w = 30 - N / 2),
+  tibble(panel = crowd_panels, curve = "S0") %>% crossing(N = c(10, 50)) %>% mutate(w = N / 2),
+  tibble(panel = crowd_panels[1], curve = "S1", N = c(20, 60)) %>% mutate(w = (N - 10) / 2),
+  tibble(panel = crowd_panels[2], curve = "S1", N = c(10, 40)) %>% mutate(w = (N + 10) / 2)
+) %>% mutate(panel = factor(panel, levels = crowd_panels))
+crowd_eq <- tibble(panel = factor(crowd_panels, levels = crowd_panels),
+                   N = c(35, 25), w = c(12.5, 17.5),
+                   lx = c(11, 11), ly = c(10.4, 19.6),
+                   label = c("w = 12.5", "w = 17.5"))
+
+ggplot(crowd_lines, aes(N, w, group = curve)) +
+  geom_hline(yintercept = 15, linetype = "dotted", colour = "grey50") +
+  geom_segment(data = crowd_eq, aes(x = 10, xend = N, y = w, yend = w), inherit.aes = FALSE,
+               linetype = "dotted", colour = "grey20", linewidth = 0.8) +
+  geom_line(aes(colour = curve, linetype = curve), linewidth = 1.4) +
+  geom_point(data = crowd_eq, aes(N, w), inherit.aes = FALSE, size = 3.5) +
+  geom_text(data = crowd_eq, aes(lx, ly, label = label), inherit.aes = FALSE,
+            hjust = 0, size = 5.5) +
+  facet_wrap(~ panel, ncol = 1) +
+  scale_colour_manual(values = c(D = "#2780e3", S0 = "#f0ad4e", S1 = "#f0ad4e")) +
+  scale_linetype_manual(values = c(D = "solid", S0 = "dashed", S1 = "solid")) +
+  scale_x_continuous(breaks = NULL, limits = c(10, 60)) +
+  scale_y_continuous(breaks = 15, labels = "15", limits = c(0, 26)) +
+  labs(x = "Employment", y = "Wage",
+       caption = "Illustrative curves. Dashed: supply with no barriers") +
+  theme_minimal(base_size = 16) +
+  theme(legend.position = "none", panel.grid = element_blank(),
+        axis.line = element_line(colour = "grey30"),
+        strip.text = element_text(size = 16, face = "bold"))
+```
+::::
+
+:::: {.column width="45%"}
+::: {.callout-important}
+## Key Definition
+**[Crowding hypothesis]{.fg style="color: #2780e3;"}**: a group is limited to a narrow set of occupations, and the extra supply lowers wages&nbsp;there
+:::
+
+- A [supply theory]{.fg style="color: #2780e3;"}: the gap comes from where group B can work, not from what employers&nbsp;pay
+- Edgeworth (1922); Sorensen (1990)
+- Everyone is paid their marginal product. But crowded jobs have a [lower marginal product]{.fg style="color: #c7254e;"}, so they pay&nbsp;less
+- [Example:]{.fg style="color: #555;"} until 1955, married women couldn't be employed in Canada's federal civil&nbsp;service
+- Formal bans are gone, but higher costs of working in some jobs or places can still concentrate&nbsp;supply
+::::
+::::
+
+::: {.notes}
+This is Chapter 11's supply shift run in two markets at once. Barriers push group B workers out of the other jobs and into the jobs open to them. Supply rises in one market and falls in the other. The wage falls from 15 to 12.5 where B is crowded in, and rises to 17.5 elsewhere. Equally productive workers end up with different wages, and no employer is prejudiced.
+
+Edgeworth proposed the idea to explain why women earned less than men. Sorensen formalized the idea that women are segregated into "female-type" jobs. The tendency for groups to cluster in certain jobs is often called occupational segregation, and it applies to other groups too, not only women.
+
+Review Question 4 asks for an industry where supply-side discrimination might explain a gap.
+:::
+
+## If Discrimination Is Costly, Why Do Gaps Last? {.smaller}
+
+- Becker's model predicts competition [wears discrimination down]{.fg style="color: #5cb85c;"}, and some evidence supports&nbsp;that:
+  - [Banks:]{.fg style="color: #555;"} US deregulation cut men's wages 12% and women's 3%, as competition took away rents that had gone mostly to men ([Chapter&nbsp;11]{.fg style="color: #555;"})
+  - [Belgium:]{.fg style="color: #555;"} applicants with Turkish-sounding names were invited to interviews as often as Flemish applicants where vacancies were hard to fill, and half as often where they weren't (Baert et al.&nbsp;2015)
+- But gaps do last. [Noncompetitive theories]{.fg style="color: #2780e3;"} explain why
+
+::: {.callout-important}
+## Key Definition
+**[Queuing theories]{.fg style="color: #2780e3;"}**: when some firms pay more than the market wage, more workers want those jobs than there are jobs. Firms ration the jobs from the queue, and can ration them by discrimination or&nbsp;[nepotism]{.fg style="color: #2780e3;"}
+:::
+
+- [Why pay above the market wage?]{.fg style="color: #555;"} [Efficiency wages]{.fg style="color: #2780e3;"} that raise effort, morale or retention; unions; minimum wages; or sharing profits with workers, as in rent sharing ([Chapter&nbsp;11]{.fg style="color: #555;"})
+- Statistical discrimination can last too, since a firm doesn't lose profit by&nbsp;it
+
+::: {.notes}
+The book's Exhibit 15.1 lists several studies finding that private employers discriminate less when their product markets are more competitive. Black and Strahan's bank study is one; we saw it in Chapter 11. The men's and women's wage cuts are from that study.
+
+The Belgian study is a correspondence study: fictitious résumés sent to employers. We get to that method next lecture. The exhibit also mentions a Swedish study where women's share of employment rose after inefficient firms were taken over by more efficient ones.
+
+Nepotism is favouring one group, which disadvantages the group that isn't favoured.
+
+We skipped Chapter 12, so nothing here depends on employers having power to set wages. Queuing only needs some jobs that pay more than the market wage. We met efficiency wages briefly in Chapter 1.
+:::
+
+# Methods to Measure the Sources of Wage Differentials
+
+## Why Is Discrimination Hard to Measure? {.smaller}
+
+- Discrimination is equal productivity, unequal pay. But [productivity is hard to observe]{.fg style="color: #c7254e;"}
+  - Data record years of school and credentials, not the quality of the schooling or the effort put in
+  - Unmeasured factors like these are called [unobserved heterogeneity]{.fg style="color: #2780e3;"}
+- [Pay is hard to observe too:]{.fg style="color: #555;"} some workers take lower wages in exchange for flexible hours or leave. Those are [compensating differentials]{.fg style="color: #2780e3;"} ([Chapter&nbsp;11]{.fg style="color: #555;"})
+- When two explanations fit the same facts, they are [observationally equivalent]{.fg style="color: #2780e3;"}
+  - [Example:]{.fg style="color: #555;"} do women earn less because they are less productive, or because caregiving makes flexible, lower-paid jobs worth more to&nbsp;them?
+- Telling them apart takes an [identification strategy]{.fg style="color: #2780e3;"}: an experiment or audit study. Without one, we can still describe the gap with a&nbsp;decomposition
+- It's the same problem as ability bias in the return to schooling ([Chapter&nbsp;14]{.fg style="color: #555;"})
+
+::: {.notes}
+The book cross-references compensating differentials to Chapter 12. We covered them in Chapter 11.
+
+The link to Chapter 14: there, unmeasured ability that goes with schooling biased the estimated return to schooling. Here, anything unmeasured that differs between groups and affects pay ends up looking like a difference in pay for the same characteristics.
+
+Experiments and audit studies try to make sure unobserved characteristics are balanced between the groups. Decompositions can't do that. They describe how much of a gap our measured characteristics account for.
+:::
+
+## The Oaxaca Decomposition {.smaller}
+
+- Blinder (1973) and Oaxaca (1973). It uses the earnings regression from [Chapter&nbsp;14]{.fg style="color: #555;"}
+- Estimate one regression for men (M) and one for women (F). At the sample averages, OLS gives each group's average log&nbsp;wage:
+
+$$\overline{\ln w}_M = \hat\beta_M \bar X_M \qquad \overline{\ln w}_F = \hat\beta_F \bar X_F$$
+
+- The [counterfactual]{.fg style="color: #2780e3;"}: women's characteristics paid at men's rates, $\hat\beta_M \bar X_F$. Add and subtract&nbsp;it:
+
+$$\overline{\ln w}_M - \overline{\ln w}_F = \underbrace{\hat\beta_M(\bar X_M - \bar X_F)}_{\text{explained}} + \underbrace{(\hat\beta_M - \hat\beta_F)\,\bar X_F}_{\text{unexplained}}$$
+
+::: {.callout-important}
+## Key Definitions
+**[Explained]{.fg style="color: #2780e3;"}** (composition): the part due to differences in measured characteristics, paid at the same rates
+
+**[Unexplained]{.fg style="color: #2780e3;"}** (structure): the part due to paying the same characteristics differently. $X$ includes a constant, so the gap in intercepts lands&nbsp;here
+:::
+
+::: {.notes}
+X is the list of productive characteristics, β the pay rates for them. The bar means a sample average and the hat means an estimate.
+
+Why the first line works: OLS makes the average predicted value equal the average of the dependent variable. So plugging the average characteristics into each group's regression gives that group's average log wage.
+
+"Composition" because it depends on who is in each group; "structure" because how the market pays characteristics is often called the wage structure.
+
+The decomposition is of the gap in average log wages. That isn't quite the log of the ratio of average wages from the first section, but they are close.
+:::
+
+## The Decomposition in a Picture {.smaller}
+
+:::: columns
+:::: {.column width="55%"}
+```{r echo=FALSE}
+#| message: false
+#| warning: false
+#| fig-width: 8
+#| fig-height: 6.4
+
+# Illustrative lines after the book's Figure 15.1: ln w_M = 2.0 + 0.10 X, ln w_F = 1.9 + 0.07 X,
+# with X_F = 10 and X_M = 13. A = (10, 2.6), B = (10, 3.0), C = (13, 3.0), D = (13, 3.3).
+pay <- tibble(X = c(4, 17)) %>%
+  mutate(Men = 2.0 + 0.10 * X, Women = 1.9 + 0.07 * X) %>%
+  pivot_longer(-X, names_to = "group", values_to = "lnw")
+pts <- tibble(X = c(10, 10, 13, 13), lnw = c(2.6, 3.0, 3.0, 3.3), label = c("A", "B", "C", "D"),
+              nx = c(-0.45, -0.45, 0.35, -0.35))
+
+ggplot() +
+  geom_segment(aes(x = 10, xend = 10, y = 2.15, yend = 3.0), linetype = "dashed", colour = "grey50") +
+  geom_segment(aes(x = 13, xend = 13, y = 2.15, yend = 3.3), linetype = "dashed", colour = "grey50") +
+  geom_segment(aes(x = 10, xend = 13, y = 3.0, yend = 3.0), linetype = "dotted", colour = "grey50") +
+  geom_line(data = pay, aes(X, lnw, colour = group), linewidth = 1.5) +
+  geom_segment(aes(x = 9.6, xend = 9.6, y = 2.6, yend = 3.0), colour = "#c7254e", linewidth = 1.3,
+               arrow = arrow(ends = "both", length = unit(0.1, "inches"))) +
+  geom_segment(aes(x = 13.6, xend = 13.6, y = 3.0, yend = 3.3), colour = "#2780e3", linewidth = 1.3,
+               arrow = arrow(ends = "both", length = unit(0.1, "inches"))) +
+  geom_point(data = pts, aes(X, lnw), size = 3.5) +
+  geom_text(data = pts, aes(X + nx, lnw, label = label), size = 6, fontface = "bold") +
+  annotate("text", x = 9.3, y = 2.66, label = "Unexplained", hjust = 1, size = 5.5, colour = "#c7254e") +
+  annotate("text", x = 13.9, y = 3.15, label = "Explained", hjust = 0, size = 5.5, colour = "#2780e3") +
+  annotate("text", x = 17, y = 3.78, label = "Men", hjust = 1, size = 5.5, colour = "grey20") +
+  annotate("text", x = 17, y = 2.9, label = "Women", hjust = 1, size = 5.5, colour = "grey20") +
+  scale_colour_manual(values = c(Men = "grey20", Women = "grey55")) +
+  scale_x_continuous(breaks = c(10, 13), labels = c(expression(bar(X)[F]), expression(bar(X)[M]))) +
+  scale_y_continuous(breaks = c(2.6, 3.3), labels = c(expression(bar(ln~w)[F]), expression(bar(ln~w)[M]))) +
+  coord_cartesian(xlim = c(4, 17.5), ylim = c(2.15, 3.85), expand = FALSE) +
+  labs(x = "Productive characteristics, X", y = "Log wage",
+       caption = "Illustrative lines, after Benjamin et al. (2026), Figure 15.1") +
+  theme_minimal(base_size = 16) +
+  theme(legend.position = "none", panel.grid = element_blank(),
+        axis.line = element_line(colour = "grey30"), axis.text = element_text(size = 17))
+```
+::::
+
+:::: {.column width="45%"}
+- Each line is a group's pay schedule. The men's line is higher and&nbsp;steeper
+- [A:]{.fg style="color: #555;"} women's average log wage. [D:]{.fg style="color: #555;"} men's
+- [B:]{.fg style="color: #555;"} the counterfactual, women's characteristics on the men's&nbsp;line
+- [AB:]{.fg style="color: #555;"} unexplained. Same characteristics, different&nbsp;pay
+- [CD:]{.fg style="color: #555;"} explained. Men have more $X$, paid at men's&nbsp;rates
+- The total gap is $AB + CD$
+::::
+::::
+
+::: {.notes}
+Here the unexplained part is 0.4 and the explained part 0.3, so the total gap is 0.7. The numbers are made up to make the picture clear; they aren't realistic.
+
+Without discrimination, pay differences would come only from differences in X, not from differences in the pay schedules. That's why the unexplained part is the place to look for discrimination, though, as we'll see, not proof of it.
+
+Last year's slide used an older edition's version of this figure, which labelled AB "discrimination". The 2026 book calls it the structure, or unexplained, part.
+:::
+
+## A Worked Example {.smaller}
+
+:::: columns
+:::: {.column width="45%"}
+Regressions of log hourly wages on years of education and experience:
+
+| | Constant | Education | Experience |
+|:--|:--:|:--:|:--:|
+| Men | 2.40 | 0.06 | 0.02 |
+| Women | 2.30 | 0.07 | 0.01 |
+
+Average characteristics:
+
+| | Education | Experience |
+|:--|:--:|:--:|
+| Men | 14 | 20 |
+| Women | 15 | 15 |
+
+- Women have more education and less&nbsp;experience
+::::
+
+:::: {.column width="55%"}
+- [Men:]{.fg style="color: #555;"} $2.40 + 0.06(14) + 0.02(20) = 3.64$, about \$38 an hour
+- [Women:]{.fg style="color: #555;"} $2.30 + 0.07(15) + 0.01(15) = 3.50$, about \$33
+- [Gap:]{.fg style="color: #555;"} $3.64 - 3.50 = 0.14$, so men earn about 15% more
+- [Counterfactual:]{.fg style="color: #555;"} $2.40 + 0.06(15) + 0.02(15) = 3.60$
+
+::: {.callout-tip}
+## The Decomposition
+- [Explained:]{.fg style="color: #555;"} $3.64 - 3.60 = 0.04$ (29%). Education $-0.06$, [experience $+0.10$]{style="white-space: nowrap;"}
+- [Unexplained:]{.fg style="color: #555;"} $3.60 - 3.50 = 0.10$ (71%)
+:::
+
+- More education for women [narrows]{.fg style="color: #5cb85c;"} the gap; more experience for men [widens]{.fg style="color: #c7254e;"} it
+::::
+::::
+
+::: {.notes}
+The pieces of the explained part: 0.06 × (14 − 15) = −0.06 for education, and 0.02 × (20 − 15) = +0.10 for experience. The unexplained part, piece by piece: intercepts 2.40 − 2.30 = 0.10, education (0.06 − 0.07) × 15 = −0.15, experience (0.02 − 0.01) × 15 = +0.15. Total 0.10.
+
+Interpreting it: paying women's characteristics at men's rates would close 0.10 of the gap, the unexplained part. The remaining 0.04 is the difference in characteristics, valued at men's rates. Don't read it as what would happen if women had men's characteristics at their own rates: at women's rates the gap would widen by 0.02, as the next paragraph shows.
+
+The choice of counterfactual matters. With women's pay rates as the reference, the counterfactual is 2.30 + 0.07(14) + 0.01(20) = 3.48. The explained part becomes 3.48 − 3.50 = −0.02, and the unexplained part 3.64 − 3.48 = 0.16. The explained part even changes sign. Men's rates are the usual choice, on the argument that discrimination would show up in women's pay structure, so men's is the better guess at non-discriminatory pay.
+
+The book has a different worked example with four characteristics. Its gap is 0.26: 0.11 explained and 0.15 unexplained. The book reads 0.26 as "26 percent"; exactly, it's about 30%. This example uses new numbers so students see two.
+:::
+
+## iClicker Question {.smaller background-color="#f0f4f8"}
+
+Log wage regressions and average characteristics:
+
+| | Constant | Experience | Degree (0/1) | Average experience | Share with a degree |
+|:--|:--:|:--:|:--:|:--:|:--:|
+| Men | 2.50 | 0.03 | 0.25 | 20 | 0.30 |
+| Women | 2.45 | 0.02 | 0.30 | 16 | 0.40 |
+
+The gap in average log wages is $3.175 - 2.890 = 0.285$. With women's characteristics paid at men's rates as the counterfactual, how much of the gap is&nbsp;explained?
+
+A\) 0.190\
+B) 0.120\
+C) 0.095\
+D) 0.050\
+E) 0.145
+
+::: {.notes}
+Answer: C. Counterfactual: 2.50 + 0.03(16) + 0.25(0.40) = 3.08. Explained: 3.175 − 3.08 = 0.095. Unexplained: 3.08 − 2.89 = 0.19. Piece by piece: experience 0.03 × (20 − 16) = +0.12, degree 0.25 × (0.30 − 0.40) = −0.025.
+
+A is the unexplained part. B counts experience only and forgets that women's higher degree share narrows the gap. D uses women's coefficients (the other counterfactual): 0.02(4) + 0.30(−0.10) = 0.05. E pairs women's intercept with men's slopes (counterfactual 3.03). The constant is one of the pay rates, so it goes with men's coefficients.
+:::
+
+<!-- Lecture 2 -->
+
+## Men's and Women's Wages, Ages 35–54 {.smaller}
+
+:::: columns
+:::: {.column width="60%"}
+```{r echo=FALSE}
+#| message: false
+#| warning: false
+#| fig-width: 8.6
+#| fig-height: 6.4
+
+# September 2025 LFS public use microdata file. Unweighted, at Justin's choice.
+# HRLYEARN is in cents. AGE_12 codes 05 to 08 are ages 35 to 54.
+lfs <- read_csv("pub0925.csv", show_col_types = FALSE) %>%
+  clean_names() %>%
+  mutate(age_12 = as.numeric(age_12),
+         wage   = hrlyearn / 100,
+         lw     = log(wage),
+         sex    = if_else(gender == 2, "Women", "Men"),
+         across(c(educ, union, naics_21, noc_10, noc_43), factor),
+         age_f  = factor(age_12)) %>%
+  filter(wage > 0)
+
+lfs_3554 <- filter(lfs, between(age_12, 5, 8))
+
+wage_breaks <- c(15, 25, 40, 65, 100)
+
+ggplot(lfs_3554, aes(lw, colour = sex)) +
+  geom_density(linewidth = 1.4) +
+  scale_colour_manual(values = c(Men = "#2780e3", Women = "#f0ad4e"), name = NULL) +
+  scale_x_continuous(breaks = log(wage_breaks), labels = scales::dollar(wage_breaks)) +
+  coord_cartesian(xlim = log(c(12, 130))) +
+  labs(x = "Hourly wage (log scale)", y = "Density",
+       subtitle = "Employees aged 35–54, September 2025, unweighted",
+       caption = "Source: Statistics Canada, Labour Force Survey, September 2025 PUMF") +
+  theme_minimal(base_size = 16) +
+  theme(legend.position = "top", panel.grid.minor = element_blank())
+```
+::::
+
+:::: {.column width="40%"}
+- 25,233 employees: 12,294 men and 12,939&nbsp;women
+- [Average wage:]{.fg style="color: #555;"} \$42.74 for men, \$37.71 for&nbsp;women
+- [Average log wage:]{.fg style="color: #555;"} 3.651 and 3.529, a gap of [0.122]{.fg style="color: #2780e3;"}
+- Men earn 13.3% more, or women earn 11.8%&nbsp;less
+- The two distributions overlap a lot. The women's is shifted&nbsp;left
+::::
+::::
+
+::: {.notes}
+The data are the September 2025 LFS public use file you've already used. Everything here is unweighted, so the numbers won't exactly match Statistics Canada's published averages. With the survey weights, average wages are \$45.07 for men and \$39.20 for women, and the log gap is 0.136.
+
+Why ages 35 to 54: it's past the early career, when gaps are small. The book's Figure 15.2 uses 25 to 54. For 25 to 54 in this file, the unweighted log gap is 0.098 (0.106 weighted), and average wages are \$40.08 and \$36.07.
+
+The log scale spreads out the low wages and squeezes the high ones, so the shapes are easier to compare. The gap of 0.122 is the difference in average log wages, which is what the decomposition splits.
+:::
+
+## Decomposing the LFS Gap {.smaller}
+
+```{r echo=FALSE}
+#| message: false
+#| warning: false
+
+# Oaxaca decomposition with men's coefficients as the reference, as in the algebra:
+# fit the men's regression, predict for women, and compare averages.
+decompose <- function(controls) {
+  men   <- filter(lfs_3554, sex == "Men")
+  women <- filter(lfs_3554, sex == "Women")
+  fit_m <- lm(reformulate(controls, response = "lw"), data = men)
+  cf    <- mean(predict(fit_m, newdata = women))  # women's characteristics, men's pay rates
+  tibble(gap = mean(men$lw) - mean(women$lw),
+         explained = mean(men$lw) - cf,
+         unexplained = cf - mean(women$lw))
+}
+
+specs <- list(
+  "Age, education"                         = c("age_f", "educ"),
+  "+ union, industry, 10 occupation groups" = c("age_f", "educ", "union", "naics_21", "noc_10"),
+  "+ union, industry, 43 occupation groups" = c("age_f", "educ", "union", "naics_21", "noc_43")
+)
+
+oaxaca_tab <- map_dfr(specs, decompose, .id = "controls") %>%
+  mutate(across(c(gap, explained, unexplained), ~ sprintf("%.3f", .x), .names = "{.col}_txt"),
+         explained_txt   = sprintf("%.3f (%.0f%%)", explained, 100 * explained / gap),
+         unexplained_txt = sprintf("%.3f (%.0f%%)", unexplained, 100 * unexplained / gap))
+
+kable(select(oaxaca_tab, controls, gap_txt, explained_txt, unexplained_txt),
+      col.names = c("Controls", "Gap", "Explained", "Unexplained"),
+      align = c("l", "c", "c", "c"))
+```
+
+- Gaps are in log points, men minus women, with men's pay rates as the&nbsp;reference
+- [Row 1:]{.fg style="color: #555;"} the explained part is [negative]{.fg style="color: #2780e3;"}. In this sample 44.7% of the women and 33.6% of the men have a bachelor's degree or more. Paid at men's rates, women would earn [more]{.fg style="color: #2780e3;"} than men
+- So the unexplained part, 0.162, is bigger than the whole gap,&nbsp;0.122
+- [Rows 2 and 3:]{.fg style="color: #555;"} adding job characteristics "explains" more of the gap. Does that mean less discrimination?
+
+::: {.notes}
+The same signs show up in the book's Problem 3, which uses the 2024 LFS: there too, women's characteristics would earn them more than men at men's pay rates.
+
+Industry has 21 groups and the broad occupation measure 10. With 43 occupation groups, the explained share rises from 10% to 44%. Finer controls "explain" more because they capture more of where women and men work. The next slide asks whether that's a good thing.
+
+The LFS has no measure of actual work experience, only age, so age stands in for it here.
+
+With women's pay rates as the reference instead, the three rows give explained parts of −0.052, −0.034 and 0.015, and unexplained parts of 0.174, 0.156 and 0.107. With the survey weights, and men's rates, row 1 is −0.039 and 0.174, and row 2 is 0.009 and 0.127.
+
+Last year's code printed a 50/50 average of men's and women's coefficients, while the algebra used men's. This version does what the algebra says.
+:::
+
+## Reading the Unexplained Part {.smaller}
+
+- The unexplained part [is not a measure of discrimination]{.fg style="color: #c7254e;"}. It leaves room for it
+- [It's too big]{.fg style="color: #555;"} if it picks up productive traits we don't measure that differ by group, like persistence, or job perks taken in place of&nbsp;pay
+- [It's too small]{.fg style="color: #555;"} if discrimination shapes the controls themselves:
+  - Someone who expects discrimination may not get the degree in the first&nbsp;place
+  - If women are steered into lower-paying occupations, controlling for occupation hides that&nbsp;effect
+- So each row of the LFS table answers a different question:
+  - [Row 1:]{.fg style="color: #555;"} the gap between men and women of the same age and&nbsp;education
+  - [Rows 2–3:]{.fg style="color: #555;"} the gap within the same kinds of&nbsp;jobs
+
+::: {.callout-tip}
+## Choosing Controls
+Pick the controls that fit the question. Controls that discrimination itself affects make the measured gap&nbsp;smaller
+:::
+
+::: {.notes}
+The book's example for "too big": if persistence makes workers more productive and persistent people get more education, the estimated pay rates mix the return to education with the return to persistence. If persistence differs between men and women, the unexplained part partly measures that difference.
+
+For "too small", the book's point is that including pre-market characteristics affected by discrimination explains more of the gap, but may understate the effect of discrimination.
+
+A large unexplained gap leaves room for discrimination. A small one doesn't rule it out. Review Questions 6 and 7 ask about exactly this.
+:::
+
+## Collider Bias {.smaller}
+
+:::: columns
+:::: {.column width="50%"}
+```{r echo=FALSE}
+#| message: false
+#| warning: false
+#| fig-width: 7.6
+#| fig-height: 6.4
+
+# Illustrative only, no data. Ability is standard normal for both groups. Men are hired if
+# ability > 0, women if ability > 1. Mean ability among those hired is
+# dnorm(c)/(1 - pnorm(c)): 0.80 for men and 1.53 for women.
+bars <- tibble(group = c("Men: hired if ability > 0", "Women: hired if ability > 1"),
+               cut = c(0, 1)) %>%
+  mutate(mean_hired = dnorm(cut) / (1 - pnorm(cut)))
+ability <- crossing(bars, a = seq(-3, 3.5, by = 0.02)) %>%
+  mutate(dens = dnorm(a), hired = a > cut)
+
+ggplot(ability, aes(a, dens)) +
+  geom_area(data = filter(ability, hired), aes(fill = group), alpha = 0.35) +
+  geom_line(linewidth = 1.2, colour = "grey30") +
+  geom_vline(data = bars, aes(xintercept = mean_hired), linetype = "dashed", colour = "grey20") +
+  geom_text(data = bars, aes(x = -3, y = 0.47,
+                             label = sprintf("Average ability of those hired: %.2f", mean_hired)),
+            hjust = 0, size = 5) +
+  facet_wrap(~ group, ncol = 1) +
+  scale_fill_manual(values = c("#2780e3", "#f0ad4e")) +
+  scale_y_continuous(breaks = NULL, limits = c(0, 0.52)) +
+  labs(x = "Ability (standard deviations)", y = NULL,
+       caption = "Illustrative: same ability distribution, different hiring bars") +
+  theme_minimal(base_size = 16) +
+  theme(legend.position = "none", panel.grid.minor = element_blank(),
+        strip.text = element_text(size = 16, face = "bold"))
+```
+::::
+
+:::: {.column width="50%"}
+- A [collider]{.fg style="color: #2780e3;"} is a variable caused by two things, here discrimination and ability. Holding it fixed links the&nbsp;two
+- [Tech example:]{.fg style="color: #555;"} men and women have the same ability, but women face a higher bar to be&nbsp;hired
+- Among those hired, women have [more ability]{.fg style="color: #2780e3;"} on average: 1.53 vs. 0.80 here
+- Comparing men and women within the job [understates]{.fg style="color: #c7254e;"} discrimination, and can even make women look better&nbsp;paid
+- [Google, 2019:]{.fg style="color: #555;"} a pay study comparing employees in the same job and level flagged men in one large job code as underpaid. Google's next step was to check how employees are placed in levels when&nbsp;hired
+::::
+::::
+
+::: {.notes}
+Collider bias isn't in the book; the book's version of the problem is the previous slide's controls that discrimination affects. The two work together here: occupation is shaped by discrimination, and getting in also depends on ability, which affects pay.
+
+The numbers in the picture: if pay rises 0.10 log points per standard deviation of ability, women in the job have an ability advantage worth 0.10 × (1.53 − 0.80) = 0.073. If they're also paid 0.05 less for the same ability, the within-job gap, men minus women, is 0.05 − 0.073 = −0.023. Women look better paid, even though they face both a hiring barrier and a pay penalty.
+
+Google (Barbato 2019, Google's own post): the 2018 analysis compared pay for employees in the same job, level, location and performance. It flagged one large job code, Level 4 Software Engineer, where men got less discretionary pay than women. Google made \$9.7 million in adjustments to 10,677 employees in total. It said its next step was a leveling equity analysis of how employees are levelled when they are hired. That is the collider: if women are hired at lower levels than equally qualified men, comparing within a level hides it. Nothing in the study shows the women had more ability, so don't claim that.
+:::
+
+## iClicker Question {background-color="#f0f4f8"}
+
+Among new physicians, the unexplained gender gap in log earnings is 0.20 after controlling for age and years of training. Adding controls for medical specialty cuts it to 0.08. Which conclusion is best&nbsp;supported?
+
+A\) Discrimination accounts for 0.08 of the gap, and specialty choice explains the other 0.12\
+B) Discrimination is at least 0.20, because the first estimate leaves nothing out\
+C) Women prefer lower-paying specialties, so 0.12 of the gap reflects preferences, not&nbsp;discrimination\
+D) Specialty explains 60% of the gap, so pay discrimination among physicians has fallen\
+E) If discrimination steers women away from high-paying specialties, 0.08 understates it; neither number on its own measures discrimination
+
+::: {.notes}
+Answer: E. Specialty is a control that discrimination can shape: a hostile training culture in surgery, say, pushes women toward other fields. Controlling for it then hides that part of discrimination. Within a specialty, collider bias can also make women who got in look better paid. But 0.20 isn't clean either: it can pick up traits that differ by group and aren't measured, and hours worked vary a lot across physicians.
+
+A treats the unexplained part as discrimination and specialty as a free choice. B goes too far the other way: 0.20 can be too big as well as too small. C assumes the explained part is all preference. D compares two models of the same data as if they were two points in time.
+:::
+
+## Natural Experiments and Audit Studies {.smaller}
+
+- We can't randomly assign sex or race. Even if we could, identity is bound up with lived&nbsp;experience
+- So economists look for ways to hold unobserved productivity&nbsp;constant
+- [Natural experiment:]{.fg style="color: #555;"} Goldin and Rouse (2000). In the 1970s and 1980s, many US orchestras moved to "blind" auditions behind a screen, so the panel couldn't see the candidate. The screens [raised the hiring of women]{.fg style="color: #5cb85c;"}&nbsp;musicians
+- [Audit study:]{.fg style="color: #555;"} pairs of trained applicants, as alike as possible except for the trait being&nbsp;studied
+  - Neumark et al. (1996): male and female pairs applied for server jobs in restaurants of different price levels. Women were [less likely to be hired]{.fg style="color: #c7254e;"} at expensive restaurants, which tend to pay&nbsp;more
+
+::: {.notes}
+Natural experiments came up in Chapter 2 and again in Chapter 14. The orchestra study compares hiring when the candidate's identity was known with hiring when it wasn't, controlling for other observed characteristics.
+
+Audit studies have also been used in housing and car markets. The people posing as applicants are called auditors.
+:::
+
+## Correspondence Studies {.smaller}
+
+- Researchers send [fictitious résumés]{.fg style="color: #2780e3;"} to real job ads, identical except for a name or other detail, and count&nbsp;callbacks
+- [Bertrand and Mullainathan (2004):]{.fg style="color: #555;"} in Boston and Chicago, résumés with white-sounding names got 50% more callbacks. Black applicants had to send 15 applications to get as many callbacks as white applicants got from&nbsp;10
+- [Oreopoulos (2011):]{.fg style="color: #555;"} in Canada, skilled immigrants got fewer callbacks if they had foreign experience, or Indian, Pakistani, Chinese or Greek names instead of English&nbsp;names
+- [Banerjee et al. (2018):]{.fg style="color: #555;"} larger Canadian employers discriminated less, which suggests a role for human resources&nbsp;practices
+
+::: {.callout-warning}
+## Limits
+- They only see the [hiring stage]{.fg style="color: #c7254e;"}, not pay or promotions
+- Employers may not read the signal the way researchers&nbsp;intend
+- If groups differ in the spread of productivity, they can overstate discrimination (Neumark and Rich&nbsp;2019)
+:::
+
+::: {.notes}
+The book's Table 15.2 lists eight recent correspondence studies, which randomize race-linked names and criminal records, disability, ethnic names, marital status and children, age and sex, pronouns, and gender. We'll see one of them again under policy: the ban-the-box study.
+
+On misread signals: in a US study of discrimination against Indigenous applicants, employers didn't read the résumé signals the way the researchers intended.
+
+A callback gap shows that employers treat applicants differently at the interview stage. It doesn't tell us the size of any wage gap, or whether the cause is prejudice or statistical discrimination.
+:::
+
+## iClicker Question {background-color="#f0f4f8"}
+
+Suppose a Canadian correspondence study finds that résumés with Chinese-sounding names get callbacks 8% of the time, against 12% for otherwise identical résumés with English-sounding names. What does this result&nbsp;show?
+
+A\) Employers treat equally qualified applicants differently at the callback stage\
+B) Workers with Chinese-sounding names earn about a third less than workers with English-sounding names\
+C) Employers are prejudiced against applicants with Chinese-sounding names\
+D) Nothing, because the applicants aren't real people\
+E) Applicants with Chinese-sounding names have less Canadian work experience
+
+::: {.notes}
+Answer: A. The résumés differ only in the name, so the gap in callbacks is unequal treatment at the interview stage.
+
+B confuses a callback gap with a wage gap: a third fewer callbacks says nothing about pay. C can't be told apart from statistical discrimination: an employer might be guessing at something like language skills from the name. The design can't separate the two (observational equivalence). D misses the point of the design: the employers are real and so are the decisions. E misreads the design, since the résumés are identical apart from the name.
+:::
+
+# Evidence on Wage Differentials
+
+## Which Groups? Intersectionality {.smaller}
+
+:::: columns
+:::: {.column width="55%"}
+```{r echo=FALSE}
+#| message: false
+#| warning: false
+#| fig-width: 8
+#| fig-height: 6.4
+
+# Drolet and Mardare Amini (2023), Statistics Canada 45-20-0002, highlights section:
+# gap in average hourly wages relative to Canadian-born (non-Indigenous) men, paid workers
+# aged 20 to 54. "2007" pools 2007-08 and "2022" pools 2021-22 (March and September LFS).
+groups_gap <- read_csv("gap-by-group-2007-2022.csv", show_col_types = FALSE) %>%
+  pivot_longer(-group, names_to = "year", values_to = "gap",
+               names_transform = list(year = ~ str_remove(.x, "gap_"))) %>%
+  mutate(group = factor(group, levels = rev(c("Canadian-born women",
+                                              "Immigrant women who landed as children",
+                                              "Indigenous women",
+                                              "Immigrant women who landed as adults"))))
+
+ggplot(groups_gap, aes(gap, group, fill = year)) +
+  geom_col(position = position_dodge(width = 0.75), width = 0.7) +
+  geom_text(aes(label = sprintf("%.1f", gap)), position = position_dodge(width = 0.75),
+            hjust = -0.15, size = 5) +
+  scale_fill_manual(values = c("2007" = "#f0ad4e", "2022" = "#2780e3"), name = NULL) +
+  scale_x_continuous(limits = c(0, 32), expand = expansion(mult = c(0, 0.02))) +
+  scale_y_discrete(labels = function(x) str_wrap(x, 18)) +
+  labs(x = "Women's average hourly wage, % below Canadian-born men", y = NULL,
+       caption = "Source: Drolet and Mardare Amini (2023), Statistics Canada") +
+  theme_minimal(base_size = 16) +
+  theme(legend.position = "top", panel.grid.major.y = element_blank(),
+        panel.grid.minor = element_blank())
+```
+::::
+
+:::: {.column width="45%"}
+- A natural place to start: groups protected by law. The [Employment Equity Act]{.fg style="color: #2780e3;"} names women, Indigenous peoples, persons with disabilities and members of visible minorities ([Chapter&nbsp;2]{.fg style="color: #555;"})
+- Provincial human rights codes add more, such as sexual orientation and gender&nbsp;identity
+- [Intersectionality]{.fg style="color: #2780e3;"}: overlapping identities shape the barriers people face, so gaps differ within&nbsp;groups
+- Indigenous women and women who immigrated as adults face about [twice the gap]{.fg style="color: #c7254e;"} of Canadian-born&nbsp;women
+- Each added identity needs much more data, though large administrative data sets are&nbsp;helping
+::::
+::::
+
+::: {.notes}
+All four gaps are measured against the same base group, Canadian-born men, which is what lets us compare groups of women. Canadian-born here means non-Indigenous and born in Canada. Every gap narrowed between 2007 and 2022: by about 6 points for Canadian-born women (5.8 on the chart; the report's unrounded figures give 5.9), 4.2 for women who landed as children, 7.1 for Indigenous women, and 6.5 for women who landed as adults.
+
+The book names this study as an example of research on intersecting identities. Its reference list gives the study the wrong title; the report is "Intersectional perspective on the Canadian gender wage gap".
+
+The book also points out that how much attention a group has had from economists probably reflects who economists are. The data problem is called the curse of dimensionality: Indigenous women with a disability is already three overlapping categories.
+:::
+
+## The Male–Female Gap Has Narrowed, Slowly {.smaller}
+
+:::: columns
+:::: {.column width="58%"}
+```{r echo=FALSE}
+#| message: false
+#| warning: false
+#| fig-width: 8.4
+#| fig-height: 6.4
+
+# wage-gap-25-54.csv: average hourly wage rate, both full- and part-time employees, all
+# industries, Canada, ages 25 to 54, by gender. Statistics Canada Table 14-10-0064-01, pulled
+# through the Web Data Service:
+# body <- '[{"productId":14100064,"coordinate":"1.2.1.1.2.3.0.0.0.0","latestN":30},
+#           {"productId":14100064,"coordinate":"1.2.1.1.3.3.0.0.0.0","latestN":30}]'
+# resp <- httr::POST("https://www150.statcan.gc.ca/t1/wds/rest/getDataFromCubePidCoordAndLatestNPeriods",
+#                    body = body, httr::content_type_json())
+# x <- jsonlite::fromJSON(httr::content(resp, "text", encoding = "UTF-8"), simplifyVector = FALSE)
+# get <- function(o) map_dfr(o$vectorDataPoint, ~ tibble(year = as.integer(substr(.x$refPer, 1, 4)),
+#                                                        value = .x$value))
+# wage_gap <- full_join(rename(get(x[[1]]$object), men = value),
+#                       rename(get(x[[2]]$object), women = value), by = "year")
+# write_csv(wage_gap, "wage-gap-25-54.csv")
+wage_gap <- read_csv("wage-gap-25-54.csv", show_col_types = FALSE) %>%
+  mutate(gap = 100 * (men - women) / men)
+
+ends <- filter(wage_gap, year %in% c(2000, 2025))
+
+ggplot(wage_gap, aes(year, gap)) +
+  geom_line(colour = "#2780e3", linewidth = 1.5) +
+  geom_point(data = ends, size = 3.5, colour = "#2780e3") +
+  geom_text(data = ends, aes(label = sprintf("%.1f%%", gap)), vjust = -1, size = 5.5) +
+  scale_x_continuous(breaks = seq(2000, 2025, 5)) +
+  scale_y_continuous(limits = c(8, 22), breaks = seq(8, 22, 2)) +
+  labs(x = NULL, y = "Women's average hourly wage, % below men's",
+       subtitle = "Employees aged 25–54",
+       caption = "Source: Statistics Canada, Table 14-10-0064-01") +
+  theme_minimal(base_size = 16) +
+  theme(panel.grid.minor = element_blank())
+```
+::::
+
+:::: {.column width="42%"}
+- Women aged 25–54 earned [19.6% less]{.fg style="color: #c7254e;"} than men in 2000, and 11.3% less in&nbsp;2025
+- Progress has been uneven. The gap fell in the early 2000s, rose from 2005 to 2008, fell again to 2011, and then barely moved until about&nbsp;2016
+- [Cohorts:]{.fg style="color: #555;"} each new generation of women has worked more continuously, so has more experience ([Chapter&nbsp;6]{.fg style="color: #555;"})
+- [Technology:]{.fg style="color: #555;"} rising demand for social skills drew more women into high-paying occupations (Cortes et al. 2023, US)
+- Canada has less research on why. Resource industries make it different from the&nbsp;US
+::::
+::::
+
+::: {.notes}
+This is the series behind the book's Figure 15.2(b), pulled from Statistics Canada and updated to 2025. It measures the gap as a share of men's wage, which is how Statistics Canada usually reports it. In 2024 it's 12.2%, matching the book's Table 15.1 row for men and women.
+
+Two slips in the book's text. It says men earned "over 19 percent more" than women in 2000. The figure's 19.6% is how much less women earned; men earned 24.4% more (20.06 / 16.12). And it says the gap fell by almost 3 points in the three years before 2020. The data show 13.9% in 2017 and 12.0% in 2020, a fall of about 2 points.
+
+The book's Figure 15.2(a) shows participation rates for the same ages. By 2023, about 86% of women aged 25 to 54 were in the labour force, against 92% of men. Fortin (2019) stresses how the changing mix of cohorts shapes the trend.
+
+The book's Exhibit 15.2 notes that the older evidence on the pill improving women's careers, which we saw in Chapter 6, has been questioned. Myers (2017), for example, finds that wider access to abortion more likely explains the change in family formation in the 1960s and 1970s.
+:::
+
+## The Gap Is Wider at Older Ages {.smaller}
+
+:::: columns
+:::: {.column width="55%"}
+```{r echo=FALSE}
+#| message: false
+#| warning: false
+#| fig-width: 8
+#| fig-height: 6.4
+
+# Same LFS file, all employees aged 20 to 64 (AGE_12 codes 02 to 10), unweighted.
+age_labels <- c("20–24", "25–29", "30–34", "35–39", "40–44", "45–49", "50–54", "55–59", "60–64")
+gap_age <- lfs %>%
+  filter(between(age_12, 2, 10)) %>%
+  group_by(age_12, sex) %>%
+  summarise(mean_lw = mean(lw), .groups = "drop") %>%
+  pivot_wider(names_from = sex, values_from = mean_lw) %>%
+  mutate(gap = Men - Women,
+         age = factor(age_labels[age_12 - 1], levels = age_labels))
+
+ggplot(gap_age, aes(age, gap, group = 1)) +
+  geom_line(colour = "#2780e3", linewidth = 1.5) +
+  geom_point(colour = "#2780e3", size = 3.5) +
+  geom_text(aes(label = sprintf("%.2f", gap)), vjust = -1.1, size = 5) +
+  scale_y_continuous(limits = c(0, 0.22)) +
+  labs(x = "Age group", y = "Log wage gap, men minus women",
+       subtitle = "Employees, September 2025, unweighted",
+       caption = "Source: Statistics Canada, Labour Force Survey, September 2025 PUMF") +
+  theme_minimal(base_size = 16) +
+  theme(panel.grid.minor = element_blank(), axis.text.x = element_text(size = 13))
+```
+::::
+
+:::: {.column width="45%"}
+- The gap is about 0.05 to 0.07 below age 35, and 0.18 at&nbsp;60–64
+- One snapshot mixes [age]{.fg style="color: #2780e3;"} and [cohort]{.fg style="color: #2780e3;"} effects ([Chapter&nbsp;6]{.fg style="color: #555;"}). But studies that follow people find the same: small gaps at entry that widen over the career (Manning and Swaffield&nbsp;2008)
+- [Child penalty:]{.fg style="color: #555;"} mothers' earnings fall 49% in the year of a birth, and are still 34% lower ten years later (Connolly et al.&nbsp;2023)
+- Time out means less experience and skills that erode. Part-time and flexible jobs pay less per hour (Goldin&nbsp;2014)
+- [Sticky floors and glass ceilings:]{.fg style="color: #555;"} women are more likely to be at the bottom of the pay distribution and less likely to be at the top (Fortin&nbsp;2019)
+::::
+::::
+
+::: {.notes}
+The child penalty numbers are the ones from Chapter 6. The book rounds them to almost 50% and at least 30%. Mothers bear more of it than fathers, and the gap between them varies across countries, which points to social norms about gender roles.
+
+Unequal division of child-rearing affects hours, absences, turnover, mobility, career interruptions, training, field of study and occupation. Claudia Goldin, the 2023 Nobel laureate, argues that the premium on long, inflexible hours is a big reason the gap hasn't closed.
+
+The book defines a glass ceiling as a discriminatory barrier to moving up that keeps a group from the top of the pay scale. Don't use this LFS file to show one: it's unweighted, and the gap at different percentiles doesn't rise steadily toward the top.
+:::
+
+## Indigenous Peoples {.smaller}
+
+- In 2024, Indigenous workers living off reserve averaged \$31.52 an hour, against \$35.17 for non-Indigenous workers. That's [10.4% less]{.fg style="color: #c7254e;"}, a log gap of 11.0
+- The LFS has asked about Indigenous identity only since 2007, and doesn't cover reserves. So most research uses annual earnings from the&nbsp;Census
+- Common findings:
+  - Gaps are wider for men than for&nbsp;women
+  - Gaps are wider against white, Canadian-born workers than against all non-Indigenous&nbsp;workers
+  - Measured characteristics, mainly education, explain a large share
+  - Indigenous workers are more often in [nonstandard work]{.fg style="color: #2780e3;"}, part-time or temporary, which pays less (Lamb and Verma&nbsp;2021)
+- But differences in education can themselves be an [outcome of discrimination]{.fg style="color: #c7254e;"}. Residential schools did direct, lasting harm, recorded by survivors in the Truth and Reconciliation Commission's 2015&nbsp;reports
+
+::: {.notes}
+Chapter 2 introduced the legal context for Indigenous Peoples in Canada and promised that we'd look at contemporary effects of Canada's historical policies here. There is great cultural, historical and linguistic diversity among Indigenous Peoples, and the relationship with the Canadian government has changed over time (Feir 2024).
+
+Reserves are land set aside by the Canadian government for use by First Nations. Many programs that would normally be provincial fall under federal legislation on reserves.
+
+The book also notes lower average scores on academic tests among Indigenous youth, and lower average literacy and numeracy among adults, while educational attainment is rising. Researchers have also measured how residential schools affected the people who attended and later generations. This is the same point as the slide on reading the unexplained part: a control like education can carry the effects of discrimination.
+:::
+
+## Racialized Workers {.smaller}
+
+- Statistics Canada's term is [visible minority]{.fg style="color: #2780e3;"}, from the Employment Equity Act. Many people prefer [racialized]{.fg style="color: #2780e3;"}, and Statistics Canada now uses it too
+- In 2024, visible minority workers averaged \$34.69 an hour, against \$39.35 for others. That's [11.8% less]{.fg style="color: #c7254e;"}, a log gap of [12.6]{.fg style="color: #2780e3;"}
+- There's much less Canadian research than in the US, where most early work on discrimination focused on Black–white&nbsp;gaps
+- [Early studies:]{.fg style="color: #555;"} for workers born in Canada, Pendakur and Pendakur (1998) found a gap, while Hum and Simpson (1999) found a gap only among&nbsp;immigrants
+- Newer evidence finds gaps among both Canadian-born and immigrant&nbsp;workers:
+  - For some groups, gaps remain in the third generation and beyond (Skuterud&nbsp;2010)
+  - The gaps are concentrated in the [private sector]{.fg style="color: #2780e3;"} (Hou and Coulombe&nbsp;2010)
+  - Within the same employer, racialized workers get fewer and smaller raises, but they do as well as others when they change employers (Javdani&nbsp;2020)
+
+::: {.notes}
+The book prints the visible minority log gap as 16.60. It's 12.60, as on the measurement slide.
+
+The largest racialized groups in Canada are South Asian, Chinese, Black, Filipino, Arab, Latin American, Southeast Asian, West Asian, Korean and Japanese.
+
+Whether you compare within the Canadian-born, within immigrants, or across both changes the answer, because immigrants' earnings have their own patterns. Skuterud's point is that Canadian-born children and grandchildren of immigrants earn more over generations, which has to be accounted for.
+
+Linking the Census to tax records should help: tax data have detailed earnings but no race or ethnicity, and the Census adds them.
+:::
+
+## Sexual Orientation, Gender Identity and Disability {.smaller}
+
+- [Sexual orientation:]{.fg style="color: #555;"} meta-analyses find that, on average, [gay men earn less]{.fg style="color: #c7254e;"} than heterosexual men and lesbian women earn more than heterosexual women. Most studies find [penalties for bisexual]{.fg style="color: #c7254e;"} men and women (Klawitter 2015; Drydakis&nbsp;2022)
+- [Gender identity:]{.fg style="color: #555;"} the 2021 Census first asked sex at birth and gender separately. About 1 in 300 people aged 15 and over are transgender or&nbsp;nonbinary
+  - Nonbinary people have more education than cisgender people, but [earn less than cisgender men]{.fg style="color: #c7254e;"}, more so if assigned female at birth (Carpenter et al.&nbsp;2026)
+- [Disability:]{.fg style="color: #555;"} in 2023, under 69% of persons with disabilities participated in the labour force, against 80% for everyone of a similar&nbsp;age
+  - Annual earnings were 21% lower in 2019, partly because of more part-time work (McDiarmid&nbsp;2023)
+  - Hourly wages of those who work look similar, about \$32 against \$33.56 overall. But those who don't work would likely earn&nbsp;less
+  - Even when the disability doesn't affect their work, persons with disabilities are paid [about 10% less]{.fg style="color: #c7254e;"} (Gunderson and Lee&nbsp;2016)
+
+::: {.notes}
+Sexual orientation and gender are distinct. Statistics Canada defines sexual orientation by how a person describes their sexuality, and uses the categories men, women and nonbinary persons for gender. Cisgender means sex at birth and gender match; transgender means they don't. The book uses 2SLGBTQ+ for these communities. The Census has counted same-sex couples since 2001, and the LFS has asked sex at birth and gender separately since 2022. Among people aged 20 to 24, just under 1 in 100 identify as transgender or nonbinary.
+
+The nonbinary results come from the 2021 Census linked to tax records. Hours worked explain part of the gap, and the authors point to discrimination as another possible factor. The book cites the paper as forthcoming; it's now published in AER: Insights.
+
+Disability: persons with disabilities are an employment equity group, and the Accessible Canada Act of 2019 aims at a barrier-free Canada. Participation is below half for some kinds of disability. Low participation makes wage comparisons hard: the workers we see may face fewer barriers than those who don't work. Some disabilities do limit productivity, so studies focus on people who say their disability doesn't limit them at work, or bring in measures of prejudice. Gunderson, Lee and Lomas (2022) find more discrimination against disabilities that face more prejudice.
+:::
+
+# Policies to Mitigate Wage Differentials
+
+## Equal Pay and Pay Equity {.smaller}
+
+::: {.callout-important}
+## Key Definitions
+**[Conventional equal pay legislation]{.fg style="color: #2780e3;"}**: equal pay for equal work, in the same job and the same establishment. Every Canadian jurisdiction has&nbsp;it
+
+**[Pay equity]{.fg style="color: #2780e3;"}**: equal pay for work of equal value, across different jobs judged to be equally valuable. Called comparable worth in the US, and equal value&nbsp;internationally
+:::
+
+- Equal pay targets only one kind of gap: different pay for the same job at the same employer. That seems to be a [small part]{.fg style="color: #2780e3;"} of the gender gap (Li et al.&nbsp;2023)
+- Pay equity reaches across jobs, for example a job held mostly by women and a job of equal value held mostly by men
+  - Value is set by [job evaluation]{.fg style="color: #2780e3;"}: points for skill, effort, responsibility and working conditions, not by what the market&nbsp;pays
+- In most Canadian jurisdictions, pay equity covers only the [public sector]{.fg style="color: #2780e3;"}. In Manitoba, New Brunswick, Nova Scotia and PEI that's by law; in BC, Saskatchewan and Newfoundland and Labrador it's by practice
+- [Chapter&nbsp;2]{.fg style="color: #555;"} defined pay equity the same way
+
+::: {.notes}
+Last year's slides had these two reversed. The definitions here follow the book and its glossary, and match Chapter 2.
+
+The book doesn't describe how job evaluation works; the points method is the standard approach. Market value is deliberately not the yardstick, since market wages may themselves reflect discrimination.
+
+The provinces are from McDonald and Thornton (2015) and Fortin (2019), as the book reports them. Since August 31, 2021, a federal Pay Equity Act has also applied to federally regulated employers with 10 or more employees.
+
+Review Question 10 asks why the scope of pay equity is limited.
+:::
+
+## Equal Employment Opportunity {.smaller}
+
+:::: columns
+:::: {.column width="55%"}
+```{r echo=FALSE}
+#| message: false
+#| warning: false
+#| fig-width: 8
+#| fig-height: 6.4
+
+# Illustrative curves for the market for group B labour. Demand w = 30 - N/2, supply w = N/2:
+# equilibrium N = 30, w = 15. Left: a law sets the wage at 18, so firms hire 24.
+# Right: equal opportunity raises demand to w = 36 - N/2: N = 36, w = 18.
+policy_panels <- c("Equal pay law: wage set at 18", "Equal opportunity: demand rises")
+pol_lines <- bind_rows(
+  tibble(panel = policy_panels, curve = "S") %>% crossing(N = c(6, 50)) %>% mutate(w = N / 2),
+  tibble(panel = policy_panels, curve = "D0") %>% crossing(N = c(10, 54)) %>% mutate(w = 30 - N / 2),
+  tibble(panel = policy_panels[2], curve = "D1", N = c(22, 62)) %>% mutate(w = 36 - N / 2)
+) %>% mutate(panel = factor(panel, levels = policy_panels))
+pol_pts <- tibble(panel = factor(policy_panels[c(1, 1, 2, 2)], levels = policy_panels),
+                  N = c(30, 24, 30, 36), w = c(15, 18, 15, 18),
+                  lx = c(30, 24, 30, 36), ly = c(11.8, 21, 11.8, 21),
+                  label = c("Before", "N = 24", "Before", "N = 36"))
+
+ggplot(pol_lines, aes(N, w, group = curve)) +
+  geom_segment(data = tibble(panel = factor(policy_panels[1], levels = policy_panels)),
+               aes(x = 6, xend = 50, y = 18, yend = 18), inherit.aes = FALSE,
+               colour = "#c7254e", linewidth = 1.2) +
+  geom_line(aes(colour = curve, linetype = curve), linewidth = 1.4) +
+  geom_point(data = pol_pts, aes(N, w), inherit.aes = FALSE, size = 3.2) +
+  geom_text(data = pol_pts, aes(lx, ly, label = label), inherit.aes = FALSE, size = 5) +
+  facet_wrap(~ panel, ncol = 1) +
+  scale_colour_manual(values = c(S = "#f0ad4e", D0 = "#2780e3", D1 = "#2780e3")) +
+  scale_linetype_manual(values = c(S = "solid", D0 = "solid", D1 = "dashed")) +
+  scale_x_continuous(breaks = NULL, limits = c(0, 64)) +
+  scale_y_continuous(breaks = c(15, 18), limits = c(0, 30)) +
+  labs(x = "Group B employment", y = "Group B wage", caption = "Illustrative curves") +
+  theme_minimal(base_size = 16) +
+  theme(legend.position = "none", panel.grid.minor = element_blank(),
+        axis.line = element_line(colour = "grey30"),
+        strip.text = element_text(size = 16, face = "bold"))
+```
+::::
+
+:::: {.column width="45%"}
+::: {.callout-important}
+## Key Definition
+**[Equal employment opportunity legislation]{.fg style="color: #2780e3;"}**: bans discrimination in recruiting, hiring, promotion and dismissal. In the provinces it's part of the human rights&nbsp;code
+:::
+
+- It raises demand for group B labour, so B's wages [and]{.fg style="color: #5cb85c;"} employment rise
+- An equal pay law, in the competitive model, raises B's wage but [cuts B's employment]{.fg style="color: #c7254e;"}
+- It helps new hires and people changing jobs most, and does little for those already in their jobs. Enforcement is slow and&nbsp;costly
+- [Employment equity]{.fg style="color: #2780e3;"}, or affirmative action, aims at more equal results, not just equal&nbsp;opportunities
+::::
+::::
+
+::: {.notes}
+Both panels raise group B's wage to 18. The law does it by setting the wage, so firms move up their demand curve and hire fewer B workers: 24 instead of 30. Equal opportunity does it by removing the discrimination that held demand down, so wages and employment both rise, to 18 and 36. That's the book's comparison. The job loss from an equal pay law is a competitive-market prediction; with employer power to set wages, which we skipped in Chapter 12, it need not happen.
+
+The book's glossary treats employment equity and affirmative action as the same thing. Canada's federal Employment Equity Act covers federally regulated private employers with 100 or more employees and most of the federal public service. It requires employers to set numerical goals for hiring and promoting the four designated groups, but enforcement can't impose quotas (sections 4, 10 and 33 of the Act). Last year's slides called it "preferential treatment for minority groups"; women are not a minority, and the Act asks for goals, not preferences.
+:::
+
+## Facilitating Policies and Other Evidence {.smaller}
+
+- [Facilitating policies]{.fg style="color: #2780e3;"} make it easier to combine paid work with home responsibilities: child care, flexible hours, part-time jobs and childbirth&nbsp;leave
+- Women still do most of the child-rearing, so these policies matter most for the gender&nbsp;gap
+- [From Chapter&nbsp;6:]{.fg style="color: #555;"} job-protected leave [raised job continuity]{.fg style="color: #5cb85c;"}, and Quebec's low-fee child care [raised mothers' employment]{.fg style="color: #5cb85c;"}. Very long leaves may slow&nbsp;careers
+- Two results from outside the chapter:
+  - [Pay transparency:]{.fg style="color: #555;"} laws that publish university faculty salaries above a threshold [cut the gender pay gap by about 20–40%]{.fg style="color: #5cb85c;"} in Canada (Baker et al.&nbsp;2023)
+  - [Ban the box:]{.fg style="color: #555;"} in New Jersey and New York City, white applicants got 7% more callbacks than similar Black applicants at employers that asked about criminal records. Once employers couldn't ask, the gap [rose to 43%]{.fg style="color: #c7254e;"} (Agan and Starr&nbsp;2018)
+- Take away information, and employers can fall back on group averages: statistical discrimination&nbsp;again
+
+::: {.notes}
+The book points to reviews of how public policy affects labour supply within families, including Dahl and Løken (2024). Chapter 6 had the Canadian evidence: Baker and Milligan (2008) on job-protected leave, and Baker, Gruber and Milligan (2008) on Quebec's child care.
+
+Pay transparency: the provincial laws were introduced at different times, and the study uses administrative data covering most faculty in Canada, comparing institutions and departments that were more and less exposed to the laws.
+
+Ban the box: about 15,000 online applications for fictitious young men, sent before and after the policies. It's in the book's Table 15.2, which lists the study but not its result. The callback gap is about interviews, not employment.
+
+Policies can backfire in other ways too. Antecol, Bedard and Stearns (2018) study gender-neutral tenure clock stopping at top-50 US economics departments: the policies lowered women's tenure rates and raised men's, though neither group became less likely to eventually earn tenure in the profession.
+
+Last year's slides also listed unions, removing pay secrecy, and campaigns to change attitudes. None of those is in this chapter.
+:::
+
+## iClicker Question {background-color="#f0f4f8"}
+
+A provincial law requires a hospital to raise pay in its mostly female clerical jobs to match its mostly male maintenance jobs, which a job evaluation rates as equal in value. Which policy is this, and in the competitive model what happens to the clerical&nbsp;jobs?
+
+A\) Conventional equal pay legislation: clerical pay and employment both rise\
+B) Pay equity: clerical pay rises and the hospital employs fewer clerical workers\
+C) Pay equity: clerical pay rises, and clerical employment rises because more people want the&nbsp;jobs\
+D) Equal employment opportunity: more women are hired into maintenance, which raises clerical pay\
+E) Employment equity: clerical pay rises and clerical employment doesn't change
+
+::: {.notes}
+Answer: B. The jobs are different but judged equal in value, which is pay equity, not conventional equal pay (same job, same establishment). Setting the wage above the market wage moves the hospital up its demand curve, so it hires fewer clerical workers, the same logic as the equal pay panel on the last slide.
+
+C confuses the number of people who want the jobs with the number hired: more people want them, but the hospital hires fewer. D and E use the wrong policy. Equal employment opportunity opens hiring rather than setting pay, and employment equity sets hiring goals. A gets the label wrong and assumes a mandated raise costs no jobs.
 :::
 
 # Summary
 
-## Summary
+## Summary {.smaller}
 
-- [Discrimination can arise from]{.fg style="color: #2780e3;"} tastes (Becker), statistical discrimination, supply-side factors, and non-competitive markets
-- [Measuring discrimination is difficult]{.fg style="color: #2780e3;"} because productivity is not observed
-  - Blinder-Oaxaca decomposition is a common method
-- [Collider bias]{.fg style="color: #c7254e;"} is a potential issue when controlling for variables that are themselves outcomes of discrimination
-- There are a number of initiatives to reduce discrimination
-  - [Mixed evidence on their effectiveness]{.fg style="color: #555;"}
+:::: columns
+:::: {.column width="50%"}
+[Measuring gaps:]{.fg style="color: #2780e3;"}
+
+- A difference, a ratio or a log ratio. Say which&nbsp;one
+
+[Theories:]{.fg style="color: #2780e3;"}
+
+- Taste-based discrimination predicts segregation and fades with competition. Statistical discrimination needs no prejudice and can&nbsp;last
+- Crowding works through supply. Queuing lets discrimination survive above-market&nbsp;pay
+
+[Methods:]{.fg style="color: #2780e3;"}
+
+- Oaxaca splits a gap into explained and unexplained parts. The unexplained part leaves room for discrimination but doesn't measure&nbsp;it
+- Experiments and correspondence studies get closer, but only at the hiring&nbsp;stage
+::::
+
+:::: {.column width="50%"}
+[Evidence:]{.fg style="color: #2780e3;"}
+
+- The gender gap has narrowed to about 11%, and it widens with&nbsp;age
+- Gaps differ within groups. Indigenous women and women who immigrated as adults face the largest&nbsp;gaps
+- Racialized workers face gaps, for some groups even in the third generation. Research on 2SLGBTQ+ workers and persons with disabilities is newer
+
+[Policies:]{.fg style="color: #2780e3;"}
+
+- Equal pay covers the same job; pay equity covers jobs of equal value. Equal employment opportunity raises demand, so wages and jobs can both&nbsp;rise
+- Facilitating policies help combine paid work and&nbsp;family
+::::
+::::
+
+::: {.notes}
+If time is short, the main points are the three measures, the difference between taste-based and statistical discrimination and whether each lasts, what the explained and unexplained parts mean, and the difference between equal pay and pay equity.
+:::
+
+## References {.smaller}
+
+- *Accessible Canada Act*, S.C. 2019, c. 10.
+- Agan, A., & Starr, S. (2018). Ban the box, criminal records, and racial discrimination: A field experiment. *Quarterly Journal of Economics*, 133(1), 191–235.
+- Antecol, H., Bedard, K., & Stearns, J. (2018). Equal but inequitable: Who benefits from gender-neutral tenure clock stopping policies? *American Economic Review*, 108(9), 2420–2441.
+- Arrow, K. J. (1973). The theory of discrimination. In O. Ashenfelter & A. Rees (Eds.), *Discrimination in Labor Markets* (pp. 3–33). Princeton University Press.
+- Baert, S., Cockx, B., Gheyle, N., & Vandamme, C. (2015). Is there less discrimination in occupations where recruitment is difficult? *ILR Review*, 68(3), 467–500.
+- Baker, M., Gruber, J., & Milligan, K. (2008). Universal child care, maternal labor supply, and family well-being. *Journal of Political Economy*, 116(4), 709–745.
+- Baker, M., Halberstam, Y., Kroft, K., Mas, A., & Messacar, D. (2023). Pay transparency and the gender gap. *American Economic Journal: Applied Economics*, 15(2), 157–183.
+- Baker, M., & Milligan, K. (2008). How does job-protected maternity leave affect mothers' employment? *Journal of Labor Economics*, 26(4), 655–691.
+
+## References (cont.) {.smaller}
+
+- Banerjee, R., Reitz, J. G., & Oreopoulos, P. (2018). Do large employers treat racial minorities more fairly? An analysis of Canadian field experiment data. *Canadian Public Policy*, 44(1), 1–12.
+- Barbato, L. (2019, March 4). Ensuring we pay fairly and equitably. Google, *The Keyword*.
+- Becker, G. S. (1957). *The Economics of Discrimination*. University of Chicago Press.
+- Benjamin, D., Foley, K., Gunderson, M., Lemieux, T., Schirle, T., & Skuterud, M. (2026). *Labour Market Economics*, 2026 Release. McGraw Hill. Chapter&nbsp;15.
+- Bertrand, M., & Mullainathan, S. (2004). Are Emily and Greg more employable than Lakisha and Jamal? A field experiment on labor market discrimination. *American Economic Review*, 94(4), 991–1013.
+- Black, S. E., & Strahan, P. E. (2001). The division of spoils: Rent-sharing and discrimination in a regulated industry. *American Economic Review*, 91(4), 814–831.
+- Blinder, A. S. (1973). Wage discrimination: Reduced form and structural estimates. *Journal of Human Resources*, 8(4), 436–455.
+
+## References (cont.) {.smaller}
+
+- Carpenter, C. S., Feir, D., Pendakur, K., & Warman, C. (2026). Nonbinary and transgender identities and earnings: Evidence from a national census. *American Economic Review: Insights*, 8(1), 36–52.
+- CIHR, NSERC, & SSHRC. (2022). *Tri-Council Policy Statement: Ethical Conduct for Research Involving Humans* (TCPS&nbsp;2).
+- Connolly, M., Fontaine, M., & Haeck, C. (2023). Child penalties in Canada. *Canadian Public Policy*, 49(4),&nbsp;399–&#8288;420.
+- Cortes, G. M., Jaimovich, N., & Siu, H. E. (2023). The growing importance of social tasks in high-paying occupations. *Journal of Human Resources*, 58(5), 1429–1451.
+- Dahl, G. B., & Løken, K. V. (2024). Families, public policies, and the labor market. In C. Dustmann & T. Lemieux (Eds.), *Handbook of Labor Economics* (Vol. 5, pp. 581–618). Elsevier.
+- Drolet, M., & Mardare Amini, M. (2023). *Intersectional Perspective on the Canadian Gender Wage Gap*. Studies on Gender and Intersecting Identities, Statistics Canada Catalogue no. 45-20-0002.
+- Drydakis, N. (2022). Sexual orientation and earnings: A meta-analysis 2012–2020. *Journal of Population Economics*, 35(2), 409–440.
+- Edgeworth, F. Y. (1922). Equal pay to men and women for equal work. *Economic Journal*, 32(128), 431–457.
+
+## References (cont.) {.smaller}
+
+- *Employment Equity Act*, S.C. 1995, c. 44.
+- Feir, D. (2024). Policies for other people: Reflections from an economist on research and federal policy regarding Indigenous nations in Canada after 1975. *Canadian Public Policy*, 50(S1), 36–61.
+- Fortin, N. M. (2019). Increasing earnings inequality and the gender pay gap in Canada: Prospects for convergence. *Canadian Journal of Economics*, 52(2), 407–440.
+- Goldin, C. (2014). A grand gender convergence: Its last chapter. *American Economic Review*, 104(4), 1091–1119.
+- Goldin, C., & Rouse, C. (2000). Orchestrating impartiality: The impact of "blind" auditions on female musicians. *American Economic Review*, 90(4), 715–741.
+- Gunderson, M., & Lee, B. Y. (2016). Pay discrimination against persons with disabilities: Canadian evidence from PALS. *International Journal of Human Resource Management*, 27(14), 1531–1549.
+- Gunderson, M., Lee, B. Y., & Lomas, G. (2022). The importance of prejudice against persons with disabilities. *Canadian Journal of Economics*, 55(1), 138–155.
+
+## References (cont.) {.smaller}
+
+- Hou, F., & Coulombe, S. (2010). Earnings gaps for Canadian-born visible minorities in the public and private sectors. *Canadian Public Policy*, 36(1), 29–43.
+- Hum, D., & Simpson, W. (1999). Wage opportunities for visible minorities in Canada. *Canadian Public Policy*, 25(3), 379–394.
+- Javdani, M. (2020). Visible minorities and job mobility: Evidence from a workplace panel survey. *Journal of Economic Inequality*, 18(4), 491–524.
+- Klawitter, M. (2015). Meta-analysis of the effects of sexual orientation on earnings. *Industrial Relations*, 54(1),&nbsp;4–&#8288;32.
+- Lamb, D., & Verma, A. (2021). Nonstandard employment and Indigenous earnings inequality in Canada. *Journal of Industrial Relations*, 63(5), 661–683.
+- Li, J., Dostie, B., & Simard-Duplain, G. (2023). Firm pay policies and the gender earnings gap: The mediating role of marital and family status. *ILR Review*, 76(1), 160–188.
+- Manning, A., & Swaffield, J. (2008). The gender gap in early-career wage growth. *Economic Journal*, 118(530),&nbsp;983–&#8288;1024.
+
+## References (cont.) {.smaller}
+
+- McDiarmid, C. (2023). *Earnings Pay Gap among Persons with and without Disabilities, 2019*. Statistics Canada Catalogue no. 89-654-X2023002.
+- McDonald, J. A., & Thornton, R. J. (2015). "Coercive cooperation"? Ontario's Pay Equity Act of 1988 and the gender pay gap. *Contemporary Economic Policy*, 33(4), 606–618.
+- Myers, C. K. (2017). The power of abortion policy: Reexamining the effects of young women's access to reproductive control. *Journal of Political Economy*, 125(6), 2178–2224.
+- Neumark, D., Bank, R. J., & Van Nort, K. D. (1996). Sex discrimination in restaurant hiring: An audit study. *Quarterly Journal of Economics*, 111(3), 915–941.
+- Neumark, D., & Rich, J. (2019). Do field experiments on labor and housing markets overstate discrimination? A re-examination of the evidence. *ILR Review*, 72(1), 223–252.
+- Oaxaca, R. (1973). Male-female wage differentials in urban labor markets. *International Economic Review*, 14(3),&nbsp;693–&#8288;709.
+- Oreopoulos, P. (2011). Why do skilled immigrants struggle in the labor market? A field experiment with thirteen thousand resumes. *American Economic Journal: Economic Policy*, 3(4), 148–171.
+
+## References (cont.) {.smaller}
+
+- *Pay Equity Act*, S.C. 2018, c. 27, s. 416.
+- Pendakur, K., & Pendakur, R. (1998). The colour of money: Earnings differentials among ethnic groups in Canada. *Canadian Journal of Economics*, 31(3), 518–548.
+- Phelps, E. S. (1972). The statistical theory of racism and sexism. *American Economic Review*, 62(4), 659–661.
+- Skuterud, M. (2010). The visible minority earnings gap across generations of Canadians. *Canadian Journal of Economics*, 43(3), 860–881.
+- Sorensen, E. (1990). The crowding hypothesis and comparable worth. *Journal of Human Resources*, 25(1),&nbsp;55–&#8288;89.
+- Statistics Canada. (2025). *Labour Force Survey, September 2025* [Public use microdata file].
+- Statistics Canada. (2026). *Employee wages by industry, annual* (Table 14-10-0064-01).
+- Truth and Reconciliation Commission of Canada. (2015). *Honouring the Truth, Reconciling for the Future: Summary of the Final Report of the Truth and Reconciliation Commission of Canada*.
