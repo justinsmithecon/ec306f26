@@ -1,0 +1,38 @@
+---
+title: "Chapter 14: In-Class Questions"
+subtitle: "{{< var course.number >}} Wages and Employment, {{< var course.semester >}}"
+format:
+  typst:
+    papersize: us-letter
+    margin:
+      x: 2.2cm
+      y: 2.4cm
+    mainfont: "Avenir Next"
+    fontsize: 10.5pt
+---
+
+These questions cover Chapter 14, *Human Capital Theory: Applications to Education and Training*. They are written in the style of the short-answer section of the final exam, where each part is worth 5 marks. We work through the answers in class, so solutions are not posted.
+
+## Question 1
+
+In the human capital model, people choose how many years of schooling to get by comparing the marginal benefit of another year with its marginal cost.
+
+a) Draw a marginal benefit–marginal cost diagram for years of schooling, identify the optimal years of schooling, and explain why each curve has the shape it does. Use the diagram to explain why most people get their education when they are young.
+
+b) Two things happen at once: a hiring boom in warehouses raises the pay of jobs open to high school graduates, and technological change raises the earnings gain from each year of postsecondary education. Using a marginal benefit–marginal cost diagram, show how each change affects the optimal years of schooling. What is the combined effect?
+
+## Question 2
+
+Some economists argue that a university degree raises pay mainly by signalling ability, rather than by building skills.
+
+a) Explain how education can raise a worker's pay even if it adds nothing to their productivity. What conditions must hold for education to sort workers by ability?
+
+b) A province proposes making university tuition-free. Evaluate the proposal if education is (i) mainly a signal, and (ii) mainly human capital.
+
+## Question 3
+
+For each of the following, state whether it is true, false, or uncertain, and provide an explanation (all marks come from the explanation).
+
+a) Workers with a diploma earn more than workers with the same years of schooling who didn't finish the diploma. This shows that education raises pay by signalling ability rather than by building human capital.
+
+b) A construction firm pays its first-year apprentice electricians less than its general labourers, even though the apprentices will earn much more once they are licensed. The firm must be exploiting its apprentices.

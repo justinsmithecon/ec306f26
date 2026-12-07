@@ -1,0 +1,47 @@
+---
+title: "Chapter 15: In-Class Questions"
+subtitle: "{{< var course.number >}} Wages and Employment, {{< var course.semester >}}"
+format:
+  typst:
+    papersize: us-letter
+    margin:
+      x: 2.2cm
+      y: 2.4cm
+    mainfont: "Avenir Next"
+    fontsize: 10.5pt
+---
+
+These questions cover Chapter 15, *Wage Differentials Among Diverse Population Groups*. They are written in the style of the short-answer section of the final exam, where each part is worth 5 marks. We work through the answers in class, so solutions are not posted.
+
+## Question 1
+
+A researcher estimates separate regressions of log hourly wages for men and women:
+
+|       | Constant | Years of schooling | Part-time (1 = yes) |
+|:------|:--------:|:------------------:|:-------------------:|
+| Men   | 2.20     | 0.08               | −0.20               |
+| Women | 2.10     | 0.07               | −0.10               |
+
+: {tbl-colwidths="[16,22,31,31]"}
+
+Men average 13 years of schooling, and 10% work part-time. Women average 14 years, and 30% work part-time.
+
+a) Calculate each group's average log wage and the gap. Use the Oaxaca decomposition, with men's coefficients as the reference, to split the gap into explained and unexplained parts. How much does each characteristic contribute to the explained part?
+
+b) A news story reports that "discrimination accounts for more than the entire gender wage gap." Explain why the unexplained part could overstate or understate discrimination. Should part-time status be a control?
+
+## Question 2
+
+Groups A and B of accountants are equally productive. The firms in a city that hire accountants differ in their prejudice against group B, measured by Becker's discrimination coefficient $d$, and the market pays group B accountants less than group A.
+
+a) Explain which firms hire group B accountants and which hire group A, and which firms earn higher profits.
+
+b) Draw the relative demand for group B accountants that these firms create, with $w_B / w_A$ on the vertical axis, and use it to show how the wage gap depends on the number of group B accountants. What does Becker's model predict will happen to the gap in the long run if new firms can enter freely?
+
+## Question 3
+
+For each of the following, state whether it is true, false, or uncertain, and provide an explanation (all marks come from the explanation).
+
+a) Banning employers from asking job applicants about criminal records will narrow the gap in callbacks between Black and white applicants.
+
+b) Conventional equal pay legislation can do little to close a gender wage gap caused by crowding.

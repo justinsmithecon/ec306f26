@@ -1,0 +1,38 @@
+---
+title: "Chapter 10: In-Class Questions"
+subtitle: "{{< var course.number >}} Wages and Employment, {{< var course.semester >}}"
+format:
+  typst:
+    papersize: us-letter
+    margin:
+      x: 2.2cm
+      y: 2.4cm
+    mainfont: "Avenir Next"
+    fontsize: 10.5pt
+---
+
+These questions cover Chapter 10, *Labour Demand and Technology*. They are written in the style of the short-answer section of the final exam, where each part is worth 5 marks. We work through the answers in class, so solutions are not posted.
+
+## Question 1
+
+Between 1881 and 2021, output per hour of farm work in Canada rose many times over, yet farming's share of jobs fell from about half to 2%.
+
+a) Using $MRP_N = p \times MPP_N$, explain how rising farm productivity can reduce the demand for farm labour. Why does the answer depend on the elasticity of demand for food?
+
+b) New translation software lets each human translator check and finish twice as many pages an hour. Is the software automating or augmenting translators' work? Under what conditions would the employment of translators rise, and under what conditions would it fall?
+
+## Question 2
+
+The price of software that reads insurance claim forms and checks them against a policy's rules falls by half. An insurance company uses this software (capital), *claims processors*, who check routine claims against the rules, and *claims adjusters*, who investigate complicated claims and negotiate with customers.
+
+a) Which type of worker is likely a p-substitute for the software, and which a p-complement? For each type, explain the substitution and scale effects on the company's demand for that type of worker.
+
+b) From the 1990s into the 2000s, employment grew in high-wage and low-wage jobs while middle-wage jobs disappeared. Explain why skill-biased technological change cannot account for this pattern, and how the routine-task explanation does. Where do the claims processors, the adjusters, and the company's office cleaners fit?
+
+## Question 3
+
+For each of the following, state whether it is true, false, or uncertain, and provide an explanation (all marks come from the explanation).
+
+a) The share of Canadian workers with a university degree rose in the 1980s and 1990s, so the rise in the university wage premium over the same period must have come from rising demand for university-educated workers.
+
+b) Gig platforms such as Uber Eats grew because they automate tasks that employees used to do.

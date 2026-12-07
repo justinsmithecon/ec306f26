@@ -1,0 +1,38 @@
+---
+title: "Chapter 11: In-Class Questions"
+subtitle: "{{< var course.number >}} Wages and Employment, {{< var course.semester >}}"
+format:
+  typst:
+    papersize: us-letter
+    margin:
+      x: 2.2cm
+      y: 2.4cm
+    mainfont: "Avenir Next"
+    fontsize: 10.5pt
+---
+
+These questions cover Chapter 11, *Competitive Labour Markets*. They are written in the style of the short-answer section of the final exam, where each part is worth 5 marks. We work through the answers in class, so solutions are not posted.
+
+## Question 1
+
+In a province's market for warehouse workers, labour supply is very elastic and labour demand is fairly inelastic. The province introduces a payroll tax of \$*T* an hour, paid by employers.
+
+a) Use a graph to show the effect of the tax on the wage workers receive, the cost of an hour of labour to employers, and employment. Who bears most of the tax? Explain.
+
+b) A study of Canadian payroll taxes finds that they are passed entirely to workers, with no effect on employment. Draw a graph of a labour market that fits this finding, and explain what it implies about the elasticity of labour supply. Does the finding support the claim that payroll taxes are "job killers"?
+
+## Question 2
+
+In a province's market for registered nurses, many nurses retire at the same time as an aging population raises the demand for nursing care.
+
+a) Use a supply and demand graph to show the effect on nurses' wages and employment. Which of the two effects can you predict with certainty? What does the other depend on?
+
+b) Suppose instead the province caps the wages hospitals can pay nurses below the new equilibrium wage. Show what happens on your graph. Does the shortage that results contradict the competitive model's prediction that shortages don't last? Explain.
+
+## Question 3
+
+For each of the following, state whether it is true, false, or uncertain, and provide an explanation (all marks come from the explanation).
+
+a) Canada's unemployment rate has never come close to zero, so the competitive model of the labour market must be wrong.
+
+b) Workers at highly profitable firms earn more than workers with the same education and experience at other firms. This shows that firms share their profits with their workers.

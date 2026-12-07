@@ -4424,41 +4424,6 @@
     "text": "BFGLSS Chapter 2 Problem 3\n\nThe average part-time wage is $7 per hour, in contrast to $7.50 for full-time workers. Using the above model, provide an explanation for this difference in wage rates."
   },
   {
-    "objectID": "questions/ch08/index.html#bfglss-chapter-8-review-question-3",
-    "href": "questions/ch08/index.html#bfglss-chapter-8-review-question-3",
-    "title": "EC306 - Wages and Employment",
-    "section": "BFGLSS Chapter 8 Review Question 3",
-    "text": "BFGLSS Chapter 8 Review Question 3\nThe firm’s demand schedule for labour is a negative function of the wage because as the firm uses more labour it has to utilize poorer-quality labour, and hence pays a lower wage. True or False? Explain"
-  },
-  {
-    "objectID": "questions/ch08/index.html#bfglss-chapter-8-problem-2",
-    "href": "questions/ch08/index.html#bfglss-chapter-8-problem-2",
-    "title": "EC306 - Wages and Employment",
-    "section": "BFGLSS Chapter 8 Problem 2",
-    "text": "BFGLSS Chapter 8 Problem 2\nThe provision of health services requires the labour of doctors and nurses. If the wage rate of nurses increases while the doctor’s wages are unchanged, the demand for doctors will increase. True or False? Explain."
-  },
-  {
-    "objectID": "questions/ch08/index.html#mc1",
-    "href": "questions/ch08/index.html#mc1",
-    "title": "EC306 - Wages and Employment",
-    "section": "MC1",
-    "text": "MC1\nThe figure below gives the production schedule and the product demand schedule for a firm, which has to decide how many workers to hire. If the wage = $40 for the time period in question, then the number of workers hired is:\n\nA 2\nB) 3\nC) 4\nD) 5\nE) 6"
-  },
-  {
-    "objectID": "questions/ch08/index.html#mc2",
-    "href": "questions/ch08/index.html#mc2",
-    "title": "EC306 - Wages and Employment",
-    "section": "MC2",
-    "text": "MC2\nAssume that at the wage rate of $10 per hour, a firm is hiring 100 hours of labour per week. If the wage elasticity of demand is -1.2, how many hours of labour will the firm shed if the wage increases by $2 per hour?\nA) 5 hours per week\nB) 12 hours per week\nC) 20 hours per week\nD) 24 hours per week\nE) 36 hours per week"
-  },
-  {
-    "objectID": "questions/ch08/index.html#mc3",
-    "href": "questions/ch08/index.html#mc3",
-    "title": "EC306 - Wages and Employment",
-    "section": "MC3",
-    "text": "MC3\nThe short-run demand curve slopes downward because:\nA) The labour supply curve slopes upward\nB) of the law of diminishing marginal returns to labour\nC) As employment levels increase, firms are forced to employ workers of lower quality\nD) Of the law of diminishing marginal utility\nE) Of the wage elasticity of labour demand"
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "\n            Wages and Employment\n        ",
@@ -10013,20 +9978,6 @@
     "text": "References (cont.)\n\nPhipps, S. (1998). What is the income “cost of a child”? Exact equivalence scales for Canadian two-parent families. Review of Economics and Statistics, 80(1), 157–164.\nProvencher, C., & Galbraith, N. (2024). Fertility in Canada, 1921 to 2022. Statistics Canada Catalogue no. 91F0015M2024001.\nRoyal Commission on the Status of Women in Canada. (1970). Report of the Royal Commission on the Status of Women in Canada. Information Canada. https://www.publications.gc.ca/site/eng/9.699583/publication.html\nStalker, G., & Ornstein, M. (2013). Quebec, daycare, and the household strategies of couples with young children. Canadian Public Policy, 39(2), 241–262.\nStatistics Canada. Table 13-10-0418-01, Crude birth rate, age-specific fertility rates and total fertility rate (live births).\nStatistics Canada. Labour Force Survey public use microdata files, 1976–2025, as tabulated in the Benjamin et al. (2026) replication files."
   },
   {
-    "objectID": "questions/ch08/index.html#bfglss-chapter-8-review-question-1",
-    "href": "questions/ch08/index.html#bfglss-chapter-8-review-question-1",
-    "title": "EC306 - Wages and Employment",
-    "section": "BFGLSS Chapter 8 Review Question 1",
-    "text": "BFGLSS Chapter 8 Review Question 1\nThe firm’s demand schedule for labour is a negative function of the wage because as the firm uses more labour it has to utilize poorer-quality labour, and hence pays a lower wage. True or False? Explain"
-  },
-  {
-    "objectID": "questions/ch08/index.html#bfglss-chapter-8-problem-3",
-    "href": "questions/ch08/index.html#bfglss-chapter-8-problem-3",
-    "title": "EC306 - Wages and Employment",
-    "section": "BFGLSS Chapter 8 Problem 3",
-    "text": "BFGLSS Chapter 8 Problem 3\nThe provision of health services requires the labour of doctors and nurses. If the wage rate of nurses increases while the doctor’s wages are unchanged, the demand for doctors will increase. True or False? Explain."
-  },
-  {
     "objectID": "slides/ch06/index.html#iclicker-question",
     "href": "slides/ch06/index.html#iclicker-question",
     "title": "EC306 - Wages and Employment",
@@ -11690,5 +11641,65 @@
     "title": "EC306 - Wages and Employment",
     "section": "References (cont.)",
     "text": "References (cont.)\n\nPay Equity Act, S.C. 2018, c. 27, s. 416.\nPendakur, K., & Pendakur, R. (1998). The colour of money: Earnings differentials among ethnic groups in Canada. Canadian Journal of Economics, 31(3), 518–548.\nPhelps, E. S. (1972). The statistical theory of racism and sexism. American Economic Review, 62(4), 659–661.\nSkuterud, M. (2010). The visible minority earnings gap across generations of Canadians. Canadian Journal of Economics, 43(3), 860–881.\nSorensen, E. (1990). The crowding hypothesis and comparable worth. Journal of Human Resources, 25(1), 55–⁠89.\nStatistics Canada. (2025). Labour Force Survey, September 2025 [Public use microdata file].\nStatistics Canada. (2026). Employee wages by industry, annual (Table 14-10-0064-01).\nTruth and Reconciliation Commission of Canada. (2015). Honouring the Truth, Reconciling for the Future: Summary of the Final Report of the Truth and Reconciliation Commission of Canada."
+  },
+  {
+    "objectID": "content/ch08.html#in-class-questions",
+    "href": "content/ch08.html#in-class-questions",
+    "title": "Labour Demand",
+    "section": "In-Class Questions",
+    "text": "In-Class Questions\nA PDF of the short-answer questions we work through in class is here. We cover the solutions live in class, so they are not posted here.",
+    "crumbs": [
+      "Content",
+      "Course content",
+      "8. Labour Demand"
+    ]
+  },
+  {
+    "objectID": "content/ch10.html#in-class-questions",
+    "href": "content/ch10.html#in-class-questions",
+    "title": "Labour Demand and Technology",
+    "section": "In-Class Questions",
+    "text": "In-Class Questions\nA PDF of the short-answer questions we work through in class is here. We cover the solutions live in class, so they are not posted here.",
+    "crumbs": [
+      "Content",
+      "Course content",
+      "10. Labour Demand and Technology"
+    ]
+  },
+  {
+    "objectID": "content/ch11.html#in-class-questions",
+    "href": "content/ch11.html#in-class-questions",
+    "title": "Competitive Labour Markets",
+    "section": "In-Class Questions",
+    "text": "In-Class Questions\nA PDF of the short-answer questions we work through in class is here. We cover the solutions live in class, so they are not posted here.",
+    "crumbs": [
+      "Content",
+      "Course content",
+      "11. Competitive Labour Markets"
+    ]
+  },
+  {
+    "objectID": "content/ch14.html#in-class-questions",
+    "href": "content/ch14.html#in-class-questions",
+    "title": "Human Capital Theory: Applications to Education and Training",
+    "section": "In-Class Questions",
+    "text": "In-Class Questions\nA PDF of the short-answer questions we work through in class is here. We cover the solutions live in class, so they are not posted here.",
+    "crumbs": [
+      "Content",
+      "Course content",
+      "14. Human Capital Theory"
+    ]
+  },
+  {
+    "objectID": "content/ch15.html#in-class-questions",
+    "href": "content/ch15.html#in-class-questions",
+    "title": "Wage Differentials Among Diverse Population Groups",
+    "section": "In-Class Questions",
+    "text": "In-Class Questions\nA PDF of the short-answer questions we work through in class is here. We cover the solutions live in class, so they are not posted here.",
+    "crumbs": [
+      "Content",
+      "Course content",
+      "15. Wage Differentials Among Diverse Population Groups"
+    ]
   }
 ]

@@ -1,72 +1,38 @@
 ---
-format: 
-  revealjs:
-    theme: [default, hygge.scss]
-    center-title-slide: false
-    slide-number: true
-    height: 900
-    width: 1600
-    chalkboard:
-      theme: whiteboard
-      src: drawings.json
-    post-render: "scripts/decktape.sh"
-editor: visual
+title: "Chapter 8: In-Class Questions"
+subtitle: "{{< var course.number >}} Wages and Employment, {{< var course.semester >}}"
+format:
+  typst:
+    papersize: us-letter
+    margin:
+      x: 2.2cm
+      y: 2.4cm
+    mainfont: "Avenir Next"
+    fontsize: 10.5pt
 ---
 
-<h1>Chapter 8: Labour Demand — In-Class Questions</h1>
+These questions cover Chapter 8, *Labour Demand*. They are written in the style of the short-answer section of the final exam, where each part is worth 5 marks. We work through the answers in class, so solutions are not posted.
 
-<hr>
+## Question 1
 
-<h2>EC306- Wages and Employment</h2>
+GreenEdge Lawn Care sells lawn-care visits and hires crew members, both in competitive markets. In the short run its trucks and mowers are fixed.
 
-<h2>Justin Smith</h2>
+a) Draw GreenEdge's short-run demand curve for crew members, and explain why it slopes down even though all crew members are equally skilled. How would the curve differ if GreenEdge were the only lawn-care company in a small town?
 
-<h2>Wilfrid Laurier University</h2>
+b) The wage of crew members rises. Use an isoquant–isocost diagram to show GreenEdge's long-run response, labelling the substitution and scale effects. Why is the long-run fall in employment usually larger than the short-run fall? What happens to GreenEdge's use of equipment?
 
-<h2>Fall 2026</h2>
+## Question 2
 
-![](/files/img/hexEC306.png){.absolute top="275" left="900" width="550"}
+A warehouse spends thousands of dollars to recruit and train each new forklift operator, but almost nothing to hire a cleaner.
 
-<!-- NOTE: problem and review-question numbers verified against the 2026
-     Solutions Manual. -->
+a) When orders rise for a few months, the warehouse has its operators work overtime and brings in operators from a staffing agency, even though both cost more per hour than its own operators at regular pay. Explain why it doesn't hire more operators of its own.
 
+b) A downturn lowers the marginal revenue product of all the warehouse's workers. Use a graph to explain why the warehouse may keep all of its forklift operators while laying off some of its cleaners.
 
-## BFGLSS Chapter 8 Review Question 1
+## Question 3
 
-The firm's demand schedule for labour is a negative function of the wage because as the firm uses more labour it has to utilize poorer-quality labour, and hence pays a lower wage. True or False? Explain
+For each of the following, state whether it is true, false, or uncertain, and provide an explanation (all marks come from the explanation).
 
-## BFGLSS Chapter 8 Problem 3
+a) A minimum wage increase will cost fewer jobs at a firm whose wage bill is a small share of its total costs, even if machines can easily do its workers' jobs.
 
-The provision of health services requires the labour of doctors and nurses. If the wage rate of nurses increases while the doctor's wages are unchanged, the demand for doctors will increase. True or False? Explain.
-
-## MC1
-
-The figure below gives the production schedule and the product demand schedule for a firm, which has to decide how many workers to hire. If the wage = \$40 for the time period in question, then the number of workers hired is:
-
-![](images/Screenshot.png){fig-align="center" width="576"}
-
-A 2\
-B) 3\
-C) 4\
-D) 5\
-E) 6
-
-## MC2
-
-Assume that at the wage rate of \$10 per hour, a firm is hiring 100 hours of labour per week. If the wage elasticity of demand is -1.2, how many hours of labour will the firm shed if the wage increases by \$2 per hour?
-
-A\) 5 hours per week\
-B) 12 hours per week\
-C) 20 hours per week\
-D) 24 hours per week\
-E) 36 hours per week
-
-## MC3
-
-The short-run demand curve slopes downward because:
-
-A\) The labour supply curve slopes upward\
-B) of the law of diminishing marginal returns to labour\
-C) As employment levels increase, firms are forced to employ workers of lower quality\
-D) Of the law of diminishing marginal utility\
-E) Of the wage elasticity of labour demand
+b) Because employer CPP and EI contributions stop once a worker's earnings pass a yearly ceiling, they give firms a reason to have their highest-paid workers work overtime rather than hire more workers.
