@@ -79,6 +79,7 @@ The book also points out that women and racialized people are underrepresented a
 library(tidyverse)
 library(janitor)
 library(knitr)
+library(patchwork)
 
 # Average hourly wages in 2024 from the book's Table 15.1 (Statistics Canada Tables 14-10-0064-01
 # and 14-10-0418-01, and a special tabulation of the 2024 LFS). The men and women row is ages
@@ -276,22 +277,26 @@ D uses the wrong base: B is paid 9/39 = 23% less than A, but A is paid 9/30 = 30
 
 ::: {.callout-important}
 ## Key Definition
-**[Statistical discrimination]{.fg style="color: #2780e3;"}**: judging individual workers by the average of their group, when individual productivity is costly to&nbsp;observe
+**[Statistical discrimination]{.fg style="color: #2780e3;"}**: basing a worker's pay partly on the average productivity of their group, because their own productivity is costly to&nbsp;observe
 :::
 
 - Arrow (1973) and Phelps (1972). Like taste-based discrimination, it's a [demand theory]{.fg style="color: #2780e3;"}, but no prejudice is needed. It can raise profits, so competition need not remove&nbsp;it
-- A simple model: the firm sees a score $x$ (a test, a résumé, an interview) and predicts productivity $q$ from it
+- A simple model: the firm sees a score $x$ (a test, a résumé, an interview) that is right on average but noisy. It predicts productivity $q$ by blending the score with the group&nbsp;average
 
 $$E[q \mid x] = (1 - \alpha)\,\bar q + \alpha\,x \qquad w(x) = p \times E[q \mid x]$$
 
 - [$\bar q$:]{.fg style="color: #555;"} the group's average productivity
 - [$\alpha$:]{.fg style="color: #555;"} how reliable the score is. At $\alpha = 0$ the firm ignores it and pays the group average; at $\alpha = 1$ it pays the&nbsp;score
-- The flip side is [signalling]{.fg style="color: #2780e3;"} ([Chapter&nbsp;14]{.fg style="color: #555;"}): productive workers want to show it. A group whose signals are harder to send, or read differently, is at a&nbsp;disadvantage
+- The firm pays expected productivity, which depends partly on the group average. So [equally productive workers in different groups can be paid differently]{.fg style="color: #c7254e;"}, which is discrimination by our&nbsp;definition
 
 ::: {.notes}
 The book describes statistical discrimination in words. The formula is one standard way to write it down, and it gives the two graphs on the next slide.
 
 Why α < 1: a test or an interview is a noisy measure of productivity. When the score is noisy, the best prediction leans toward the group average. If one group's scores are noisier, the firm leans more on that group's average.
+
+Where the discrimination comes in: the firm's guesses are right on average, so it isn't misreading α or q̄. But it applies those group numbers to individuals. Compare two workers who are equally productive, not two with the same score. A B worker who scores 16 really is less productive on average than an A worker who scores 16 when B's score is noisier, so paying them differently is just accurate prediction. Two workers who are both worth 16 are paid differently on average, depending on their group, and that's discrimination by the definition on slide 4. The next slide shows the two ways it can happen.
+
+The flip side is signalling (Chapter 14): productive workers want to show it. A group whose signals are harder to send, or are read differently, is at a disadvantage. The left panel on the next slide is that case: the firm treats B's score as less reliable.
 
 The book's summary contrasts this with taste-based discrimination: statistical discrimination can persist in the long run, because a firm that does it isn't giving up profit. That's half of Review Question 3.
 :::
@@ -1164,36 +1169,66 @@ Review Question 10 asks why the scope of pay equity is limited.
 #| fig-height: 6.4
 
 # Illustrative curves for the market for group B labour. Demand w = 30 - N/2, supply w = N/2:
-# equilibrium N = 30, w = 15. Left: a law sets the wage at 18, so firms hire 24.
-# Right: equal opportunity raises demand to w = 36 - N/2: N = 36, w = 18.
-policy_panels <- c("Equal pay law: wage set at 18", "Equal opportunity: demand rises")
-pol_lines <- bind_rows(
-  tibble(panel = policy_panels, curve = "S") %>% crossing(N = c(6, 50)) %>% mutate(w = N / 2),
-  tibble(panel = policy_panels, curve = "D0") %>% crossing(N = c(10, 54)) %>% mutate(w = 30 - N / 2),
-  tibble(panel = policy_panels[2], curve = "D1", N = c(22, 62)) %>% mutate(w = 36 - N / 2)
-) %>% mutate(panel = factor(panel, levels = policy_panels))
-pol_pts <- tibble(panel = factor(policy_panels[c(1, 1, 2, 2)], levels = policy_panels),
-                  N = c(30, 24, 30, 36), w = c(15, 18, 15, 18),
-                  lx = c(30, 24, 30, 36), ly = c(11.8, 21, 11.8, 21),
-                  label = c("Before", "N = 24", "Before", "N = 36"))
+# equilibrium N = 30, w = 15. Top: an equal pay law sets B's wage at 18, so firms hire 24.
+# Bottom: equal opportunity raises demand to w = 36 - N/2: N = 36, w = 18.
+col_s <- "#f0ad4e"; col_d <- "#2780e3"; col_law <- "#c7254e"
 
-ggplot(pol_lines, aes(N, w, group = curve)) +
-  geom_segment(data = tibble(panel = factor(policy_panels[1], levels = policy_panels)),
-               aes(x = 6, xend = 50, y = 18, yend = 18), inherit.aes = FALSE,
-               colour = "#c7254e", linewidth = 1.2) +
-  geom_line(aes(colour = curve, linetype = curve), linewidth = 1.4) +
-  geom_point(data = pol_pts, aes(N, w), inherit.aes = FALSE, size = 3.2) +
-  geom_text(data = pol_pts, aes(lx, ly, label = label), inherit.aes = FALSE, size = 5) +
-  facet_wrap(~ panel, ncol = 1) +
-  scale_colour_manual(values = c(S = "#f0ad4e", D0 = "#2780e3", D1 = "#2780e3")) +
-  scale_linetype_manual(values = c(S = "solid", D0 = "solid", D1 = "dashed")) +
-  scale_x_continuous(breaks = NULL, limits = c(0, 64)) +
-  scale_y_continuous(breaks = c(15, 18), limits = c(0, 30)) +
-  labs(x = "Group B employment", y = "Group B wage", caption = "Illustrative curves") +
-  theme_minimal(base_size = 16) +
-  theme(legend.position = "none", panel.grid.minor = element_blank(),
+policy_theme <- theme_minimal(base_size = 16) +
+  theme(panel.grid = element_blank(),
         axis.line = element_line(colour = "grey30"),
-        strip.text = element_text(size = 16, face = "bold"))
+        axis.ticks = element_line(colour = "grey30"),
+        axis.text = element_text(size = 14),
+        plot.title = element_text(size = 16, face = "bold", hjust = 0.5))
+
+# dotted guides from a point to both axes
+guides_to_axes <- function(N, w) {
+  list(annotate("segment", x = N, xend = N, y = 0, yend = w, linetype = "dotted", colour = "grey40"),
+       annotate("segment", x = 0, xend = N, y = w, yend = w, linetype = "dotted", colour = "grey40"))
+}
+
+curve_label <- function(x, y, label, colour) {
+  annotate("text", x = x, y = y, label = label, parse = TRUE, colour = colour,
+           size = 6, fontface = "bold", hjust = 0)
+}
+
+p_law <- ggplot() +
+  guides_to_axes(30, 15) + guides_to_axes(24, 18) +
+  annotate("segment", x = 0, xend = 52, y = 18, yend = 18, colour = col_law, linewidth = 1.2) +
+  annotate("segment", x = 6, xend = 50, y = 3, yend = 25, colour = col_s, linewidth = 1.4) +
+  annotate("segment", x = 10, xend = 54, y = 25, yend = 3, colour = col_d, linewidth = 1.4) +
+  curve_label(51, 25, "S", col_s) +
+  curve_label(55, 3, "D", col_d) +
+  annotate("text", x = 53, y = 18, label = "Equal pay\nwage", colour = col_law, size = 4.6,
+           hjust = 0, lineheight = 0.9) +
+  annotate("point", x = c(30, 24), y = c(15, 18), size = 3.4) +
+  annotate("text", x = 31, y = 10.6, label = "Before", hjust = 0, size = 5) +
+  annotate("text", x = 24, y = 21.2, label = "After", size = 5) +
+  scale_x_continuous(breaks = c(24, 30), limits = c(0, 64), expand = c(0, 0)) +
+  scale_y_continuous(breaks = c(15, 18), limits = c(0, 28), expand = c(0, 0)) +
+  labs(title = "Equal pay law: B's wage raised to 18", x = "Group B employment", y = "Group B wage") +
+  policy_theme
+
+p_eeo <- ggplot() +
+  guides_to_axes(30, 15) + guides_to_axes(36, 18) +
+  annotate("segment", x = 6, xend = 50, y = 3, yend = 25, colour = col_s, linewidth = 1.4) +
+  annotate("segment", x = 10, xend = 54, y = 25, yend = 3, colour = col_d, linewidth = 1.4) +
+  annotate("segment", x = 18, xend = 60, y = 27, yend = 6, colour = col_d, linewidth = 1.4,
+           linetype = "dashed") +
+  annotate("segment", x = 45.5, xend = 55.5, y = 7.5, yend = 7.5, colour = "grey30", linewidth = 0.8,
+           arrow = arrow(length = unit(0.1, "inches"), type = "closed")) +
+  curve_label(51, 25, "S", col_s) +
+  curve_label(55, 3, "D[0]", col_d) +
+  curve_label(61, 6, "D[1]", col_d) +
+  annotate("point", x = c(30, 36), y = c(15, 18), size = 3.4) +
+  annotate("text", x = 29.2, y = 10.8, label = "Before", hjust = 1, size = 5) +
+  annotate("text", x = 36, y = 21.6, label = "After", size = 5) +
+  scale_x_continuous(breaks = c(30, 36), limits = c(0, 64), expand = c(0, 0)) +
+  scale_y_continuous(breaks = c(15, 18), limits = c(0, 28), expand = c(0, 0)) +
+  labs(title = "Equal opportunity: demand for B rises", x = "Group B employment", y = "Group B wage",
+       caption = "Illustrative curves") +
+  policy_theme
+
+p_law / p_eeo + plot_layout(axis_titles = "collect")
 ```
 ::::
 
