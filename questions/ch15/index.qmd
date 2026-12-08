@@ -11,7 +11,7 @@ format:
     fontsize: 10.5pt
 ---
 
-These questions cover Chapter 15, *Wage Differentials Among Diverse Population Groups*. They are written in the style of the short-answer section of the final exam, where each part is worth 5 marks. We work through the answers in class, so solutions are not posted.
+These questions cover Chapter 15, *Wage Differentials Among Diverse Population Groups*. We work through the answers in class, so solutions are not posted.
 
 ## Question 1
 
@@ -42,6 +42,6 @@ b) Draw the relative demand for group B accountants that these firms create, wit
 
 For each of the following, state whether it is true, false, or uncertain, and provide an explanation (all marks come from the explanation).
 
-a) Banning employers from asking job applicants about criminal records will narrow the gap in callbacks between Black and white applicants.
+a) Employers believe that Black applicants are more likely than white applicants to have a criminal record. Banning employers from asking job applicants about criminal records will narrow the gap in callbacks between Black and white applicants.
 
 b) Conventional equal pay legislation can do little to close a gender wage gap caused by crowding.

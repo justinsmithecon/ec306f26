@@ -11,7 +11,7 @@ format:
     fontsize: 10.5pt
 ---
 
-These questions cover Chapter 8, *Labour Demand*. They are written in the style of the short-answer section of the final exam, where each part is worth 5 marks. We work through the answers in class, so solutions are not posted.
+These questions cover Chapter 8, *Labour Demand*. We work through the answers in class, so solutions are not posted.
 
 ## Question 1
 

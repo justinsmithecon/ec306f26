@@ -11,7 +11,7 @@ format:
     fontsize: 10.5pt
 ---
 
-These questions cover Chapter 3, *Labour Supply*. They are written in the style of the short-answer section of the midterm, where each part is worth 5 marks. We work through the answers in class, so solutions are not posted.
+These questions cover Chapter 3, *Labour Supply*. We work through the answers in class, so solutions are not posted.
 
 ## Question 1
 
@@ -19,7 +19,7 @@ Amira has \$4,000 a year of nonlabour income and 4,000 hours a year to divide be
 
 a) Draw an income–leisure diagram showing Amira's choices before and after the raise. Use it to calculate the substitution effect and the income effect of the raise, in hours of work.
 
-b) Calculate Amira's uncompensated and compensated elasticities of labour supply. Explain why the compensated elasticity is larger, and compare your answers with the estimates for married women discussed in class.
+b) Calculate Amira's uncompensated and compensated elasticities of labour supply. Explain why the compensated elasticity is larger, and whether her labour supply curve could bend backward at higher wages.
 
 ## Question 2
 
