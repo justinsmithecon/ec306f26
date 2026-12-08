@@ -22,4 +22,4 @@ The slides are embedded in this page, and you can scroll through them with the a
 
 ## In-Class Questions
 
-A PDF of the short-answer questions we work through in class is <a href="/questions/ch11/index.pdf" target="_blank">here</a>. We cover the solutions live in class, so they are not posted here.
+A PDF of the short-answer questions we work through in class is <a href="/questions/ch11/index.pdf" target="_blank">here</a>, and the answers are <a href="/questions/ch11/answers.pdf" target="_blank">here</a>. Try the questions on your own before looking at the answers.

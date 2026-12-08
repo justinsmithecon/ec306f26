@@ -11,7 +11,7 @@ format:
     fontsize: 10.5pt
 ---
 
-These questions cover Chapter 8, *Labour Demand*. We work through the answers in class, so solutions are not posted.
+These questions cover Chapter 8, *Labour Demand*. Answers are posted on the course website.
 
 ## Question 1
 

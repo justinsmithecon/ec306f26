@@ -11,7 +11,7 @@ format:
     fontsize: 10.5pt
 ---
 
-These questions cover Chapter 15, *Wage Differentials Among Diverse Population Groups*. We work through the answers in class, so solutions are not posted.
+These questions cover Chapter 15, *Wage Differentials Among Diverse Population Groups*. Answers are posted on the course website.
 
 ## Question 1
 

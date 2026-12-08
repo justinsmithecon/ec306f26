@@ -11,7 +11,7 @@ format:
     fontsize: 10.5pt
 ---
 
-These questions cover Chapter 14, *Human Capital Theory: Applications to Education and Training*. We work through the answers in class, so solutions are not posted.
+These questions cover Chapter 14, *Human Capital Theory: Applications to Education and Training*. Answers are posted on the course website.
 
 ## Question 1
 

@@ -1,0 +1,125 @@
+---
+title: "Chapter 15: Answers"
+subtitle: "{{< var course.number >}} Wages and Employment, {{< var course.semester >}}"
+format:
+  typst:
+    papersize: us-letter
+    margin:
+      x: 2.2cm
+      y: 2.4cm
+    mainfont: "Avenir Next"
+    fontsize: 10.5pt
+---
+
+```{r}
+#| include: false
+library(ggplot2)
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE,
+                      fig.align = "center", dpi = 300)
+
+# Graphs are sketches, not drawn to scale.
+graph_theme <- theme_classic(base_size = 9) +
+  theme(axis.ticks = element_blank(),
+        axis.text = element_text(colour = "black", size = 8),
+        plot.title = element_text(size = 9, hjust = 0.5),
+        plot.margin = margin(4, 14, 4, 4))
+# oob_keep lets curve labels sit just past the axis, in the margin
+axes <- function(xlab, ylab, xlim, ylim, xb = NULL, xl = waiver(),
+                 yb = NULL, yl = waiver()) {
+  list(scale_x_continuous(breaks = xb, labels = xl, limits = xlim, expand = c(0, 0),
+                          oob = scales::oob_keep),
+       scale_y_continuous(breaks = yb, labels = yl, limits = ylim, expand = c(0, 0),
+                          oob = scales::oob_keep),
+       labs(x = xlab, y = ylab), coord_cartesian(clip = "off"), graph_theme)
+}
+seg <- function(x, y, xend, yend, ...)
+  annotate("segment", x = x, y = y, xend = xend, yend = yend, ...)
+lab <- function(x, y, label, ...)
+  annotate("text", x = x, y = y, label = label, size = 2.9, ...)
+pt <- function(x, y) annotate("point", x = x, y = y, size = 1.3)
+hdrop <- function(x, y, from = 0) seg(from, y, x, y, linetype = "dotted", colour = "grey40")
+```
+
+## Question 1
+
+A researcher estimates separate regressions of log hourly wages for men and women:
+
+|       | Constant | Years of schooling | Part-time (1 = yes) |
+|:------|:--------:|:------------------:|:-------------------:|
+| Men   | 2.20     | 0.08               | −0.20               |
+| Women | 2.10     | 0.07               | −0.10               |
+
+: {tbl-colwidths="[16,22,31,31]"}
+
+Men average 13 years of schooling, and 10% work part-time. Women average 14 years, and 30% work part-time.
+
+a) Calculate each group's average log wage and the gap. Use the Oaxaca decomposition, with men's coefficients as the reference, to split the gap into explained and unexplained parts. How much does each characteristic contribute to the explained part?
+
+> Men's average log wage is $2.20 + 0.08(13) - 0.20(0.10) = 3.22$, and women's is $2.10 + 0.07(14) - 0.10(0.30) = 3.05$. The gap is 0.17 log points, so men earn about 18.5% more than women ($e^{0.17} - 1 = 0.185$).
+>
+> With men's coefficients as the reference, women's counterfactual wage uses their own characteristics with men's coefficients: $2.20 + 0.08(14) - 0.20(0.30) = 3.26$. The explained part of the gap, due to differences in characteristics, is $3.22 - 3.26 = -0.04$. Schooling contributes $0.08 \times (13 - 14) = -0.08$ to it, and part-time work contributes $-0.20 \times (0.10 - 0.30) = 0.04$. The unexplained part, due to differences in coefficients, is $3.26 - 3.05 = 0.21$. The two parts add up to the gap: $-0.04 + 0.21 = 0.17$.
+>
+> Women's extra schooling narrows the gap by 0.08, and their higher rate of part-time work widens it by 0.04. Because the explained part is negative, the unexplained part is larger than the whole gap.
+
+b) A news story reports that "discrimination accounts for more than the entire gender wage gap." Explain why the unexplained part could overstate or understate discrimination. Should part-time status be a control?
+
+> The news story treats the unexplained part as a measure of discrimination, but it is only the part of the gap that the measured characteristics can't account for. Discrimination is one possible reason for it.
+>
+> The unexplained part overstates discrimination if it picks up productive traits that aren't in the regression and differ between men and women, such as work experience, field of study, or a preference for flexible jobs that pay less. It understates discrimination if discrimination affects the controls themselves. Women who expect to face discrimination may make different choices about schooling, and part-time work can reflect being steered into it, doing more of the child care at home, or a lack of full-time openings.
+>
+> Whether part-time status should be a control depends on the question. To compare men and women who are alike before they enter the labour market, leave it out, since part-time work is partly an outcome that discrimination and other constraints can affect. To ask whether men and women doing the same kind of work are paid alike, include it. Here it explains 0.04 of the gap, and dropping it would move roughly that much into the unexplained part.
+
+## Question 2
+
+Groups A and B of accountants are equally productive. The firms in a city that hire accountants differ in their prejudice against group B, measured by Becker's discrimination coefficient $d$, and the market pays group B accountants less than group A.
+
+a) Explain which firms hire group B accountants and which hire group A, and which firms earn higher profits.
+
+> A prejudiced firm acts as if hiring a group B accountant costs $w_B(1 + d)$ instead of $w_B$. Both groups are equally productive, so a firm hires group B only if $w_B(1 + d) \le w_A$, that is, if its $d$ is no more than $w_A / w_B - 1$. Firms with little prejudice hire group B, and more prejudiced firms hire group A, so the two groups end up working at different firms. For example, if $w_A$ is \$40 and $w_B$ is \$32, firms with $d$ below 0.25 hire group B and those above hire group A.
+>
+> The firms that hire group B earn higher profits. Every accountant produces the same, so these firms get the same work for less. The prejudiced firms that hire group A pay more for the same output, so their prejudice costs them profit.
+
+b) Draw the relative demand for group B accountants that these firms create, with $w_B / w_A$ on the vertical axis, and use it to show how the wage gap depends on the number of group B accountants. What does Becker's model predict will happen to the gap in the long run if new firms can enter freely?
+
+```{r}
+#| fig-width: 4.4
+#| fig-height: 2.8
+# Relative demand: flat at 1 while firms with d = 0 are hiring (up to 3),
+# then 1 / (1 + d) with d rising along the line of firms.
+rd <- data.frame(N = c(0, seq(3, 10, length.out = 100)))
+rd$R <- ifelse(rd$N <= 3, 1, 1 / (1 + 0.12 * (rd$N - 3)))
+r2 <- 1 / (1 + 0.12 * 4)
+ggplot() +
+  geom_line(data = rd, aes(N, R), linewidth = 0.6) +
+  seg(3, 1, 10, 1, linetype = "dashed") +
+  seg(2, 0, 2, 1.12, colour = "grey40") +
+  seg(7, 0, 7, 1.12, colour = "grey40") +
+  hdrop(7, r2) + pt(2, 1) + pt(7, r2) +
+  lab(2, 1.17, "S[1]", parse = TRUE) +
+  lab(7, 1.17, "S[2]", parse = TRUE) +
+  lab(10.15, 1 / (1 + 0.12 * 7), "D", hjust = 0) +
+  lab(10.15, 1, "long run", hjust = 0) +
+  axes("Group B accountants", expression(w[B] / w[A]), c(0, 10), c(0, 1.25),
+       yb = c(r2, 1), yl = expression(frac(1, 1 + d), 1)) +
+  theme(plot.margin = margin(4, 45, 4, 4))
+```
+
+> To draw the relative demand for group B, line the firms up from least to most prejudiced. The first firms in line have $d = 0$ and will hire group B at the same wage as group A, so the demand curve is flat at $w_B / w_A = 1$ until those firms have hired all the accountants they want. After that, each firm further along the line is more prejudiced and will hire group B only at a bigger discount, $1/(1 + d)$, so the curve slopes down.
+>
+> If there are only a few group B accountants, like the supply $S_1$ in the graph, supply meets demand on the flat part. They all work at firms with $d = 0$, and there is no wage gap. With more group B accountants, like $S_2$, supply meets demand on the falling part. Some group B accountants have to work at prejudiced firms, which hire them only at a discount, so a gap appears, and it grows as the number of group B accountants grows. The last firm to hire group B sets the gap, which is $1/(1 + d)$ for that firm.
+>
+> In the long run, discriminating firms have higher costs than firms that don't discriminate, so the firms that don't discriminate earn more and grow, and new firms with $d = 0$ enter to hire the cheaper group B accountants. The flat part of demand stretches until it covers every group B accountant, as the dashed line shows, so the gap disappears and the prejudiced firms shrink or leave the market. A gap can last only where competition is weak, so that firms aren't pushed out for discriminating.
+
+## Question 3
+
+For each of the following, state whether it is true, false, or uncertain, and provide an explanation (all marks come from the explanation).
+
+a) Employers believe that Black applicants are more likely than white applicants to have a criminal record. Banning employers from asking job applicants about criminal records will narrow the gap in callbacks between Black and white applicants.
+
+> False. When employers can ask about criminal records, a Black applicant with no record can show it and is judged on their own record. Once employers can't ask, they fall back on what they believe about each group. This is statistical discrimination: judging each applicant partly by the average for their group. Since employers believe Black applicants are more likely to have a record, Black applicants with no record lose the chance to show it, and their callbacks fall. White applicants with a record gain, because employers now treat them like the average white applicant. With less information about each person, employers put more weight on the group average, so the gap in callbacks can widen instead of narrowing.
+
+b) Conventional equal pay legislation can do little to close a gender wage gap caused by crowding.
+
+> True. With crowding, barriers keep women in a narrow set of occupations. The supply of workers to those occupations is large, so marginal products and wages there are low, while in other occupations supply is smaller and wages are higher. Within each occupation, though, men and women are paid the same, since everyone is paid their marginal product. Conventional equal pay legislation requires equal pay for the same job at the same employer, so it has nothing to fix here: the gap is between occupations, not within them.
+>
+> Pay equity, which requires equal pay for work of equal value across different jobs, does reach across occupations, but in a competitive market raising pay in the crowded jobs would also cut employment in them. Equal employment opportunity policies go after the cause instead. By removing the barriers, they let women move into other occupations, which reduces crowding and raises women's wages and employment together.

@@ -1,0 +1,169 @@
+---
+title: "Chapter 8: Answers"
+subtitle: "{{< var course.number >}} Wages and Employment, {{< var course.semester >}}"
+format:
+  typst:
+    papersize: us-letter
+    margin:
+      x: 2.2cm
+      y: 2.4cm
+    mainfont: "Avenir Next"
+    fontsize: 10.5pt
+---
+
+```{r}
+#| include: false
+library(ggplot2)
+library(patchwork)
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE,
+                      fig.align = "center", dpi = 300)
+
+# Graphs are sketches, not drawn to scale.
+graph_theme <- theme_classic(base_size = 9) +
+  theme(axis.ticks = element_blank(),
+        axis.text = element_text(colour = "black", size = 8),
+        plot.title = element_text(size = 9, hjust = 0.5),
+        plot.margin = margin(4, 14, 4, 4))
+# oob_keep lets curve labels sit just past the axis, in the margin
+axes <- function(xlab, ylab, xlim, ylim, xb = NULL, xl = waiver(),
+                 yb = NULL, yl = waiver()) {
+  list(scale_x_continuous(breaks = xb, labels = xl, limits = xlim, expand = c(0, 0),
+                          oob = scales::oob_keep),
+       scale_y_continuous(breaks = yb, labels = yl, limits = ylim, expand = c(0, 0),
+                          oob = scales::oob_keep),
+       labs(x = xlab, y = ylab), coord_cartesian(clip = "off"), graph_theme)
+}
+seg <- function(x, y, xend, yend, ...)
+  annotate("segment", x = x, y = y, xend = xend, yend = yend, ...)
+lab <- function(x, y, label, ...)
+  annotate("text", x = x, y = y, label = label, size = 2.9, ...)
+pt <- function(x, y) annotate("point", x = x, y = y, size = 1.3)
+vdrop <- function(x, y, from = 0) seg(x, from, x, y, linetype = "dotted", colour = "grey40")
+hdrop <- function(x, y, from = 0) seg(from, y, x, y, linetype = "dotted", colour = "grey40")
+ic_col <- "grey55"
+```
+
+## Question 1
+
+GreenEdge Lawn Care sells lawn-care visits and hires crew members, both in competitive markets. In the short run its trucks and mowers are fixed.
+
+a) Draw GreenEdge's short-run demand curve for crew members, and explain why it slopes down even though all crew members are equally skilled. How would the curve differ if GreenEdge were the only lawn-care company in a small town?
+
+```{r}
+#| fig-width: 4.2
+#| fig-height: 2.8
+nc <- 0.5 + 5.5 / (8.5 / 9.5)
+nm <- 0.5 + 4 / 1.25
+ggplot() +
+  seg(0.5, 9.5, 10, 1, linewidth = 0.6) +
+  seg(0.5, 8, 6.5, 0.5, linetype = "dashed") +
+  seg(0, 4, 10.5, 4, colour = "grey40") +
+  vdrop(nc, 4) + vdrop(nm, 4) + pt(nc, 4) + pt(nm, 4) +
+  lab(10.8, 9.6, "solid: one of many sellers", hjust = 1) +
+  lab(10.8, 8.9, "dashed: only company in town", hjust = 1) +
+  axes("Crew members", "Wage", c(0, 11), c(0, 10.2),
+       xb = c(nm, nc), xl = expression(N[M], N[C]), yb = 4, yl = "W")
+```
+
+> GreenEdge's demand curve for crew members is its marginal revenue product curve, $MRP_N = p \times MPP_N$, the solid line in the graph. It hires until the last crew member adds as much to revenue as they cost, where $MRP_N = W$, so at the wage $W$ it hires $N_C$. A higher wage moves it up the curve to a smaller crew.
+>
+> The curve slopes down because of diminishing marginal returns, not because the later hires are less skilled. The trucks and mowers are fixed in the short run, so each extra crew member has less equipment to work with and adds fewer visits than the one before. The price of a visit doesn't change, so each one also adds less revenue.
+>
+> If GreenEdge were the only lawn-care company in town, it would have to lower its price on every visit to sell one more, so its marginal revenue would be below the price and would fall as it sold more. Its marginal revenue product, $MR_Q \times MPP_N$, would then be lower at every crew size and would fall faster, like the dashed line. At the same wage it would hire a smaller crew, $N_M$, sell fewer visits and charge more for them. It still hires in a competitive labour market, so it still pays the going wage.
+
+b) The wage of crew members rises. Use an isoquant–isocost diagram to show GreenEdge's long-run response, labelling the substitution and scale effects. Why is the long-run fall in employment usually larger than the short-run fall? What happens to GreenEdge's use of equipment?
+
+```{r}
+#| fig-width: 4.2
+#| fig-height: 3
+# Q = sqrt(N K), r = 1, and the wage rises from 1 to 2.25.
+# A: Q0 = 5 at the old wage. B: Q0 at the new wage. C: Q1 = 3.6 at the new wage.
+iso <- function(Q, from, to) {
+  N <- seq(from, to, length.out = 200)
+  data.frame(N = N, K = Q^2 / N)
+}
+nB <- 5 / 1.5
+nC <- 3.6 / 1.5
+ggplot() +
+  geom_line(data = iso(5, 2.1, 10), aes(N, K), colour = ic_col) +
+  geom_line(data = iso(3.6, 1.15, 10), aes(N, K), colour = ic_col) +
+  seg(0, 10, 10, 0, linetype = "dashed", colour = "grey40") +
+  seg(1.9, 15 - 2.25 * 1.9, 4.5, 15 - 2.25 * 4.5, linewidth = 0.6) +
+  seg(1.0, 10.8 - 2.25 * 1.0, 3.8, 10.8 - 2.25 * 3.8, linewidth = 0.6) +
+  vdrop(5, 5) + vdrop(nB, 7.5) + vdrop(nC, 5.4) +
+  pt(5, 5) + pt(nB, 7.5) + pt(nC, 5.4) +
+  lab(5.15, 5.5, "A", hjust = 0) +
+  lab(nB + 0.17, 8, "B", hjust = 0) +
+  lab(nC - 0.15, 4.9, "C", hjust = 1) +
+  lab(10.1, 2.5, "Q[0]", parse = TRUE, hjust = 0) +
+  lab(10.1, 1.3, "Q[1]", parse = TRUE, hjust = 0) +
+  lab(10.8, 11.5, "dashed: isocost at the old wage", hjust = 1) +
+  lab(10.8, 10.8, "solid: isocosts at the new wage", hjust = 1) +
+  axes("Crew (N)", "Equipment (K)", c(0, 10.8), c(0, 12),
+       xb = c(nC, nB, 5), xl = expression(N[1], N[S], N[0]))
+```
+
+> Before the wage rises, GreenEdge produces its visits at the lowest cost at A, where the isoquant $Q_0$ is tangent to an isocost line with slope $-W_0/r$. A higher wage makes the isocost lines steeper.
+>
+> The substitution effect is the move from A to B. To produce the same number of visits as cheaply as possible at the new wage, GreenEdge slides along $Q_0$ to the point where it is tangent to a steeper isocost line. It uses fewer crew members and more equipment for each of them, such as wider or ride-on mowers. The scale effect is the move from B to C. The higher wage raises the cost of each visit, so GreenEdge (and the rest of the industry) charges more and sells fewer visits. It moves to the lower isoquant $Q_1$ and cuts its crew again, to $N_1$.
+>
+> In the short run the equipment is fixed, so the higher wage only moves GreenEdge down its short-run demand curve. There is a scale effect but no substitution toward equipment. In the long run the substitution effect adds to the fall in employment, so long-run labour demand is usually more elastic. The exception is new equipment that makes the crew more productive, raising $MPP_N$, which can make the long-run fall smaller.
+>
+> The effect on equipment is ambiguous. The substitution effect raises it and the scale effect lowers it. In the graph GreenEdge ends up with a little more equipment than it started with, but it could end up with less.
+
+## Question 2
+
+A warehouse spends thousands of dollars to recruit and train each new forklift operator, but almost nothing to hire a cleaner.
+
+a) When orders rise for a few months, the warehouse has its operators work overtime and brings in operators from a staffing agency, even though both cost more per hour than its own operators at regular pay. Explain why it doesn't hire more operators of its own.
+
+> Recruiting and training is a quasi-fixed cost. The warehouse pays it once for each new operator, however long they stay and however many hours they work. A firm hires a worker only if the present value of what the worker brings in over their stay covers their wages plus the hiring cost $H$:
+>
+> $$H + \sum_{t=0}^{T} \frac{W_t}{(1+r)^t} = \sum_{t=0}^{T} \frac{MRP_t}{(1+r)^t}$$
+>
+> When the rise in orders lasts only a few months, $T$ is short, and a new operator wouldn't stay long enough to earn back $H$. That is true even though their hourly wage is lower than the overtime or agency rate. Overtime from the operators the warehouse already has carries no hiring cost, only the overtime premium. A staffing agency does the recruiting and training itself and spreads that cost over many clients, so its higher fee is the price of not paying $H$, which is worth it for a short rise in orders. If the warehouse expected the higher orders to last, hiring its own operators would pay.
+
+b) A downturn lowers the marginal revenue product of all the warehouse's workers. Use a graph to explain why the warehouse may keep all of its forklift operators while laying off some of its cleaners.
+
+```{r}
+#| fig-width: 6.4
+#| fig-height: 2.6
+# MRP0 = 10 - N, MRP1 = 8.5 - N, W = 4. Operators are hired only up to where
+# MRP0 covers W plus the hiring cost per period (6).
+base9 <- function(title) list(
+  seg(0.5, 9.5, 9, 1, linewidth = 0.6),
+  seg(0.5, 8, 7.5, 1, linetype = "dashed"),
+  seg(0, 4, 9.5, 4, colour = "grey40"),
+  lab(9.1, 1.2, "MRP[0]", parse = TRUE, hjust = 0),
+  lab(7.0, 0.4, "MRP[1]", parse = TRUE, hjust = 1),
+  labs(title = title))
+cleaners <- ggplot() + base9("Cleaners: no hiring cost") +
+  vdrop(6, 4) + vdrop(4.5, 4) + pt(6, 4) + pt(4.5, 4) +
+  axes("Cleaners", "Wage", c(0, 10.5), c(0, 10.5),
+       xb = c(4.5, 6), xl = expression(N[1], N[0]), yb = 4, yl = "W")
+operators <- ggplot() + base9("Operators: hiring cost") +
+  seg(0, 6, 9.5, 6, linetype = "dotted") +
+  lab(9.5, 6.45, "W + hiring cost", hjust = 1) +
+  vdrop(4, 6) + pt(4, 6) + pt(4, 4.5) +
+  axes("Operators", "Wage", c(0, 10.5), c(0, 10.5),
+       xb = 4, xl = expression(N[0]), yb = 4, yl = "W")
+cleaners + operators
+```
+
+> Cleaners cost almost nothing to hire, so the warehouse hires them until the marginal revenue product of the last cleaner equals the wage, at $N_0$ in the left panel. When the downturn shifts the curve down to $MRP_1$, the last cleaners bring in less than they are paid, so the warehouse lays them off until $MRP_1 = W$, at $N_1$.
+>
+> Each operator comes with the hiring cost $H$, so the warehouse hires operators only up to the point where $MRP_0$ is above the wage by enough to cover that cost each period, at $N_0$ in the right panel. That leaves a buffer between the marginal revenue product of the last operator and the wage. Once an operator is hired, $H$ has been spent and can't be recovered, so all that matters is whether the operator still brings in at least their wage. After the fall to $MRP_1$, the last operator still brings in more than $W$, so the warehouse keeps all $N_0$ of them. Only a fall bigger than the buffer would lead it to lay operators off.
+>
+> Keeping workers through a downturn like this is called labour hoarding. If the warehouse expects demand to recover, laying operators off would mean paying $H$ again to rehire them, which is one more reason to keep them. Workers with larger hiring and training costs, usually the more skilled ones, have bigger buffers and lower layoff rates.
+
+## Question 3
+
+For each of the following, state whether it is true, false, or uncertain, and provide an explanation (all marks come from the explanation).
+
+a) A minimum wage increase will cost fewer jobs at a firm whose wage bill is a small share of its total costs, even if machines can easily do its workers' jobs.
+
+> Uncertain. Two of the Hicks-Marshall rules point in opposite directions. When labour is a small share of total costs, a higher minimum wage raises the firm's costs and prices only a little, so the scale effect is small and the demand for labour is less elastic. When machines can easily do the workers' jobs, the substitution effect is large and the demand for labour is more elastic. Which one wins depends on how big each effect is, and on how much time the firm has. In the short run the machines aren't in place yet, so the small cost share matters most and few jobs are lost. In the long run the firm can switch to machines, so many jobs can go even though labour is a small share of its costs. The supply of machines matters too: if they get more expensive as firms switch to them, there is less substitution.
+
+b) Because employer CPP and EI contributions stop once a worker's earnings pass a yearly ceiling, they give firms a reason to have their highest-paid workers work overtime rather than hire more workers.
+
+> True. Once a worker earns more than the ceiling, the employer's CPP and EI contributions for that worker are a fixed amount for the year, which makes them a quasi-fixed cost. Extra hours from that worker add nothing to the contributions, but a new hire brings a new set of them. So for high earners the ceiling makes extra hours cheaper than extra workers, which favours overtime over hiring. Hiring and training costs, which are largest for skilled and highly paid workers, push the same way. Below the ceiling, contributions are a fixed share of earnings, so they rise the same way whether the firm adds hours or workers, and they don't favour either one. The ceiling is a reason to use overtime, not a guarantee, since the overtime premium of time and a half pushes the other way.

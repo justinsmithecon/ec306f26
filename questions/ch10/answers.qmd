@@ -1,0 +1,60 @@
+---
+title: "Chapter 10: Answers"
+subtitle: "{{< var course.number >}} Wages and Employment, {{< var course.semester >}}"
+format:
+  typst:
+    papersize: us-letter
+    margin:
+      x: 2.2cm
+      y: 2.4cm
+    mainfont: "Avenir Next"
+    fontsize: 10.5pt
+---
+
+## Question 1
+
+Between 1881 and 2021, output per hour of farm work in Canada rose many times over, yet farming's share of jobs fell from about half to 2%.
+
+a) Using $MRP_N = p \times MPP_N$, explain how rising farm productivity can reduce the demand for farm labour. Why does the answer depend on the elasticity of demand for food?
+
+> Better equipment and methods raise the marginal physical product of farm labour, $MPP_N$. As every farm produces more, the supply of food rises and its price $p$ falls. The demand for food is inelastic: people don't eat much more when food gets cheaper, so selling the extra output takes a price cut that is larger, in percentage terms, than the rise in output per hour. Then $MRP_N = p \times MPP_N$ falls, the demand for farm labour shifts left, and workers move to manufacturing and services, where they are worth more. For example, if $MPP_N$ rises 10% and the elasticity of demand for food is $-0.5$, the price falls about 20%, so $MRP_N$ falls about 12% ($1.10 \times 0.80 = 0.88$).
+>
+> If the demand for food were elastic, the price would fall by less than productivity rose, $MRP_N$ would rise, and farm employment would grow.
+
+b) New translation software lets each human translator check and finish twice as many pages an hour. Is the software automating or augmenting translators' work? Under what conditions would the employment of translators rise, and under what conditions would it fall?
+
+> Augmenting. The software helps a person do the task better, so it complements labour and doubles each translator's $MPP_N$. Translation gets cheaper, so its price falls, and the same logic as on the farms applies. If the demand for translation is elastic, employment rises. Many documents that weren't worth translating before, like websites, manuals and subtitles, now are, so the price falls by less than half and $MRP_N$ rises. If demand is inelastic, say a fixed flow of legal and government documents, the price falls by more than half, $MRP_N$ falls, and employment falls.
+>
+> If the software got good enough to do the whole job with no one checking its work, it would automate translation instead. Translators would then be p-substitutes for the software, and they would gain only if the scale effect were larger than the substitution effect.
+
+## Question 2
+
+The price of software that reads insurance claim forms and checks them against a policy's rules falls by half. An insurance company uses this software (capital), *claims processors*, who check routine claims against the rules, and *claims adjusters*, who investigate complicated claims and negotiate with customers.
+
+a) Which type of worker is likely a p-substitute for the software, and which a p-complement? For each type, explain the substitution and scale effects on the company's demand for that type of worker.
+
+> The claims processors are p-substitutes for the software, because it does their routine, rule-based work. The adjusters are p-complements. The software clears the routine claims and passes the complicated ones to them with better information, which makes them more productive.
+>
+> When the software gets cheaper, the company uses more of it. For adjusters, the substitution effect raises demand, since they work well with the software. The scale effect raises it too: the company's cost of handling claims falls, so it can cut premiums and sell more policies, which raises its demand for every input. So the demand for adjusters rises for sure. For processors, the substitution effect lowers demand, since the software replaces them, while the scale effect raises it. The net effect on processors is often a fall, and a fall is more likely the less the demand for insurance responds to lower premiums.
+
+b) From the 1990s into the 2000s, employment grew in high-wage and low-wage jobs while middle-wage jobs disappeared. Explain why skill-biased technological change cannot account for this pattern, and how the routine-task explanation does. Where do the claims processors, the adjusters, and the company's office cleaners fit?
+
+> Skill-biased technological change raises the demand for skilled workers relative to less-skilled workers. It sorts workers by education, so it predicts that the lowest-paid, least-educated workers lose the most. But employment in low-wage jobs grew.
+>
+> The routine-task explanation sorts jobs by the tasks they involve instead. Computers take over routine tasks that follow fixed rules, and those are mostly in middle-wage jobs. They complement nonroutine cognitive work at the top, such as solving problems and managing people. Nonroutine manual work at the bottom needs a person on the spot who can adapt, so computers can neither replace it nor help much with it. The middle shrinks while the two ends hold up or grow. This is called job polarization.
+>
+> The claims processors do routine cognitive work in middle-wage jobs, so they are the ones the software replaces. The adjusters do nonroutine cognitive work near the top, and the software makes them more productive. The office cleaners do nonroutine manual work near the bottom. The software can't do their work, so the demand for them holds up.
+
+## Question 3
+
+For each of the following, state whether it is true, false, or uncertain, and provide an explanation (all marks come from the explanation).
+
+a) The share of Canadian workers with a university degree rose in the 1980s and 1990s, so the rise in the university wage premium over the same period must have come from rising demand for university-educated workers.
+
+> True, with one qualification. A rising share of graduates shifts the relative supply of university-educated workers to the right. On its own, that would lower the premium. The premium rose instead, so the relative demand for university-educated workers must have risen, and by more than supply. The usual explanations for that rise in demand are skill-biased technological change, where new capital complements educated workers, and trade, where imports compete with goods made by less-educated workers.
+>
+> The qualification is that institutions can widen the premium without any change in demand. Falling union coverage, for example, lowers the pay of less-educated workers. So "must" is a little too strong, but rising demand is the main explanation.
+
+b) Gig platforms such as Uber Eats grew because they automate tasks that employees used to do.
+
+> False. Gig platforms don't automate tasks: a person still drives the car and delivers the food. What changed is how the work is organized. An app matches workers to customers one task at a time, cheaply, with no employment contract. That lets the platform avoid quasi-fixed costs like hiring costs and benefits, and the workers supply the capital themselves, in the form of their own cars. Treating workers as independent contractors rather than employees also lets the platform avoid payroll taxes, minimum wages, severance pay and unions. On the supply side, many workers value being able to choose when they work.

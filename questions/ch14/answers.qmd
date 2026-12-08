@@ -1,0 +1,136 @@
+---
+title: "Chapter 14: Answers"
+subtitle: "{{< var course.number >}} Wages and Employment, {{< var course.semester >}}"
+format:
+  typst:
+    papersize: us-letter
+    margin:
+      x: 2.2cm
+      y: 2.4cm
+    mainfont: "Avenir Next"
+    fontsize: 10.5pt
+---
+
+```{r}
+#| include: false
+library(ggplot2)
+library(patchwork)
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE,
+                      fig.align = "center", dpi = 300)
+
+# Graphs are sketches, not drawn to scale.
+graph_theme <- theme_classic(base_size = 9) +
+  theme(axis.ticks = element_blank(),
+        axis.text = element_text(colour = "black", size = 8),
+        plot.title = element_text(size = 9, hjust = 0.5),
+        plot.margin = margin(4, 14, 4, 4))
+# oob_keep lets curve labels sit just past the axis, in the margin
+axes <- function(xlab, ylab, xlim, ylim, xb = NULL, xl = waiver(),
+                 yb = NULL, yl = waiver()) {
+  list(scale_x_continuous(breaks = xb, labels = xl, limits = xlim, expand = c(0, 0),
+                          oob = scales::oob_keep),
+       scale_y_continuous(breaks = yb, labels = yl, limits = ylim, expand = c(0, 0),
+                          oob = scales::oob_keep),
+       labs(x = xlab, y = ylab), coord_cartesian(clip = "off"), graph_theme)
+}
+seg <- function(x, y, xend, yend, ...)
+  annotate("segment", x = x, y = y, xend = xend, yend = yend, ...)
+lab <- function(x, y, label, ...)
+  annotate("text", x = x, y = y, label = label, size = 2.9, ...)
+pt <- function(x, y) annotate("point", x = x, y = y, size = 1.3)
+vdrop <- function(x, y, from = 0) seg(x, from, x, y, linetype = "dotted", colour = "grey40")
+```
+
+## Question 1
+
+In the human capital model, people choose how many years of schooling to get by comparing the marginal benefit of another year with its marginal cost.
+
+a) Draw a marginal benefit–marginal cost diagram for years of schooling, identify the optimal years of schooling, and explain why each curve has the shape it does. Use the diagram to explain why most people get their education when they are young.
+
+```{r}
+#| fig-width: 4.4
+#| fig-height: 2.8
+# Young: MB = 9 - 0.6S, MC = 1 + 0.6S. Older: MB = 7.5 - 0.6S, MC = 2.5 + 0.6S.
+ggplot() +
+  seg(0, 9, 12, 1.8, linewidth = 0.6) +
+  seg(0, 1, 12, 8.2, linewidth = 0.6) +
+  seg(0, 7.5, 12, 0.3, linetype = "dashed") +
+  seg(0, 2.5, 12, 9.7, linetype = "dashed") +
+  vdrop(20 / 3, 5) + vdrop(25 / 6, 5) + pt(20 / 3, 5) + pt(25 / 6, 5) +
+  lab(12.15, 1.8, "MB", hjust = 0) +
+  lab(12.15, 0.3, "MB, older", hjust = 0) +
+  lab(12.15, 8.2, "MC", hjust = 0) +
+  lab(12.15, 9.7, "MC, older", hjust = 0) +
+  axes("Years of schooling", "Dollars", c(0, 12), c(0, 10.5),
+       xb = c(25 / 6, 20 / 3), xl = c("S* (older)", "S*")) +
+  theme(plot.margin = margin(4, 50, 4, 4))
+```
+
+> The marginal benefit of another year of schooling, $MB$, is the present value of the extra earnings it brings, which we can write as $\Delta I / r$. It falls as schooling rises, because each extra year adds less to earnings and leaves fewer working years to collect the gain. The marginal cost, $MC = I + D$, is the earnings given up while in school plus direct costs like tuition. It rises with schooling, because the pay a person gives up grows as they get more educated and older, and university charges tuition where high school doesn't. The optimal years of schooling, $S^*$, are where the two curves cross. Below $S^*$ another year is worth more than it costs, and above it, less.
+>
+> Most people get their education when they are young because both curves are better for them then. An 18-year-old gives up less pay than a 40-year-old with years of work experience, so their $MC$ is lower, and they have more working years left to collect the gain, so their $MB$ is higher. For an older person, shown by the dashed curves, $MB$ is lower and $MC$ is higher, so their optimal schooling is lower, and most have already passed it. The same reasoning explains why on-the-job training is concentrated early in people's careers.
+
+b) Two things happen at once: a hiring boom in warehouses raises the pay of jobs open to high school graduates, and technological change raises the earnings gain from each year of postsecondary education. Using a marginal benefit–marginal cost diagram, show how each change affects the optimal years of schooling. What is the combined effect?
+
+```{r}
+#| fig-width: 6.4
+#| fig-height: 2.5
+# MB = 9 - 0.6S, MC = 1 + 0.6S. The boom adds 1.5 to MC; technology adds 1.5 to MB.
+boom <- ggplot() +
+  seg(0, 9, 12, 1.8, linewidth = 0.6) +
+  seg(0, 1, 12, 8.2, linewidth = 0.6) +
+  seg(0, 2.5, 12, 9.7, linetype = "dashed") +
+  vdrop(20 / 3, 5) + vdrop(65 / 12, 5.75) + pt(20 / 3, 5) + pt(65 / 12, 5.75) +
+  lab(12.15, 1.8, "MB", hjust = 0) +
+  lab(12.15, 8.2, "MC[0]", parse = TRUE, hjust = 0) +
+  lab(12.15, 9.7, "MC[1]", parse = TRUE, hjust = 0) +
+  labs(title = "Warehouse boom") +
+  axes("Years of schooling", "Dollars", c(0, 12), c(0, 11),
+       xb = c(65 / 12, 20 / 3), xl = expression(S[1], S[0]))
+tech <- ggplot() +
+  seg(0, 9, 12, 1.8, linewidth = 0.6) +
+  seg(0, 10.5, 12, 3.3, linetype = "dashed") +
+  seg(0, 1, 12, 8.2, linewidth = 0.6) +
+  vdrop(20 / 3, 5) + vdrop(95 / 12, 5.75) + pt(20 / 3, 5) + pt(95 / 12, 5.75) +
+  lab(12.15, 1.8, "MB[0]", parse = TRUE, hjust = 0) +
+  lab(12.15, 3.3, "MB[1]", parse = TRUE, hjust = 0) +
+  lab(12.15, 8.2, "MC", hjust = 0) +
+  labs(title = "Technological change") +
+  axes("Years of schooling", "Dollars", c(0, 12), c(0, 11),
+       xb = c(20 / 3, 95 / 12), xl = expression(S[0], S[2]))
+boom + tech & theme(plot.margin = margin(4, 24, 4, 4))
+```
+
+> The warehouse boom raises the pay of jobs open to high school graduates, which is the pay people give up while they are in school. That shifts $MC$ up, as in the left panel, and the optimal years of schooling fall from $S_0$ to $S_1$. If graduates' pay doesn't rise as well, the boom also shrinks the earnings gain from more schooling and shifts $MB$ down, which lowers schooling further.
+>
+> The technological change raises the earnings gain from each year of postsecondary education, which shifts $MB$ up, as in the right panel. The optimal years of schooling rise from $S_0$ to $S_2$.
+>
+> The combined effect is ambiguous. It depends on which shift is larger: schooling rises if the shift in $MB$ outweighs the shift in $MC$, and falls if it doesn't.
+
+## Question 2
+
+Some economists argue that a university degree raises pay mainly by signalling ability, rather than by building skills.
+
+a) Explain how education can raise a worker's pay even if it adds nothing to their productivity. What conditions must hold for education to sort workers by ability?
+
+> Employers can't see how productive a new hire will be. Workers know their own ability but can't credibly tell the employer, so without other information firms pay everyone the average. Suppose school is easier for high-ability people, taking them less effort, time and stress. Then there is a level of schooling that is worth getting for high-ability people but not for low-ability people. Employers who pay more to anyone with that credential find that the people who have it really are more productive. So education raises the pay of the educated by revealing ability they already had, even if it teaches them nothing.
+>
+> For education to sort workers this way, it has to be costly to get, and it has to cost more for low-ability people than for high-ability people. Otherwise low-ability people would get it too, and it would stop telling employers anything. Employers' beliefs also have to be confirmed once they see their workers on the job, or they will change what they pay for the credential.
+
+b) A province proposes making university tuition-free. Evaluate the proposal if education is (i) mainly a signal, and (ii) mainly human capital.
+
+> (i) If education is mainly a signal, the private return is real, because a degree still raises a graduate's pay, but the return to society is close to zero. Education only sorts workers, so the resources it uses up, such as instructors' time, buildings, and the output students don't produce while they are in school, are largely wasted from society's point of view. Free tuition would then mostly transfer money to high-ability students who would have gotten the degree anyway. By making the credential cheaper for everyone, it could also let low-ability students get it, so the degree would stop sorting workers, and employers would raise the bar, asking for a master's degree where a bachelor's used to do. The case for free tuition is weak, apart from some value in matching workers to the jobs that suit them.
+>
+> (ii) If education mainly builds human capital, it raises productivity. Free tuition lowers the direct cost $D$, so $MC$ falls and people get more schooling. The case for it rests on two things. The return to society may be larger than the private return, if educated people make their coworkers more productive, commit less crime, or take a bigger part in civic life. And some students may not be able to borrow enough to pay for school even when the return is higher than the interest rate. The subsidy itself is a transfer from taxpayers to students, not a cost to society. Even so, these arguments support some subsidy, not necessarily free tuition, and aid aimed at students who can't borrow may do more for them.
+
+## Question 3
+
+For each of the following, state whether it is true, false, or uncertain, and provide an explanation (all marks come from the explanation).
+
+a) Workers with a diploma earn more than workers with the same years of schooling who didn't finish the diploma. This shows that education raises pay by signalling ability rather than by building human capital.
+
+> Uncertain. Under pure human capital theory, finishing a diploma adds nothing beyond the years of learning it took, so a pay premium for the diploma itself is consistent with signalling: finishing shows employers ability or persistence. But it doesn't show that schooling adds no skills. People who finish may differ from people who don't in ways the data don't measure, which is the same problem as ability bias in estimates of the return to schooling. The last year of a program may also teach the most. The premium suggests that signalling plays some part, not that it explains all of the return to education.
+
+b) A construction firm pays its first-year apprentice electricians less than its general labourers, even though the apprentices will earn much more once they are licensed. The firm must be exploiting its apprentices.
+
+> False. An electrician's licence is general training, because every contractor values it. A firm can't recover the cost of general training, because once the apprentice is licensed they can leave for another firm or ask for the higher pay that other firms will offer. So the worker pays for the training, by accepting a wage equal to their low value of marginal product while they train, which can be below what they could earn as a general labourer. Once licensed, they earn the higher pay of a trained electrician, which is the return on their investment. The low wage is the apprentice's investment, and it is worth making if the present value of the later gain is larger than the pay given up. It would be exploitation only if the firm paid apprentices less than the value of what they produce while training, and nothing here says that it does.
