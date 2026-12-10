@@ -2,6 +2,14 @@
 title: "Assignment 2"
 ---
 
+::: {.callout-warning title="Answer Key"}
+You can download the solutions using the links below
+
+[{{< fa solid file-export >}} `ec306assign2-key.qmd`](/assignments/files/ec306assign2-key.qmd){download="ec306assign2-key.qmd"}
+
+[{{< fa solid file-export >}} `ec306assign2-key.pdf`](/assignments/files/ec306assign2-key.pdf)
+:::
+
 ## Description
 
 Human capital theory says that education pays because it is an

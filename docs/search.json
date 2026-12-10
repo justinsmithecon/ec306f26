@@ -11293,7 +11293,7 @@
     "href": "assignments/assign2.html",
     "title": "Assignment 2",
     "section": "",
-    "text": "Human capital theory says that education pays because it is an investment in skills, and that the payoff can be measured as a percentage return on each year of school. In this assignment you will use the records of over 30,000 Canadian wage earners from Statistics Canada’s Canadian Income Survey, the same survey the textbook uses for its estimates in Table 14.2. You will draw age-earnings profiles, estimate the human capital earnings function for men and for women, and see how leaving a variable out of a regression biases the estimated return to schooling, which is the problem behind ability bias.\nThe assignment is designed to give you practice working with survey microdata in R, and to show how economists estimate the return to schooling and what can go wrong. It is marked on whether you make an honest attempt at each question, not on whether your answers are right.\nDue: Friday, December 4, 2026 at 9:00pm.\n\n\n\n\n\n\nDownload both files into the same folder\n\n\n\n ec306assign2.qmd — the assignment questions, as a Quarto document you write your answers into\n ec306assign2.csv — the data",
+    "text": "Answer Key\n\n\n\nYou can download the solutions using the links below\n ec306assign2-key.qmd\n ec306assign2-key.pdf",
     "crumbs": [
       "Assignments",
       "Assignment 2"
@@ -11303,8 +11303,8 @@
     "objectID": "assignments/assign2.html#description",
     "href": "assignments/assign2.html#description",
     "title": "Assignment 2",
-    "section": "",
-    "text": "Human capital theory says that education pays because it is an investment in skills, and that the payoff can be measured as a percentage return on each year of school. In this assignment you will use the records of over 30,000 Canadian wage earners from Statistics Canada’s Canadian Income Survey, the same survey the textbook uses for its estimates in Table 14.2. You will draw age-earnings profiles, estimate the human capital earnings function for men and for women, and see how leaving a variable out of a regression biases the estimated return to schooling, which is the problem behind ability bias.\nThe assignment is designed to give you practice working with survey microdata in R, and to show how economists estimate the return to schooling and what can go wrong. It is marked on whether you make an honest attempt at each question, not on whether your answers are right.\nDue: Friday, December 4, 2026 at 9:00pm.\n\n\n\n\n\n\nDownload both files into the same folder\n\n\n\n ec306assign2.qmd — the assignment questions, as a Quarto document you write your answers into\n ec306assign2.csv — the data",
+    "section": "Description",
+    "text": "Description\nHuman capital theory says that education pays because it is an investment in skills, and that the payoff can be measured as a percentage return on each year of school. In this assignment you will use the records of over 30,000 Canadian wage earners from Statistics Canada’s Canadian Income Survey, the same survey the textbook uses for its estimates in Table 14.2. You will draw age-earnings profiles, estimate the human capital earnings function for men and for women, and see how leaving a variable out of a regression biases the estimated return to schooling, which is the problem behind ability bias.\nThe assignment is designed to give you practice working with survey microdata in R, and to show how economists estimate the return to schooling and what can go wrong. It is marked on whether you make an honest attempt at each question, not on whether your answers are right.\nDue: Friday, December 4, 2026 at 9:00pm.\n\n\n\n\n\n\nDownload both files into the same folder\n\n\n\n ec306assign2.qmd — the assignment questions, as a Quarto document you write your answers into\n ec306assign2.csv — the data",
     "crumbs": [
       "Assignments",
       "Assignment 2"

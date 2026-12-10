@@ -15,6 +15,8 @@ project:
     - assignments/files/ec306assign1-key.pdf
     - assignments/files/ec306assign2.qmd
     - assignments/files/ec306assign2.csv
+    - assignments/files/ec306assign2-key.qmd
+    - assignments/files/ec306assign2-key.pdf
  
 
 website:
